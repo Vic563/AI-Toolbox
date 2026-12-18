@@ -28,6 +28,16 @@ Single-page tracker of the sites, tools, repos and resources I use, grouped by c
   - [Prompts](#prompts)
   - [Research and reading](#research-and-reading)
   - [Video guides](#video-guides)
+    - [Claude Code and coding agents](#claude-code-and-coding-agents)
+    - [Prompting, skills and usage optimization](#prompting-skills-and-usage-optimization)
+    - [Agents and automation workflows](#agents-and-automation-workflows)
+    - [MCP and tools](#mcp-and-tools)
+    - [Local models and fine-tuning](#local-models-and-fine-tuning)
+    - [App builders](#app-builders)
+    - [AI for productivity and Office](#ai-for-productivity-and-office)
+    - [Image, video, voice and 3D](#image-video-voice-and-3d)
+    - [Evals, verification and security](#evals-verification-and-security)
+    - [Workshops and talks](#workshops-and-talks)
 - **Watch list**
   - [Ojo](#ojo)
 
@@ -321,6 +331,192 @@ Demos <b><a href="https://github.com/boldsoftware/shoulder">Shoulder</a></b>, a 
 </td>
 </tr>
 </table>
+
+Videos below are AI how-to uploads from Dec 4 to Dec 16, 2026, grouped by topic and newest first within each group.
+
+### Claude Code and coding agents
+
+- [How to build a software factory - full walkthrough](https://www.youtube.com/watch?v=xOApfT-zMQ0): Warp, Dec 16. Full walkthrough of building a software factory from scratch as YAML and Markdown with Factory Blueprints and the Open Factory Spec.
+- [Stop Using One AI at a Time (Do This Instead)](https://www.youtube.com/watch?v=40fRFV6Yu4A): Chase AI, Dec 16. How to install and use the free Council skill that makes Claude Code, Codex and Gemini check each other's work.
+- [Claude Code's Product Lead just open-sourced his Factory setup!](https://www.youtube.com/watch?v=ZI-ptTg3tDE): AICodeKing, Dec 16. Walks through ten Claude Code tips from Addy Osmani: whole-build asks, a coordinator, a verify skill, subagents, TLA+, cloud sessions and compaction.
+- [Claude Just Gave Everyone Their Own Jarvis (Master It In 7 Minutes)](https://www.youtube.com/watch?v=rhnN-UX8SOc): Chase AI, Dec 15. How to start a voice call in Claude Code's voice mode and five ways to use it.
+- [Claude, ChatGPT & Gemini Working Together (Herdr Setup)](https://www.youtube.com/watch?v=69yQPtc1A-E): JeredBlu, Dec 15. How to set up Herdr Desktop, a free open-source app, so Claude, ChatGPT and Gemini work together without copy-pasting.
+- [How To Make Insane 3D Websites With Claude Code (GitHub's #1 Tool)](https://www.youtube.com/watch?v=ruE12tnSDI8): AI LABS, Dec 15. How to make 3D animated scroll websites with Claude Code, without Blender or an AI video generator.
+- [Set up your first software factory](https://www.youtube.com/watch?v=Y80U4Vkv_ls): Warp, Dec 14. Lesson on setting up a first Warp software factory: connect GitHub, clone a template, choose models, and tour factory.yaml, blueprints, workers and skills.
+- [Intro to software factories](https://www.youtube.com/watch?v=vvaUhw3phkY): Warp, Dec 14. Lesson introducing software factories for coding agents and common factory optimizations.
+- [GitHub Copilot app walkthrough: Copilot Fusion, canvases, and projects](https://www.youtube.com/watch?v=qeB_0U4tqrg): GitHub, Dec 14. Walkthrough of the GitHub Copilot app: model routing, instructions, agent permissions, MCP connectors, canvases, automations and projects.
+- [My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)](https://www.youtube.com/watch?v=TNUPV_hMCo0): Cole Medin, Dec 11. Full tour of a Claude Code second brain: memory, connections, skills and routines, plus building a piece that runs with the computer off.
+- [The Best Google Antigravity Course In The World](https://www.youtube.com/watch?v=ocDKAY0W8fw): Owain Lewis - 100x, Dec 11. Complete course on Google Antigravity, from skill bundles to local web apps and live browser QA.
+- [How to Make a Live Website with Claude Code (Full Tutorial)](https://www.youtube.com/watch?v=FJc0xfuhFlg): AI Master, Dec 11. Full tutorial on making a live website with Claude Code from a screenshot, with no coding experience.
+- [Anthropic just released /UNHOBBLE HABITS for Claude Code & IT'S CRAZY!](https://www.youtube.com/watch?v=32QLqjSITqo): AICodeKing, Dec 11. Covers Anthropic's nine harness anti-patterns and the prompt-audit and harness-audit commands that find them in your own Claude Code setup.
+- [Working with Agents in VS Code](https://www.youtube.com/watch?v=_GnVs7SvYOA): Visual Studio Code, Dec 10. How to run multiple agent sessions in parallel in VS Code, edit in the Markdown editor, test in the integrated browser, and review agent changes.
+- [Anthropic Just Released A New Way Of Using Claude Code](https://www.youtube.com/watch?v=0niAU07t8cc): AI LABS, Dec 10. Claude Code tutorial based on Addy Osmani's approach: prompts, skills and checks that let Claude build whole sets of features at once.
+- [Stop Switching Between Claude, ChatGPT & Gemini (Use This Instead)](https://www.youtube.com/watch?v=-5qp6Z8sEGM): Riley Brown, Dec 10. T3 Code setup for making Claude Code, Codex and Gemini work together: connecting tools, handing work between agents, and resuming from a phone.
+- [How to Use Claude Code (Step-by-Step Tutorial)](https://www.youtube.com/watch?v=orWqp7D_asg): Kevin Stratvert, Dec 10. Step-by-step beginner tutorial for the Claude Code desktop app: turn a resume into a personal website and publish it.
+- [Build an INSANE AI Second Brain With Antigravity! 🤯](https://www.youtube.com/watch?v=zbKiqi7T3C0): Julian Goldie SEO, Dec 9. How to build an AI second brain with Antigravity and an Obsidian knowledge vault, dashboard, and automated morning brief.
+- [Orca is the best AI coding tool ever](https://www.youtube.com/watch?v=u32SM-myNEw): Alex Finn, Dec 9. How to use and set up the Orca AI coding tool.
+- [A 100x Mode for Claude Code & Deepseek!](https://www.youtube.com/watch?v=N07NXboZQgo): AICodeKing, Dec 9. How the 100x Engineer skill and CLI works across eight stages, and how to install it with the pinned release and checksum.
+- [How I Do Spec Driven Development With Claude Code + Open Spec | Stop Vibe Coding in 2026](https://www.youtube.com/watch?v=6RVG04Zzmss): Nathan Sebhastian, Dec 8. How to do spec driven development with Claude Code and OpenSpec instead of vibe coding.
+- [Claude Has Outgrown Your Claude Code Setup (Fix This Now)](https://www.youtube.com/watch?v=-K91f75tYjU): Cole Medin, Dec 7. How to use the new harness audit in Claude Code to find and remove setup pieces that became dead weight or make the agent worse.
+- [How to Build a Coding Agent with LangSmith Managed Agents](https://www.youtube.com/watch?v=iMHmJ11AUNA): LangChain, Dec 7. Demo of building a coding agent with LangSmith Managed Agents that opens GitHub pull requests when tagged in Slack.
+- [These AI Coding Habits Are Holding Frontier Models Back](https://www.youtube.com/watch?v=aMRrKa24V84): Prompt Engineering, Dec 7. Method for replacing manual AI coding habits: a trimmed AGENTS.md / CLAUDE.md, auto mode with hard deny rules and a sandbox, and automatic checks with one orchestrator session.
+- [The NEW Google Gemini is Insane (Master it in 15 Minutes)](https://www.youtube.com/watch?v=4U6uNznuO98): Jeff Su, Dec 7. How to use Google Gemini through Antigravity: which model to default to, built-in Skills like /grill-me and /btw, privacy settings to change, and known caveats.
+- [How to Use Claude Code (Complete Beginner's Guide)](https://www.youtube.com/watch?v=ZMCwOIqCli8): Leon van Zyl, Dec 7. Complete beginner crash course on how to use Claude Code.
+- [Build your dream app with Claude in six steps](https://www.youtube.com/watch?v=p8Z2UkQp0HA): I versus AI, Dec 6. Six-step Claude app-building method: start from what irritates you, plan what you want, let Claude build with subagents, bug test, turn what it learned into skills, and iterate.
+- [Cursor Engineer's Fastest Growing Tool Is The Best Claude Code System](https://www.youtube.com/watch?v=NAcXnV03r_w): AI LABS, Dec 6. How to use the 100x system of 13 Claude Code skills that check every part of an app, including picking builder and judge models.
+- [Stop Giving AI Agents Full Access to Your PC](https://www.youtube.com/watch?v=-NpQm8EsyDE): David Bombal, Dec 6. Setup walkthrough for running Codex CLI inside Docker Sandboxes on Windows 11 or Ubuntu, then building and exposing a Node.js site and Express API.
+- [Docker made a VM?? (Docker Sandboxes)](https://www.youtube.com/watch?v=lOqIh3iZy6U): NetworkChuck, Dec 5. Installs Docker Sandboxes and runs Claude Code inside its own microVM sandbox (Tech category, AI agent tooling).
+- [This Is The Only Claude Code Tutorial You Ever Need](https://www.youtube.com/watch?v=Cm-aOd5qSyY): AI LABS, Dec 4. Beginner Claude Code tutorial from install to a live app, covering prompting, context, connectors, skills and subagents.
+- [39 Essential Claude Code Tricks in Just 17 Minutes](https://www.youtube.com/watch?v=hdFfDdPXRVk): Nate Herk | AI Automation, Dec 4. 39 Claude Code tricks in four levels: fixing your setup, talking to it better, managing it like an employee, and scaling it, covering auto mode, effort, artifacts, review panels, background sessions, /goal and /advisor.
+- [Turn Any Idea Into a Live App With Claude Code](https://www.youtube.com/watch?v=LqgvLRF5O4k): Leon van Zyl, Dec 4. Claude Code tutorial that builds and ships a web app with a database and Google sign-in using Git, GitHub issues and pull requests.
+- [WHAT? These 6 Skills can turn Claude Code into AN ENGINEERING SYSTEM](https://www.youtube.com/watch?v=Tdpf7fKePpo): AICodeKing, Dec 4. How to install Matt Pocock's Claude Code skills repo (plugins or npx skills) and run its setup skill, with wayfinder and to-tickets for planning.
+- [If I Had Claude Code, I'd Automate These 4 Things First](https://www.youtube.com/watch?v=Bfu4WyuaTq8): Julian Goldie SEO, Dec 4. Four Claude Code automations to set up first: a bug-bash swarm, goal mode, fan-out research, and build-review-verify.
+
+### Prompting, skills and usage optimization
+
+- [Claude Usage Limit? Do THIS Instead!](https://www.youtube.com/watch?v=cHitqg1uD8E): Julian Goldie SEO, Dec 15. Fixes for hitting Claude usage limits: avoid pasted data and large command output, trim tools and CLAUDE.md, use /clear and /compact, and find drains with /usage.
+- [Delete Your Agent Scaffolding in 10 Minutes](https://www.youtube.com/watch?v=ew9lW8ckbgQ): Developers Digest, Dec 12. Optimization lesson from Anthropic, Microsoft Research and Hatchery: deleting bloated system prompts, tool wrappers and vector memory can make agents smarter and cheaper.
+- [Claude Code Token Savers Don't Save Your Limit (Here's What Does)](https://www.youtube.com/watch?v=BWLfJhCxA78): Solo Swift Crafter, Dec 10. Explains what actually drains a Claude Code limit (busted prompt cache and oversized models) and the fixes that hold up.
+- [Claude Just Released the New Rules of How to Prompt it](https://www.youtube.com/watch?v=QvQciQvf9Zo): Nate Herk | AI Automation, Dec 9. Walks through Claude's agent harness anti-patterns and runs the free prompt audit on a Claude Code setup to cut wasted cost.
+- [Anthropic Engineers Just Fixed Claude and Nobody’s Talking About It](https://www.youtube.com/watch?v=ErWXbg3ac-Q): Austin Marchese, Dec 9. Four problems with Claude plugins and how to fix them: which connectors to turn off, how to save tokens, and how to build MCP tools right.
+- [Take Back Your AI Subscription. $20 Used to Last Me a Week.](https://www.youtube.com/watch?v=PyQ3sI1Gv2k): Matt Maher, Dec 8. Explains what drains an AI subscription and how prompt caching saves tokens, plus the habits that throw the cache away.
+- [Claude Skills Tutorial for Beginners](https://www.youtube.com/watch?v=mKqDoEfcEC4): Kevin Stratvert, Dec 7. Beginner tutorial on Claude Skills: try a skill, create and test a custom skill, update its rules, and connect Gmail to draft replies on a schedule.
+- [How to Reduce GPT-6 Astra AI Tokens by 80% (FREE)](https://www.youtube.com/watch?v=Ae7lQsMbuZA): Julian Goldie SEO, Dec 6. Free ways to cut GPT-6 Astra token usage: Headroom to compress what agents read, RTK to filter command output, Caveman for shorter outputs, plus two habits.
+- [SpaceX Engineer Explains: The New Rules of Building With AI](https://www.youtube.com/watch?v=M7DZS0WnrGA): Nate Herk | AI Automation, Dec 5. Five new rules for building with AI from a SpaceX engineer, including spending most tokens on proving the work is right, and how to use each rule.
+- [Stop Hitting Your Claude Code Limit (5 Fixes That Work)](https://www.youtube.com/watch?v=K4TK4E7434w): Eric Tech, Dec 5. Five fixes from Anthropic's Claude Code docs to make usage last: check /usage, match the model to the job, cheaper models for subagents, /clear and /compact to keep the prompt cache warm.
+- [Before You Upgrade Your Claude Plan, Watch This](https://www.youtube.com/watch?v=unpfg6GQScc): Julian Goldie SEO, Dec 5. Ten quick fixes to cut wasted Claude Code tokens before upgrading a plan: upload instead of paste, trim command output, cut unused tools, shorten CLAUDE.md.
+- [Anthropic's NEW Rules for Prompting Claude in 2027](https://www.youtube.com/watch?v=PI9w5yc3oxc): Austin Marchese, Dec 4. Anthropic's new prompting rules applied in practice: fix CLAUDE.md, add deny rules, tune Claude Code auto mode, and stop babysitting Claude.
+- [Claude Code Now Auto-Compacts at 400K. Don't Let It Pick the Cut](https://www.youtube.com/watch?v=fpda7OzGadY): Solo Swift Crafter, Dec 4. Technique for choosing where to compact Claude Code context yourself now that it auto-compacts near 400K, and why to check the agent's own summary.
+- [Never Hit Claude Usage Limit Again (6 Tested Tips)](https://www.youtube.com/watch?v=_z3WDyDkP5o): Nathan Sebhastian, Dec 4. Six tested tips to avoid hitting Claude Code usage limits by optimizing how conversation history and tokens are used.
+
+### Agents and automation workflows
+
+- [The ONLY ChatGPT Skydive Tutorial You Need: How To Use OpenAI Skydive For Beginners](https://www.youtube.com/watch?v=YmWBegZZRic): Charlie Chang, Dec 16. Beginner tutorial on turning on ChatGPT Skydive, the settings to change right away, and tasks like controlling apps, email, texts, calendar, building a website and shopping.
+- [Think Twice Before Giving Skydive Control of Your Computer](https://www.youtube.com/watch?v=PHURcA-M8a8): Mark Kashef, Dec 16. How to test ChatGPT Skydive's approval behavior safely with test playgrounds, exact prompts, and a Mac request history check.
+- [ChatGPT Skydive - Use Your Mac Just by Talking to It](https://www.youtube.com/watch?v=UAQsyKIem7w): Skill Leap AI, Dec 16. How ChatGPT Skydive works, who gets it, and six things done with it by voice.
+- [Learn 95% of Grok Bot in 15 Minutes](https://www.youtube.com/watch?v=mVKUWa68IdA): Sharbel A., Dec 16. Grok Bot tutorial from beginner to advanced, including how to teach Grok Bot a task of your own.
+- [ChatGPT Skydive Is Truly Insane (How I’m Using It)](https://www.youtube.com/watch?v=LWGo6K3vrM0): Paul J Lipsky, Dec 15. Tests ChatGPT Skydive across apps, starting with setup and settings, and covers limitations and cost.
+- [Hermes Agent: 6 Levels Explained!](https://www.youtube.com/watch?v=2yqZW2YOlI0): Julian Goldie SEO, Dec 14. Six levels of Hermes Agent, including reusable skills, voice control and Kanban agent teams.
+- [Deepseek Computer is here! + V4.1 Flash 1417 beats Astra,Opus!](https://www.youtube.com/watch?v=8FAaFj1eXz0): AICodeKing, Dec 14. Sets up Computer Use in DeepSeek Harness on a Mac and shows how to test and verify its actions.
+- [Script, automation or Claude? Pick in this order](https://www.youtube.com/watch?v=V_IhqFvVCLI): Mansel Scheffel, Dec 13. Decision order for choosing a script, automation, prompt, skill, chained skills, or agent for a task.
+- [Give Me 15 Minutes and I'll Make You Disgustingly Good With Hermes Agent](https://www.youtube.com/watch?v=CGaI4WC-hZs): Sharbel A., Dec 13. Explains every Hermes Agent concept in plain English: gateways, SOUL.md, AGENTS.md, skills, plugins, hooks and subagents.
+- [How to get the most out of Claude Duet](https://www.youtube.com/watch?v=GdhaI9s6Unc): Claude, Dec 12. Message-by-message walkthrough of one workday with Claude Duet, showing how to get the most out of it.
+- [How to Make Multiple AI Agents Work Together](https://www.youtube.com/watch?v=J56Frm61VxY): Julian Goldie SEO, Dec 11. Six levels of AI agents, from chat to skills to agent teams and autonomous agents, with the move to reach each next level.
+- [Make fast multimodal decisions with the Gemini Decisions API](https://www.youtube.com/watch?v=E02Hngge0zI): Google for Developers, Dec 11. Introduces the Gemini Decisions API and getting started with the Google GenAI SDK: yes/no, choice and score questions with calibrated confidence.
+- [Master 97% of Claude Duet in Under 23 Minutes](https://www.youtube.com/watch?v=tDE2FVehUw4): Nate Herk | AI Automation, Dec 10. Walkthrough of every part of Claude Duet: Tasks, Make, channels, and the cloud browser.
+- [Build decision workflows with Decisions API](https://www.youtube.com/watch?v=8Goad9DKtM0): OpenAI, Dec 9. Short how-to on using OpenAI's Decisions API to route support tickets and set a confidence threshold for human review.
+- [Anthropic Just Dropped a NEW Playbook for Building AI Agents (copy this)](https://www.youtube.com/watch?v=cxQjxcMecFA): Mansel Scheffel, Dec 8. Walks through Anthropic's playbook for building AI agents in five phases: pick the job, write it down, build and prove it, go live, keep it working.
+- [Fix Your Broken Automations Fast](https://www.youtube.com/watch?v=NCOgolWocKY): Matt Williams, Dec 7. Tests n8n self-healing workflows and shows the setup for running the n8n AI Assistant on a self-hosted instance.
+- [Orca Bots: The Free, Open-Source Grok Bot Alternative](https://www.youtube.com/watch?v=n0OoyqI__Qg): lustoykov, Dec 7. Walkthrough of Orca Bots: creating a first bot, settings, permissions, schedules, memory, connecting to Slack, and templates.
+- [Claude Managed Agents in 14 Minutes](https://www.youtube.com/watch?v=bpCoNCabjXI): Developers Digest, Dec 7. How to get a Claude Managed Agent running in TypeScript or a single markdown file with the ant CLI, plus how pricing works.
+- [31 Life-Changing Ways To Use Hermes Agent In 2027](https://www.youtube.com/watch?v=a12Gpoowjfs): Sharbel A., Dec 6. 31 setups, prompts and workflows for using the open-source Hermes Agent at home, with family, money and business.
+- [I Finally Understand ChatGPT Dots (It’s Scary Good)](https://www.youtube.com/watch?v=djB-2L5STiA): Riley Brown, Dec 4. Walkthrough of the ROCKETS framework for delegating ongoing jobs to a ChatGPT dot: what to hand off, what needs approval, and when to get updates.
+- [Grok Bot Agents - Full Tutorial for Beginners](https://www.youtube.com/watch?v=7pb-RT4ADA8): Sabrina Ramonov 🍄, Dec 4. Beginner tutorial to set up a Grok Bot team (a chief of staff plus email, bills and marketing bots) with three simple prompts.
+- [The New Hermes Desktop App Is Here (9 Features Worth Knowing)](https://www.youtube.com/watch?v=gmvmOC8bvGk): Percy Kintu | AI Made Simple, Dec 4. Hands-on tour of the Hermes 1.0.0 Desktop App: layouts, chatting with agents, connections and skills, settings, and where Hermes runs.
+- [Getting started with dots](https://www.youtube.com/watch?v=HyOg_PdrvGg): OpenAI, Dec 4. How to set up and personalize a ChatGPT dot, connect email and calendar, and hand off a first task.
+- [The Latency Budget - 3 Agent Patterns](https://www.youtube.com/watch?v=ggIiousIwMo): Sam Witteveen, Dec 4. Builds three agent patterns around an agent's latency budget, showing how faster inference changes what fits in that budget.
+- [Give Me 11 Minutes, You'll Finally Understand AI Agents & Skills](https://www.youtube.com/watch?v=Pbn-i8GBU2E): Grace Leung, Dec 4. Explains AI agents and skills and shows how to build your first skill in 3 steps and when to add a custom agent, no coding required.
+- [How I Automate Facebook Ads With Claude AI](https://www.youtube.com/watch?v=mQ0WB1lDc74): Julian Goldie SEO, Dec 4. How to automate Facebook ads with Claude via the official Meta connector: connector setup, safety approvals, pixel and conversion tracking, and ad copy.
+
+### MCP and tools
+
+- [Claude Code + Blender: The Future of 3D Design? Real Construction Plans!](https://www.youtube.com/watch?v=duPfG8C9B-c): DIY Smart Code, Dec 12. How to connect Claude to Blender with the official Blender MCP server: install the add-on, connect with one setup prompt, and build 3D models.
+- [Nano Banana 3 Is Insane: Layers, 8K, SVG, Fonts](https://www.youtube.com/watch?v=KMWCwsnSCQ0): Creator Magic, Dec 9. Builds a Nano Banana 3 workflow through the Zapier MCP in Claude that splits a picture into layers and runs precise edits.
+- [You’re Only Using 10% of Your Gemini Plan](https://www.youtube.com/watch?v=p8z7mUx4uck): Mark Kashef, Dec 8. Connects Google Colab MCP inside T3 Code and walks through six cloud GPU workflows with timings, prompts and compute costs.
+- [Here’s How I Use Higgsfield MCP Inside GPT-6 Astra](https://www.youtube.com/watch?v=1Zq4axKcuKQ): Julian Goldie SEO, Dec 4. How to connect Higgsfield MCP inside GPT-6 Astra in four setup steps so the agent directs video generation.
+- [This Is the BEST Feature in Your Gemini Plan](https://www.youtube.com/watch?v=nOk4XbwZvwE): Mark Kashef, Dec 4. How to use the Google Colab Compute Units bundled with paid Gemini plans by connecting the Colab MCP to an AI desktop app to offload heavy jobs from chat.
+
+### Local models and fine-tuning
+
+- [How I Fine-Tune Open-Weight Models (My full workflow)](https://www.youtube.com/watch?v=NcqrqO_AvHs): Ras Mic, Dec 16. Full workflow for fine-tuning open-weight models.
+- [Your Google Plan Let's You Run Uncensored AI, Here's How (FREE GPUs)](https://www.youtube.com/watch?v=gWvH8c5mAkU): lustoykov, Dec 15. Where to find the free Google Colab GPUs included in Google AI plans and how to use them.
+- [I Built a Free Local AI for Data Analysis](https://www.youtube.com/watch?v=dyuctqKqy74): Thu Vu, Dec 13. How to use local AI for data analysis with Qwen 4, Ollama and OpenCode.
+- [FREE Ollama AI Website Chatbot: It Got This Wrong](https://www.youtube.com/watch?v=3MEyfCN0rmA): Mervin Praison, Dec 12. Full setup for a free website chatbot with Ollama and LangBot: install, pull a model, teach it business facts, and embed it.
+- [How to Build a Local AI Data Analyst (Ollama + Qwen4 + OpenCode)](https://www.youtube.com/watch?v=LszVq4fnXSA): Thu Vu, Dec 11. How to build a local AI data analyst with Ollama, Qwen 4 and OpenCode so sensitive data stays offline.
+- [Ollama + Qwen 4 Is a Really Good AI You Can Run for Free](https://www.youtube.com/watch?v=7zcfc0TbCj8): Leon van Zyl, Dec 10. Beginner Ollama tutorial for running Qwen 4 locally: hardware, setup, and speed tips like context length, a custom Modelfile and reasoning effort.
+- [My New Default Local Coder (Opus+Qwen4-35B-A3B) is CRAZY!](https://www.youtube.com/watch?v=82fUvn4OwKY): AICodeKing, Dec 10. Sets up the open-weight Qwen4-35B-A3B locally with Ollama in PandaCode's Local Models feature and walks through the sandbox and composer.
+- [Local AI: 32 Concepts That Put You Ahead of 95% of People](https://www.youtube.com/watch?v=EFBZtInCA-A): lustoykov, Dec 9. Explains 32 local AI concepts across the model, quantization, hardware, software, inference and fine-tuning.
+- [Msty Nexus Training | Fine-Tune Your Local Models](https://www.youtube.com/watch?v=KBrPhje0poU): Msty AI, Dec 9. Walkthrough of fine-tuning a local model in Msty Nexus: add a dataset, run the fine-tune, and compare with the original model.
+- [How to Fine-Tune Qwen 4 Step by Step (Nvidia B300): Real Results](https://www.youtube.com/watch?v=VC47BpF_GM4): Mervin Praison, Dec 8. Step-by-step fine-tuning of Qwen 4 on an NVIDIA B300, with real GPU-hour costs and results.
+- [Local AI In 19 Minutes](https://www.youtube.com/watch?v=evmxl4KGqbY): Tina Huang, Dec 7. Step-by-step guide to running and building with local AI models.
+- [Local AI Memory (build with me)](https://www.youtube.com/watch?v=nPeqb7so9L4): Tina Huang, Dec 5. Build-along for a local AI memory system running on a Raspberry Pi.
+
+### App builders
+
+- [GPT-6.3 ASTRA Built My UNREAL Mech Game in 2 Days (Full Workflow)](https://www.youtube.com/watch?v=BjvgKNxYkUo): Chong-U - AI Oriented Dev, Dec 16. Full workflow for building an Unreal mech game with GPT-6.3 Astra using four prompt templates.
+- [Decide What to Build Next With Bolt.new Using Your Customer Feedback](https://www.youtube.com/watch?v=pB__uAWqmLI): Bolt․new, Dec 12. Bolt.new tutorial on deciding what to build next from customer feedback: gather feedback, count people not messages, and find the blocking problem.
+- [Migrate ANY Project to Replit](https://www.youtube.com/watch?v=Qv-dJO0n3YM): Replit, Dec 11. Repeatable playbook for migrating existing projects into Replit: ZIP, GitHub, secrets, integrations, security scans, domains and publishing.
+- [How to Use Replit Missions: Turn Ambitious Goals into Outcomes](https://www.youtube.com/watch?v=wI-sYSBQP1k): Replit, Dec 11. How to set up and run a Replit Mission: define the outcome, agree the contract, track progress, and verify the result.
+- [Build a Sale Page and a Week of Emails in Bolt.new That Sound Like Your Brand](https://www.youtube.com/watch?v=BD_ms-LDTRI): Bolt․new, Dec 11. Bolt.new workshop that builds a sale page, reservation form and a week of brand-voice emails and posts.
+- [I Built & Shipped (ANOTHER) Unreal Game Using Gemini 4 Neon in 3 Days...](https://www.youtube.com/watch?v=3K_fHL6gmEU): Chong-U - AI Oriented Dev, Dec 10. Workflow for building an Unreal Engine game with Gemini 4 Neon using five prompt commands, from idea to release.
+- [How to Build an AI App with ChatGPT (Vibe Coding Tutorial)](https://www.youtube.com/watch?v=5KWimZU7qVg): AI Master, Dec 10. Vibe coding tutorial that builds a meeting transcription app with ChatGPT and a transcription API without writing code.
+- [Turn the Work You Do by Hand Into Software With Bolt.new](https://www.youtube.com/watch?v=GW7DfWKWMz0): Bolt․new, Dec 9. Bolt.new tutorial on turning manual business work into simple software (Tech category, AI app builder).
+- [Find Out If Your App Is Working With Bolt.new by Tracking the Five Numbers That Matter](https://www.youtube.com/watch?v=j08n55D6H2o): Bolt․new, Dec 5. Bolt.new tutorial on tracking five key numbers from your app's data to see where users drop off.
+- [Build your first Site | Getting Started with ChatGPT Sites · Ep. 1](https://www.youtube.com/watch?v=tivikEpFTIY): OpenAI, Dec 4. Builds a first app with ChatGPT Sites, with the tip to ask ChatGPT for three layouts before it starts building.
+
+### AI for productivity and Office
+
+- [Claude's New Projects Upgrade in 3 Mins](https://www.youtube.com/watch?v=kURrLTACMzk): I versus AI, Dec 16. Sets up a new Claude Project and walks through the coordinator, cloud threads, shared memory, context tab and settings.
+- [How to Manage Email with AI (Gmail, Outlook, Apple)](https://www.youtube.com/watch?v=WY6oZBOjsg8): Simpletivity with Scott Friesen, Dec 15. How to manage email with AI in Gmail, Outlook and Apple Mail using SaneBox AI features.
+- [How to use the NEW Copilot Workspaces - Full Tutorial (Formerly Copilot Notebooks)](https://www.youtube.com/watch?v=UIlCHSW_ii8): Mike Tholfsen, Dec 14. Full tutorial on Microsoft Copilot Workspaces (formerly Copilot Notebooks).
+- [15 Mind Blowing Ways to Use Claude in 2027](https://www.youtube.com/watch?v=8ccw0DznyRQ): Nate Herk | AI Automation, Dec 13. 15 real ways people use Claude, each with what they did and the exact prompt to try it.
+- [Claude Can Help Run Your Business in 31 Ways!](https://www.youtube.com/watch?v=YkYr3hC7QO4): Julian Goldie SEO, Dec 11. 31 business jobs Claude can do, and how Claude skills turn each job into one line.
+- [How to Use Gemini 4 Neon: Full Tutorial](https://www.youtube.com/watch?v=Ov1u-C2TuF4): Skill Leap AI, Dec 11. Step-by-step tutorial on using Gemini 4 Neon, including choosing it in the model picker, with every prompt used.
+- [Claude Apps Tutorial: How to Build an App with Claude (No Code)](https://www.youtube.com/watch?v=7J8pd9QiiCA): AI Master, Dec 11. Tutorial on turning Claude artifacts into installable desktop apps with no code, building five examples.
+- [3 Brand New Claude Features - Explore, Profiles, and Apps](https://www.youtube.com/watch?v=xOf5t-UPcmQ): Futurepedia, Dec 11. How to use Claude's Explore page for artifacts, Claude profiles, and installing an artifact as a desktop app.
+- [Claude’s New Projects Will Truly Change How You Work](https://www.youtube.com/watch?v=7xobCdCPdlU): Ben AI, Dec 11. Explains and sets up the new Claude Projects, where one manager agent runs chats, remembers feedback and runs scheduled tasks.
+- [Stop Watching Tutorials - Build These 5 Projects to 10x Your Claude Setup](https://www.youtube.com/watch?v=OopVmTQMh_s): Austin Marchese, Dec 11. Five Claude Projects to build: your own feed, a board of advisors, a searchable knowledge base, Ask Person, and a chief of staff.
+- [How to Lock Copilot Chat to ONLY use the Study and Learn agent](https://www.youtube.com/watch?v=DkzzrEtHmDc): Mike Tholfsen, Dec 10. Step-by-step tutorial for IT admins to lock Microsoft Copilot Chat to the Study and Learn agent for students.
+- [Anthropic Just Dropped 6 MASSIVE Features (Master them in 20 minutes)](https://www.youtube.com/watch?v=s5QNBNHzFEw): Ben AI, Dec 9. How to use six new Claude features: turning artifacts into AI-powered apps, editing instructions and memory from the side panel, running a project through one manager agent, skills inside connectors, and themes.
+- [How to Build a 1 Person Business with Antigravity + Gemini 4 Neon](https://www.youtube.com/watch?v=WZnqMpdHEL0): Sabrina Ramonov 🍄, Dec 8. How to use Antigravity with Gemini 4 Neon to write scripts, design carousels, and caption shorts for a week of content.
+- [I Let AI Plan My Week From My 400-Task Backlog](https://www.youtube.com/watch?v=inS3Cp6jHQM): Simpletivity with Scott Friesen, Dec 8. How to use Amplenote's AI Plan Builder to prioritize projects and schedule tasks from a large backlog.
+- [How I Actually Use Copilot to Do Real Work](https://www.youtube.com/watch?v=PxXEfwIa73Y): Lisa Crosbie, Dec 7. Shows a real Copilot workflow end to end: notes from a keynote, organizing screenshots, and producing a finished summary.
+- [Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)](https://www.youtube.com/watch?v=Bn8KTbHqeXY): AI Master, Dec 6. Beginner-to-pro tutorial on Claude Artifacts for turning answers into tools, boards, sheets, dashboards and docs.
+- [Claude Projects 2.0 Just Changed Again (Master It in 19 Minutes)](https://www.youtube.com/watch?v=zG8LaUrgQHY): Mansel Scheffel, Dec 4. Sets up Claude Projects 2.0 from scratch: one project per business area, context, instructions and memory, coordinator threads, thread commands, and scheduled tasks.
+- [How to Use Microsoft Copilot in Outlook - 2027 Tutorial for Beginners](https://www.youtube.com/watch?v=_TPnQwieQfE): Kevin Stratvert, Dec 4. Step-by-step beginner tutorial for Microsoft 365 Copilot in Outlook, including how Work IQ uses context from email, meetings, Teams and documents.
+
+### Image, video, voice and 3D
+
+- [How To Start Making Cinematic AI Commercials In 2027 (FULL Guide)](https://www.youtube.com/watch?v=uzipPXd0Tug): Pat Simmons, Dec 16. Full guide to making cinematic AI commercials, with every prompt step by step and a shot library for references.
+- [Build a Real-Time AI Avatar with Gemini 4 + LiveKit](https://www.youtube.com/watch?v=-bL153t2U1M): Prompt Engineering, Dec 16. How to build a real-time AI avatar with Gemini 4 Live and LiveKit: architecture, avatar tools, and deployment.
+- [How to Make AI Videos with Claude (Step-by-Step Tutorial)](https://www.youtube.com/watch?v=nLa604CHPWo): Kevin Stratvert, Dec 16. Step-by-step beginner tutorial on making AI videos with Claude, including connecting Claude to Higgsfield.
+- [How to Build Anything in Minecraft with Claude AI](https://www.youtube.com/watch?v=3XYXhCtIHtU): Kevin Stratvert, Dec 15. How to turn a text prompt or photo into a Minecraft Bedrock build with Claude AI and load it with a Structure Block (Tech category, AI tool).
+- [How This AI Influencer Made $213k in 90 Days](https://www.youtube.com/watch?v=OBdj83WWOvM): Sabrina Ramonov 🍄, Dec 13. Step-by-step build of an AI influencer avatar with HeyGen, ChatGPT and Blotato using the MONKS method.
+- [7 Claude Code Video Edits to Try in Blotato ContentSkills](https://www.youtube.com/watch?v=9moAOBeuWRk): Sabrina Ramonov 🍄, Dec 13. Seven Claude Code video edit styles in Blotato ContentSkills, each with the /edit command to run it.
+- [Claude Makes Faceless Shorts Now (Forget Seedance)](https://www.youtube.com/watch?v=r0stDyNyM2E): AI Andy, Dec 13. Step-by-step method for making faceless videos with Claude writing the film in code: consistent characters, a style library, and custom styles.
+- [MAGI-2 Tutorial: How to Make AI Videos for FREE (Seedance Alternative)](https://www.youtube.com/watch?v=3Gev0WsDcXo): AI Master, Dec 13. Tutorial on using the MAGI-2 video model from scratch, with exact prompts for six styles (anime, cinematic, product ad, social, VFX, 3D).
+- [I Built a FREE AI Video Editor with Claude Code](https://www.youtube.com/watch?v=zRfuG9NG55Y): Sabrina Ramonov 🍄, Dec 11. Tutorial on editing videos with Claude Code and ContentSkills: faceless videos, raw footage to shorts, and copying a viral video's style.
+- [New FREE local "Nanobanana" is here. 4K + precise editing](https://www.youtube.com/watch?v=UceVAUQfJmU): AI Search, Dec 10. Review and tutorial on installing and using Ideogram 4.6 in ComfyUI for free local image generation and editing.
+- [How to Use Nano Banana 3](https://www.youtube.com/watch?v=RUnmuAvYsqM): Kevin Stratvert, Dec 9. Step-by-step guide to creating and editing images with Nano Banana 3 in Gemini: recolor objects, change text, remove objects, transparent images.
+- [Forget Blender. ThreeJS + Claude Is The NEW AI Video Meta](https://www.youtube.com/watch?v=a23gfI0mVqw): Chase AI, Dec 9. Five-step workflow for directing AI video with Claude Code, Three.js and Higgsfield: shot list, grey box, references, prompt, render and fix.
+- [Nano Banana 3 Just Changed Claude Web Design Forever](https://www.youtube.com/watch?v=7DuqiSJj5kA): Nate Herk | AI Automation, Dec 8. How to pair Nano Banana 3 with Claude Code and a Scrollcraft skill to build layered scroll websites, including connecting a Google AI Studio API key.
+- [How I Turn My Articles Into Videos With AI (No Recording, No Editing)](https://www.youtube.com/watch?v=6da5serOgWs): Eduards Ruzga, Dec 7. Method for turning an article into a video with an AI agent: HTML/CSS page recreation, virtual camera, ElevenLabs narration, Playwright frame rendering and FFmpeg assembly.
+- [The #1 Claude Video Editing Workflow Just Dropped](https://www.youtube.com/watch?v=EYzW3slyG24): Chase AI, Dec 7. Six-step workflow for editing videos with Claude Code: setup, rough cut, storyboard, edit and notes, sound design, final render.
+- [Blender AI Modeling: How to Make 3D Models with AI (Full Tutorial)](https://www.youtube.com/watch?v=Y8z-wGKZL1k): AI Master, Dec 7. Full tutorial using Varco 3D's AI agent to generate separate props, refine geometry and materials, and bring the assets into Blender for a final scene.
+- [FULL Higgsfield AI Course for Beginners in 2027! (Become a PRO!)](https://www.youtube.com/watch?v=0MJ-IJ7CZrE): AI Master, Dec 5. Full beginner course on Higgsfield AI, from a single image to a finished ad across its image, video and audio models.
+- [AI Video Editing 1 Hour Course (+ how to make money with it)](https://www.youtube.com/watch?v=5C_l4yBFeq8): Nick Saraev, Dec 5. One-hour course on AI video editing, plus how to make money with it.
+- [The Secret Workflow That Makes Claude a 3D Genius](https://www.youtube.com/watch?v=H5YzNSF2j0U): Chase AI, Dec 4. Six-step workflow for 3D work with Claude: concept gallery, parts file of real numbers, section-by-section Blender build by agents, blind checking agents, rented GPU render farm, web port.
+- [How to Use Claude AI to Automate Content Creation (Step-by-Step Guide)](https://www.youtube.com/watch?v=Pv6fZ6Xc1tQ): AI Master, Dec 4. Step-by-step method to automate video content creation in Claude: a channel-aware project plus six stages from idea to publishing.
+
+### Evals, verification and security
+
+- [Hill climbing with Claude Code](https://www.youtube.com/watch?v=rjI-Xieb9v8): Claude, Dec 15. How to use evals and hill climbing with Claude Code, and how to fix five common problems that make an eval score misleading.
+- [AI Evals Explained: Traces, Error Analysis & LLM Judges](https://www.youtube.com/watch?v=WlCz8NFnyM4): Prompt Engineering, Dec 14. Explains AI evals: traces, error analysis, synthetic data, automated evals, and LLM-as-a-judge with checks that the judge can be trusted.
+- [AI Evals Explained: Learn How to Test AI Agents in 30 Minutes](https://www.youtube.com/watch?v=bAw-UlDoL3A): Nathan Sebhastian, Dec 11. Explains AI evals and walks through building evals for an agent, including the three ways to grade an AI output.
+- [My AI Is Wrong Half the Time. My Code Isn't.](https://www.youtube.com/watch?v=eDqttd_kCG0): Eric Tech, Dec 11. Six-stage process for reviewing AI-written code so the agent that wrote it does not get the final say, including TDD and browser tests.
+- [Why Your AI Agent Fails (And How to Fix It)](https://www.youtube.com/watch?v=xwr8C8KlCmw): VinciBits, Dec 9. Long tutorial on agent evals: writing cases in YAML, code graders that check the ledger, a 20-line eval runner, and reading failures.
+- [Can You Really Trust an LLM Judge? Agent Eval Questions, Answered](https://www.youtube.com/watch?v=ft1asCiFVGM): LangChain, Dec 7. Answers ten agent eval questions, including where to start and when a check belongs in code versus an LLM judge, using LangSmith.
+- [AI Vendor Risk Assessment: How to Evaluate AI Vendors](https://www.youtube.com/watch?v=pTrTOqs4RJs): StormWind Studios, Dec 6. Step-by-step AI vendor risk assessment: write verifiable security requirements, document intended use, compare vendors and license tiers against the same evidence, and hold deployment until gaps close.
+- [Formal verification for coding agents: a complete guide](https://www.youtube.com/watch?v=V549brOY5ow): Warp, Dec 4. Guide to three levels of formal verification for coding agents: property-based testing with fast-check, TLA+ sequence model checking, and proofs with Bend and Lean.
+
+### Workshops and talks
+
+- [Hands-on Gitar: An AI Code Verification Agent for Your CI - Taylor Luttrell-Williams, Sonar](https://www.youtube.com/watch?v=d9EXwn1Eshs): AI Engineer, Dec 16. Hands-on workshop on Gitar, an AI code verification agent for CI: review rules, automated fixes, failure diagnosis and merge controls.
+- [Build Your First Kiro Crew App - Arundeep Nagaraj & Dan Kiuna, AWS](https://www.youtube.com/watch?v=5jxA7FRxFso): AI Engineer, Dec 16. Workshop building a Kiro Crew app that turns a backlog into a board for triage, fixes and review with parallel agents.
+- [Agentic Code Review with Omnigent - Elise Gonzales & Bradford Chang, Databricks](https://www.youtube.com/watch?v=TqWEJhxcWzk): AI Engineer, Dec 13. Workshop on agentic pull request review with Omnigent, GitHub Actions and review policies, including bounded automated repairs.
+- [AFK Engineering (Part 2): Gemini Managed Agents - Philipp Schmid, Google DeepMind](https://www.youtube.com/watch?v=8y9S9nh60zQ): AI Engineer, Dec 9. Workshop building a GitHub pull request reviewer with Gemini Managed Agents, skills and remote MCP, keeping credentials outside the sandbox.
+- [Build Your Own Agent Harness with eve and Vercel - Owen Kephart, Vercel](https://www.youtube.com/watch?v=8ySD9XA19_Y): AI Engineer, Dec 8. Workshop on building an agent harness with eve and Vercel: tools, skills, approval policies, permissions, durable execution, sandboxes and evaluations.
+- [One Rule, One Throwaway Skill: Agent Migrations with ast-grep - Justin Poehnelt, Helen’s Foundry](https://www.youtube.com/watch?v=BLXKd0IUqM8): AI Engineer, Dec 7. Technique for agent-driven code migrations using ast-grep static analysis rules, shrinking ignore lists, and one-rule throwaway skills.
 
 ## Ojo
 
