@@ -35,6 +35,20 @@ Single-page tracker of the sites, tools, repos and resources I use. Last updated
 - [How to run an agent research lab](https://www.attentionheads.ai/p/how-to-run-an-agent-research-lab) — Attention Heads
 - [Claude Code Docs](https://code.claude.com/docs) — index at `llms.txt`; site search API at `/.well-known/search?q={query}` for agents
 
+- [Which Claude Code command should you run before merge? /code-review, /ship or /steward](https://x.com/i/article/2133619849419018240) (X Article by Daniel San / @dani_avila7, [X post](https://x.com/i/status/2133644119692239063), [quoted article post](https://x.com/i/status/2133636234295828596), added 2026-12-17). All three run locally in your Claude Code session, in your clone, with your git and gh sign-ins. They are local commands, not the org-wide Claude Ship or PR Steward agents.
+
+  | Command | What it does | Use it when |
+  | --- | --- | --- |
+  | `/code-review` | Reviews the branch commits not yet on the remote default branch plus uncommitted changes to tracked files, and reports bugs. Nothing leaves your machine. One review, no PR, no waiting on CI. | You want a second pass before you commit or open a PR, you are reviewing a teammate's branch or PR and want findings rather than actions, or you want to decide yourself what gets fixed. |
+  | `/ship` | Commit, push, open the PR as you, run `/code-review` on the change, then watch the PR until it is ready to merge. | Your change is finished and you want it in front of reviewers, your CI is flaky or slow, or you will keep working in a second clone while the first gets the PR to green. |
+  | `/steward` | Only the watch: checks, comments and fixes on a PR that is already open. Skips commit, push and review. | You opened the PR yourself (own template or draft), Claude already reviewed the change, or a watch stopped and you want to restart it. |
+
+  - **`/code-review` details:** effort level from low to max (`/code-review high`); low gives a few high-confidence findings, max starts many reviewers and costs more. `--fix` applies findings to your working tree; `--comment` posts them as inline PR comments.
+  - **`/ship` details:** the commit message is written from the session conversation, with a few seconds to press Esc before the commit and again before the push. If you are on the default branch it creates a new branch first. Review effort defaults to high; pass another level, e.g. `/ship low`.
+  - **The watch (`/ship` and `/steward`):** Claude works on its own review findings, failing checks (reads GitHub Actions logs and re-runs failed jobs), merge conflicts, and comments from reviewers it trusts (on GitHub, people with write access). It pushes fixes and answers threads, but never approves or merges; Claude Code blocks merge, approve, auto-merge and force-push commands while it acts. The watch ends when the PR is merged or closed, or after seven days, and it also ends if you close the session, check out another branch, or press Esc. Add a trusted review bot with `+`, e.g. `/steward +my-lint-bot`.
+  - **Caveats:** run a watch only where you trust everyone who can merge to the base branch or push to your branch, because they can end up running programs on your computer with your credentials. `/ship` checks file names for secrets (such as `.env`), not their contents. If auto-merge is on, a Claude action that satisfies the rules (like resolving a thread) can trigger the merge. Keep the session open, the computer awake and the branch checked out, since Claude edits the same checkout you do.
+  - **Author's advice:** adopt these one step at a time rather than jumping straight to full automation.
+
 ## Video guides
 
 Click a thumbnail to watch.
