@@ -97,6 +97,8 @@ Tools that run, manage or switch between coding agents.
 
 ## Agent skills and plugins
 
+- [How to fix your CLAUDE.md in four steps](https://x.com/free_ai_guides/status/2133593323818688738): AI Guides explains how Anthropic’s [CLAUDE.md Improver](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-md-management/skills/claude-md-improver/SKILL.md) finds the repo’s instruction files, grades them, and shows proposed edits for approval. Useful for tightening project context without rewriting every file by hand.
+
 Skills, plugins and rule sets that change how a coding agent works.
 
 - [Ponytail](https://github.com/DietrichGebert/ponytail): makes an AI agent think like "the laziest senior developer" and skip code it doesn't need to write; checks existing features and standard tools first, then changes only what's needed (from [@so_ainsight, Dec 17, 2026 list](https://x.com/i/status/2133399295529464161))
