@@ -133,6 +133,12 @@ Skills, plugins and rule sets that change how a coding agent works.
 
 Running teams of agents, and putting AI assistants into chat apps or workflows.
 
+- [Everett](https://github.com/raitoxlol/everett): Hand off local work and follow replies across Claude Code, Codex, OMP, Pi and Hermes, with delivery options varying by harness. [Author’s post](https://x.com/Raitox_tech/status/2133847439421411831)
+- [one-conv](https://github.com/ClementWalter/one-conv-cli): Send direct messages between running agents, organize discussions by topic and watch exchanges in a shared workspace. [Author’s post](https://x.com/ClementWalter/status/2133973472988844235)
+- [Constella Superagent](https://x.com/taayjuss/status/2133245519401287685): Use a Mac board to move shared artifacts through separate planning, review and build stages.
+- [Claude Code cross-session messaging](https://code.claude.com/docs/en/features-overview#cross-session-messaging): Pass findings or warnings between your running Claude Code sessions while they work. [Demo](https://x.com/adocomplete/status/2132551198972739675)
+- [Council of High Intelligence](https://github.com/0xNyk/council-of-high-intelligence): Have agents form independent arguments, challenge one another and reach a verdict on a design decision. [Original post](https://x.com/tom_doerr/status/2101263906823880899)
+- [Open Cross-session](https://github.com/leeguooooo/open-cross-session): Message Claude Code, Codex and Pi sessions directly or [launch Claude Code or Codex in a visible Rex pane](https://github.com/leeguooooo/open-cross-session/releases/tag/v0.9.40) and request milestone replies.
 - [LangBot](https://github.com/langbot-app/LangBot): open-source platform for adding AI assistants to chat apps like Discord, Slack, LINE and Telegram; supports auto-replies based on internal documents and plugins (from [@so_ainsight, Dec 17, 2026 list](https://x.com/i/status/2133399295529464161))
 - [Sellbird](https://github.com/ethanplusai/sellbird): sales assistant that runs on your own Claude or ChatGPT plan; finds prospects and their contacts, verifies contact details, and drafts cold emails (sent only after your approval) (from [@so_ainsight, Dec 17, 2026 list](https://x.com/i/status/2133399295529464161))
 - [Superbot](https://github.com/davidondrej/superbot): team of AI bots, each with a name, a job, its own memory and a computer, and cron routines for scheduled runs (posted by @gittrend_io, added 2026-12-18 from X)
@@ -316,6 +322,7 @@ read this entire repo and list the 5 places where a silent bug or race condition
 
 Articles, docs and guides.
 
+- [Niraj’s shared whiteboard for coding agents](https://x.com/nirajkvinit/status/2133610472456990927): Learn how shared inboxes and read receipts let Claude Code, Codex and Antigravity wake one another only when action is needed.
 - [Shoumya Vishwakarma’s five-tool roundup](https://x.com/Shoumya23/status/2133890256235794926): Use Humanizer to edit AI prose, Context Mode to limit tool output in agent context, AiToEarn to publish across platforms, X Post Reader to read posts, and Muse XKit to search X and explore replies.
 - [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/): Anthropic’s guide to setting up long-running Claude Code sessions with permission rules, sandboxed commands, and cloud environments. [Original bookmark](https://x.com/henokcrypto/status/2133680259098923430).
 - [How to run an agent research lab](https://www.attentionheads.ai/p/how-to-run-an-agent-research-lab): Attention Heads
