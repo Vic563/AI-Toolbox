@@ -302,6 +302,14 @@ Then do that, not a nicer version of mine. If it needs money or an account from 
 If it's a question, a chore or a one line fix, or I say it has to be my way, just do it.
 ```
 
+### Repo Bug Audit Prompt
+
+Source: [@Prayag12B post](https://x.com/i/status/2133980796520378832) (added 2026-12-18). Finds real P1 bug code paths with exact line numbers in an AI-built repo. Run it on a repo to list the 5 places a silent bug or race condition is most likely to hit in prod.
+
+```text
+read this entire repo and list the 5 places where a silent bug or race condition is most likely to hit in prod. ignore style, linting, and missing comments. only show bugs you can prove from the actual code paths, and write one failing test for the worst one.
+```
+
 ## Research and reading
 
 - [Antigravity CLI Agent View](https://antigravity.google/blog/agent-view-in-antigravity-cli/): Google’s walkthrough of the split-screen agent manager in Antigravity CLI 1.6.0 for keeping track of local and cloud sessions and seeing which ones need attention. [Original bookmark](https://x.com/shengzheyao/status/2133661211745304881).
