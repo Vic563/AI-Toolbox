@@ -51,4 +51,4 @@ Single-page tracker of the sites, tools, repos and resources I use. Last updated
 | [lippy](https://github.com/Vic563/lippy) | Silently mouth text at your Mac's webcam; Lippy types it |
 | [PiG-V](https://github.com/Vic563/PiG-V) | Go port of the Pi coding agent (TypeScript codebase) |
 
-> Keep this repository **private**. This file renders as the single tracker page on my GitHub profile.
+> Keep this repository **private**. Single-page tracker of everything I use; update this file as tools change.
