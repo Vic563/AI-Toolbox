@@ -386,6 +386,7 @@ Videos below are AI how-to uploads from Dec 4 to Dec 17, 2026, grouped by topic 
 - [Turn Any Idea Into a Live App With Claude Code](https://www.youtube.com/watch?v=LqgvLRF5O4k): Leon van Zyl, Dec 4. Claude Code tutorial that builds and ships a web app with a database and Google sign-in using Git, GitHub issues and pull requests.
 - [WHAT? These 6 Skills can turn Claude Code into AN ENGINEERING SYSTEM](https://www.youtube.com/watch?v=Tdpf7fKePpo): AICodeKing, Dec 4. How to install Matt Pocock's Claude Code skills repo (plugins or npx skills) and run its setup skill, with wayfinder and to-tickets for planning.
 - [If I Had Claude Code, I'd Automate These 4 Things First](https://www.youtube.com/watch?v=Bfu4WyuaTq8): Julian Goldie SEO, Dec 4. Four Claude Code automations to set up first: a bug-bash swarm, goal mode, fan-out research, and build-review-verify.
+- [Rethinking Claude Code Best Practices: Lydia Hallie, Anthropic](https://www.youtube.com/watch?v=vlfCjWuv4es): AI Engineer, Nov 11. Lydia Hallie of Anthropic explains which Claude Code best practices still help with the Claude 5.5 models, what is worth keeping, and what you no longer need to think about.
 
 ### Prompting, skills and usage optimization
 
