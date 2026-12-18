@@ -1,6 +1,6 @@
 # Victor's Sites & Tools
 
-Single-page tracker of the sites, tools, repos and resources I use. Last updated 2026-12-17.
+Single-page tracker of the sites, tools, repos and resources I use. Last updated 2026-12-18.
 
 ## Private backups on this account
 
@@ -32,11 +32,55 @@ Single-page tracker of the sites, tools, repos and resources I use. Last updated
 
 ## Video guides
 
-- [youtube.com/watch?v=uGon_IFPOpc](https://www.youtube.com/watch?v=uGon_IFPOpc)
-- [youtube.com/watch?v=0I8RT2icZRY](https://www.youtube.com/watch?v=0I8RT2icZRY)
-- [youtube.com/watch?v=i6Z0oLwGB7Q](https://www.youtube.com/watch?v=i6Z0oLwGB7Q)
-- [youtube.com/watch?v=goxyQs0ioQ4](https://www.youtube.com/watch?v=goxyQs0ioQ4)
-- [youtube.com/watch?v=42RGDIcHfAs](https://www.youtube.com/watch?v=42RGDIcHfAs)
+Click a thumbnail to watch.
+
+<table>
+<tr>
+<td width="260" valign="top"><a href="https://www.youtube.com/watch?v=uGon_IFPOpc"><img src="https://i.ytimg.com/vi/uGon_IFPOpc/hqdefault.jpg" width="240" alt="This New Release Just Gave Claude Code Its Own Skydive"></a></td>
+<td valign="top">
+<b><a href="https://www.youtube.com/watch?v=uGon_IFPOpc">This New Release Just Gave Claude Code Its Own Skydive</a></b><br>
+<sub>AI LABS · 13:07 · Dec 17, 2026</sub><br><br>
+OpenAI Skydive lets ChatGPT see your screen and click and type for you while you talk, but only inside ChatGPT. This video installs <b>Freefall</b>, a free, open-source version that runs on Claude Code, changes 3 settings, and puts it to work on a real app.<br><br>
+<b>Topics:</b> Mac voice and screen agent · Skydive alternative · Claude Code
+</td>
+</tr>
+<tr>
+<td width="260" valign="top"><a href="https://www.youtube.com/watch?v=0I8RT2icZRY"><img src="https://i.ytimg.com/vi/0I8RT2icZRY/hqdefault.jpg" width="240" alt="Give me 8 minutes and I'll slap your Claude into shape"></a></td>
+<td valign="top">
+<b><a href="https://www.youtube.com/watch?v=0I8RT2icZRY">Give me 8 minutes and I'll slap your Claude into shape</a></b><br>
+<sub>I versus AI · 7:56 · Dec 17, 2026</sub><br><br>
+Rules in CLAUDE.md are suggestions Claude can skip, but hooks are enforced. Explains what Claude Code hooks are, walks through every point where one can run from your prompt to Claude's reply, and shows the hooks used daily, including one that guards against deleting files and the ones that didn't work.<br><br>
+<b>Topics:</b> Claude Code hooks · hook lifecycle · guardrails
+</td>
+</tr>
+<tr>
+<td width="260" valign="top"><a href="https://www.youtube.com/watch?v=i6Z0oLwGB7Q"><img src="https://i.ytimg.com/vi/i6Z0oLwGB7Q/hqdefault.jpg" width="240" alt="Built My Own Skydive for Mac and it beats OpenAI's Skydive (really)"></a></td>
+<td valign="top">
+<b><a href="https://www.youtube.com/watch?v=i6Z0oLwGB7Q">Built My Own Skydive for Mac and it beats OpenAI's Skydive (really)</a></b><br>
+<sub>AICodeKing · 8:34 · Dec 17, 2026</sub><br><br>
+Introduces <b><a href="https://github.com/aicodeking/PandaDive">PandaDive</a></b>, a Mac agent that runs a command, edits a file or fetches a page before it touches the mouse, so it can finish jobs faster than screen-clicking Skydive. Compares the two on 2048, email, RSS and website demos. Works offline with GUI-Owl or with Claude Code, Codex or Gemini, and the app shrank from 311 MB to under 2 MB.<br><br>
+<b>Topics:</b> Mac computer-use agent · tools vs screen clicks · PandaComputer-1 model
+</td>
+</tr>
+<tr>
+<td width="260" valign="top"><a href="https://www.youtube.com/watch?v=goxyQs0ioQ4"><img src="https://i.ytimg.com/vi/goxyQs0ioQ4/hqdefault.jpg" width="240" alt="Memex: Spec-Driven Tool for Team Agentic Coding"></a></td>
+<td valign="top">
+<b><a href="https://www.youtube.com/watch?v=goxyQs0ioQ4">Memex: Spec-Driven Tool for Team Agentic Coding</a></b><br>
+<sub>AI Coding Daily · 18:09 · Dec 17, 2026</sub><br><br>
+A look at <b><a href="https://www.memex.ai/">Memex</a></b>, a shared layer between a team and its coding agents (Claude Code, Cursor, Copilot, Codex). It holds the team's decisions and standards so agents query them over MCP instead of grepping markdown, raise decisions they shouldn't make alone, and alert the right teammate when code drifts from the spec.<br><br>
+<b>Topics:</b> spec-driven development · team agent context over MCP
+</td>
+</tr>
+<tr>
+<td width="260" valign="top"><a href="https://www.youtube.com/watch?v=42RGDIcHfAs"><img src="https://i.ytimg.com/vi/42RGDIcHfAs/hqdefault.jpg" width="240" alt="There's a New (Better?) Way to Automate the Browser"></a></td>
+<td valign="top">
+<b><a href="https://www.youtube.com/watch?v=42RGDIcHfAs">There's a New (Better?) Way to Automate the Browser</a></b><br>
+<sub>Exe Dev · 4:27 · Dec 16, 2026</sub><br><br>
+Demos <b><a href="https://github.com/boldsoftware/shoulder">Shoulder</a></b>, a tool that makes an LLM see exactly what you're looking at, in the terminal or the browser, so it can help with or automate what's on your screen.<br><br>
+<b>Topics:</b> browser automation · sharing your screen context with an LLM
+</td>
+</tr>
+</table>
 
 ## Other repos
 
