@@ -147,6 +147,7 @@ Running teams of agents, and putting AI assistants into chat apps or workflows.
 - [RocketRide](https://github.com/rocketride-org/rocketride-server): open-source AI agent runtime and meta-harness for multi-agent pipelines, with a C++ engine (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [OpenAutark](https://github.com/teydra/OpenAutark): local-first desktop app where a manager agent delegates tasks to specialist AI agents (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [intentic](https://github.com/intentic/intentic): multi-agent workspace for running Claude Code, Codex, Cursor and other coding agents in sandboxes (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
+- [Omega](https://github.com/future-agi/omega): open-source TypeScript framework for long-running, self-improving autonomous AI agents and agent teams with durable workflows, webhooks, schedules and Slack triggers (posted by @gittrend_io, added 2026-12-18 from X)
 - [Orkas](https://github.com/Orkas-AI/Orkas): local-first multi-agent desktop app where a Commander agent coordinates other agents (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 
 ## Desktop, voice and computer-use agents
@@ -193,6 +194,7 @@ MCP servers, browser and CLI tools, and utilities agents call.
 - [REA (Reverse Engineer Anything)](https://github.com/morluto/rea): reverse engineering toolkit for AI coding agents covering binaries, Electron apps, websites, .NET, APKs and firmware, with Ghidra, IDA and Hopper integration and MCP setup (posted by @NikolaiHri60143, added 2026-12-18 from X)
 - [zword](https://github.com/sai2fast/zword): reverse engineering engine that decompiles every function in a binary for AI agents, with a native MCP server and answers that cite the original bytes (posted by @gittrend_io, added 2026-12-18 from X)
 - [Infisical](https://github.com/Infisical/infisical): open-source platform for managing secrets, certificates and access, including credentials used by AI agents (posted by @so_ainsight, added 2026-12-18 from X)
+- [svgdiagram](https://github.com/tonyzedginidze/svgdiagram): 1,073 publication-grade SVG editorial diagram templates that AI agents can render locally from JSON via CLI, stdio MCP server, Agent Skill or JS SDK (posted by @opensrc_ai, added 2026-12-18 from X)
 
 ## Memory and context
 
@@ -244,6 +246,7 @@ Video, image, music, 3D and speech tools.
 - [Sculta](https://github.com/wrong-nebula/sculta): pure-Rust 3D modeling engine that lets AI agents build and export models, with zero-GPU renders and SVG blueprints (posted by @gittrend_io, added 2026-12-18 from X)
 - [ai-studio-skill](https://github.com/scrolltide/ai-studio-skill): skill that builds scroll-driven landing pages from nine real source builds, checked with screenshots at scroll checkpoints (posted by @gittrend_io, added 2026-12-18 from X)
 - [Game-Anything](https://github.com/HKUDS/Game-Anything): AI tool that turns learning topics into interactive browser games (posted by @gittrend_io, added 2026-12-18 from X)
+- [Popost](https://github.com/PopostAI/popost): turns links from TikTok, Instagram, YouTube and 10+ platforms into editable video and image-carousel projects to remake locally with AI agents, with 200+ templates (posted by @gittrend_io, added 2026-12-18 from X)
 
 ## AI apps and applied AI
 
