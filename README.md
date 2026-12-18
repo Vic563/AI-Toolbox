@@ -56,6 +56,15 @@ Click a thumbnail to watch.
 
 <table>
 <tr>
+<td width="260" valign="top"><a href="https://www.youtube.com/watch?v=bs5dZr_g2NU"><img src="https://i.ytimg.com/vi/bs5dZr_g2NU/hqdefault.jpg" width="240" alt="This NEW Prompting Technique Will Make You Better Than 99% of Claude Users"></a></td>
+<td valign="top">
+<b><a href="https://www.youtube.com/watch?v=bs5dZr_g2NU">This NEW Prompting Technique Will Make You Better Than 99% of Claude Users</a></b><br>
+<sub>Chase AI · 11:24 · Dec 17, 2026</sub><br><br>
+Chase AI argues that asking for too little caps what AI gives you, and that the fix is ambitious prompting: ask for 100x faster or 100x better, or use Shopify CEO Tobi Lütke's "cracked engineer" prompt that says someone already found the improvement. On his AI video editing skill, "make it 100 times better and 100 times faster" cut HD rendering from 30 minutes to 9 to 13 minutes and raised layout error detection from 23 to 67 of 68 cases, and the cracked engineer prompt with Astra 6.3 persistent mode made repeated clip preparation 315 times faster. He also covers why big asks push models past small edge fixes and Felix Rieseberg's four types of ambition (speed, altitude, depth and range), and shows it working on subjective goals like making sound design 1,000 times better.<br><br>
+<b>Topics:</b> ambitious prompting · Claude Code and Codex · asking for more
+</td>
+</tr>
+<tr>
 <td width="260" valign="top"><a href="https://www.youtube.com/watch?v=uGon_IFPOpc"><img src="https://i.ytimg.com/vi/uGon_IFPOpc/hqdefault.jpg" width="240" alt="This New Release Just Gave Claude Code Its Own Skydive"></a></td>
 <td valign="top">
 <b><a href="https://www.youtube.com/watch?v=uGon_IFPOpc">This New Release Just Gave Claude Code Its Own Skydive</a></b><br>
