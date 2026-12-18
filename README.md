@@ -1,6 +1,6 @@
 # Victor's Sites & Tools
 
-Single-page tracker of the sites, tools, repos and resources I use. Last updated 2026-12-18.
+Single-page tracker of the sites, tools, repos and resources I use. Last updated 2026-12-17.
 
 ## Private backups on this account
 
