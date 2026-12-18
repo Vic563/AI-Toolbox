@@ -14,6 +14,7 @@ Single-page tracker of the sites, tools, repos and resources I use, grouped by c
 - **Agents and automation**
   - [Agent orchestration, multi-agent and chat bots](#agent-orchestration-multi-agent-and-chat-bots)
   - [Desktop, voice and computer-use agents](#desktop-voice-and-computer-use-agents)
+    - [Open-source OpenAI Skydive alternatives](#open-source-openai-skydive-alternatives)
   - [MCP servers and agent tools](#mcp-servers-and-agent-tools)
   - [Memory and context](#memory-and-context)
 - **Models and media**
@@ -135,6 +136,27 @@ Agents that control a computer by voice, text or screen actions.
 - [Claude Quick Write](https://claude.com/changelog/dictate-with-quick-write): Dictate into other apps at the cursor with Claude’s desktop beta on macOS, Windows, or Linux (X11). [Original bookmark](https://x.com/robj3d3/status/2133626172122755463).
 - [OpenSky](https://github.com/saadkamal/opensky): open-source desktop agent controlled by voice or text; opens apps, clicks, scrolls and types across windows on macOS, Windows and Linux, and works offline with Ollama and Whisper (posted by @gittrend_io, added 2026-12-18 from X)
 - [Heard](https://github.com/heardlabs/heard): macOS app that reads your coding agent's progress aloud, speaking a short summary when Claude Code or Codex finishes or fails; runs locally with Kokoro (posted by @gittrend_io, added 2026-12-18 from X)
+
+### Open-source OpenAI Skydive alternatives
+
+Free, open-source versions and alternatives to OpenAI Skydive (the voice and screen agent in the ChatGPT Mac app), found in X posts.
+
+- [Freefall](https://github.com/walidboulanouar/freefall): MIT-licensed voice and screen agent for macOS that works with any model, including local ones; you talk, it clicks, types and scrolls in your apps (posted by [@jameswebX](https://x.com/i/status/2133805181318189123) and [@Israfilv2](https://x.com/i/status/2133561001505358088), added 2026-12-18 from X)
+- [Open Skydive](https://github.com/Anil-matcha/open-skydive): open-source voice and screen agent for macOS that drives the mouse and keyboard with your own API key, a local model, or your ChatGPT or Claude subscription (posted by [@thembyogi](https://x.com/i/status/2133896780110873014), added 2026-12-18 from X)
+- [DeskDive](https://github.com/lymvista/DeskDive): small (about 17 MB) Rust alternative to OpenAI Skydive for Linux, Windows and macOS, with fast screen capture, MCP support, and DeepSeek, Gemini Live, Ollama or any model (posted by [@weiwei2018831](https://x.com/i/status/2133779506615947270) and [@uk_indiehack_JP](https://x.com/i/status/2133866873192358206), added 2026-12-18 from X)
+- [iCode Dive](https://github.com/icodehq/icode-dive): voice-first, local-first computer-use harness that checks actions before running them and works with Claude Code, Codex, Gemini CLI, Cursor and other coding agents (posted by [@ronin_unbound](https://x.com/i/status/2133196446132236394) and [@TaishiYamada99](https://x.com/i/status/2133398024944775208), added 2026-12-18 from X)
+- [Dive Makeup](https://github.com/web-casa/divemakeup): Go alternative to OpenAI Skydive (about 30 MB) for macOS, Windows and Linux, with real-time voice, screen annotation you can click through, and your own model (posted by [@Wavequester](https://x.com/i/status/2133898327162794216) and [@bei351009016](https://x.com/i/status/2133886340898984362), added 2026-12-18 from X)
+- [localdive](https://github.com/EschatiaLabs/localdive): fully local alternative to OpenAI Skydive that listens, answers, points and clicks using local models on macOS, Windows and Linux (posted by [@mertkayaai](https://x.com/i/status/2133674400029573531) and [@AinreekAI](https://x.com/i/status/2133932486753398904), added 2026-12-18 from X)
+- [Stardive](https://github.com/DanielOu1208/stardive): open-source Skydive-style voice agent that operates an iPhone in real time, running on the phone itself (posted by [@imnotchalk](https://x.com/i/status/2133826626731577606) and [@claudecode330](https://x.com/i/status/2133768083538145520), added 2026-12-18 from X)
+- [airglide](https://github.com/castor639/airglide): open-source Skydive alternative for voice desktop control (posted by [@castorgpu](https://x.com/i/status/2133910666226385004), added 2026-12-18 from X)
+- [MiniSkydive](https://github.com/MiG-NJU/MiniSkydive): open-source exploration of OpenAI Skydive: a Mac desktop assistant that starts acting while you are still speaking (posted by [@vtaohu](https://x.com/i/status/2133806765246480847) and [@shahabuilds](https://x.com/i/status/2133933985692614658), added 2026-12-18 from X)
+- [OpenDive](https://github.com/BOT-HARI-01/opendive): voice and screen desktop agent for Linux, macOS and Windows using Gemini Live, OpenAI Realtime, OpenRouter or local Whisper (TypeScript and Electron) (posted by [@AinreekAI](https://x.com/i/status/2133932486753398904), added 2026-12-18 from X)
+- [NanoSkydive](https://github.com/TianyuCodings/NanoSkydive): about 900 lines: two off-the-shelf vision models and one small loop that drive a desktop, a web page or a robot arm on macOS and Linux (posted by [@actualviber](https://x.com/i/status/2133637949552197728), added 2026-12-18 from X)
+- [benson](https://github.com/kenveroworks/benson): native Swift Skydive alternative for macOS with fully local voice, bring your own key, and a focus on privacy (posted by [@shahabuilds](https://x.com/i/status/2133933985692614658), added 2026-12-18 from X)
+- [openSkydive](https://github.com/ThinkFlowLab/openSkydive): control your desktop by voice, text or MCP with any model, on macOS, Windows and Linux (posted by [@yunaik_](https://x.com/i/status/2133827307475447909), added 2026-12-18 from X)
+- [Open Voice Cursor](https://github.com/voice-cursor/open-voice-cursor): open-source, fast voice control for your Mac (posted by [@jerrybigmoney](https://x.com/i/status/2133581711581778043), added 2026-12-18 from X)
+- [Freefall for Windows](https://github.com/lingdujieshuo/freefall-windows): Windows version of Freefall that connects to local open-source vision models through llama.cpp or Ollama (posted by [@lingdujiemi](https://x.com/i/status/2133907597673853392), added 2026-12-18 from X)
+- [Awesome Skydive Alternatives](https://github.com/manuelpaulo/awesome-skydive-alternatives): curated comparison of open-source alternatives to OpenAI Skydive by platform, models, local support, safety and maturity (posted by [@BhDrManusH](https://x.com/i/status/2133615714120638585), added 2026-12-18 from X)
 
 ## MCP servers and agent tools
 
