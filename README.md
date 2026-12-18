@@ -26,12 +26,6 @@ Single-page tracker of the sites, tools, repos and resources I use. Last updated
 
 - [Qwen4-35B-A3B-Uncensored-Heretic-v3 (GGUF)](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF) — uncensored Heretic v3 GGUF quant of Qwen4 35B (A3B MoE)
 
-## Agent harnesses & tools
-
-| Tool | What it does |
-| --- | --- |
-| [HarnessRouter](https://github.com/HarnessRouter/harnessrouter) | Self-hosted Docker server providing a unified OpenAI Responses-compatible API and web Console over 35 agent harnesses (Claude Code, Codex, Hermes, Pi, Oh My Pi, DeepSeek) with persistent sessions and Custom local/proxy provider routing |
-
 ## Research & reading
 
 - [How to run an agent research lab](https://www.attentionheads.ai/p/how-to-run-an-agent-research-lab) — Attention Heads
