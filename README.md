@@ -84,6 +84,8 @@ My own projects.
 
 ## Coding agents and harnesses
 
+- [PI-Desktop](https://github.com/vastsa/PI-Desktop): A local-first desktop workspace that keeps coding agents, models, plugins, and projects together across macOS, Windows, and Linux. [Original bookmark](https://x.com/GitTrend0x/status/2133819573686145429).
+
 Tools that run, manage or switch between coding agents.
 
 - [Orca](https://github.com/stablyai/orca): runs several AI agents in parallel on your existing Claude Code or Codex accounts; give instructions from Slack or GitHub and review the diff before merging the result (from [@so_ainsight, Dec 17, 2026 list](https://x.com/i/status/2133399295529464161))
@@ -209,6 +211,8 @@ End-user AI apps and AI applied to specific fields.
 
 ## Agent evals and debugging
 
+- [claude-devtools](https://github.com/matt1398/claude-devtools): Reads local Claude Code logs to inspect tool calls, subagents, transcripts, and token usage. Useful when diagnosing an agent run without adding an API wrapper. [Original bookmark](https://x.com/hsianghui/status/2133614613564694634).
+
 - [Fast Anything](https://github.com/EL4CTEO/fast-anything): An open-source CLI that profiles a slow command, benchmarks proposed fixes in an isolated copy, and shows the diff, time saved, and memory cost before you apply changes. It also offers a Claude Code plugin and MCP server. [Source: Charly Wargnier on X](https://x.com/DataChaz/status/2133850452467040604).
 
 Benchmarks, failure analysis and reliability checks for agents.
@@ -255,6 +259,8 @@ If it's a question, a chore or a one line fix, or I say it has to be my way, jus
 ```
 
 ## Research and reading
+
+- [Antigravity CLI Agent View](https://antigravity.google/blog/agent-view-in-antigravity-cli/): Google’s walkthrough of the split-screen agent manager in Antigravity CLI 1.6.0 for keeping track of local and cloud sessions and seeing which ones need attention. [Original bookmark](https://x.com/shengzheyao/status/2133661211745304881).
 
 Articles, docs and guides.
 
