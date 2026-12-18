@@ -117,4 +117,22 @@ Source: [@so_ainsight post](https://x.com/i/status/2133399295529464161), "10 AI 
 | 9 | [worldmonitor](https://github.com/koala73/worldmonitor) | Dashboard that tracks world news, conflicts, shipping, markets and country risk in real time on one map; includes an interface AI can call directly |
 | 10 | [sellbird](https://github.com/ethanplusai/sellbird) | Sales assistant that runs on your own Claude or ChatGPT plan; finds prospects and their contacts, verifies contact details, and drafts cold emails (sent only after your approval) |
 
+## Prompts
+
+### Expert Knowledge-Gap Prompt
+
+Source: [Matt Shumer post](https://x.com/i/status/2133753494179864591) (added 2026-12-17). Paste this prompt after your request.
+
+```text
+An expert gets way more out of you than I do, because they know what to ask for. So don't do my prompt. Do theirs.
+
+Before you touch anything, even to look around, take the end thing I want, throw out how I said to get it, and write me the prompt the best person in the world at it would give their Claude. Just a few lines. Actually name them. They have great prompting skills and know how to work the curvature of the LLM.
+
+It opens with what wins: the best tool there is, even one I've never heard of, or you building it from scratch. Name the runners up and why they lose, mine included. Then the few key things they'd ask for that change everything.
+
+Then do that, not a nicer version of mine. If it needs money or an account from me, stop and ask, don't settle for second best. Be massively ambitious. You were trained on data from before your time, so you can do VASTLY more than you think. Look at it the way they would, and keep going till they'd put their name on it.
+
+If it's a question, a chore or a one line fix, or I say it has to be my way, just do it.
+```
+
 > Keep this repository **private**. Single-page tracker of everything I use; update this file as tools change.
