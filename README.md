@@ -4,6 +4,8 @@ Single-page tracker of the sites, tools, repos and resources I use, grouped by c
 
 ## Contents
 
+- **My agents**
+  - [My agents](#my-agents)
 - **My repos and backups**
   - [Private backups on this account](#private-backups-on-this-account)
   - [Mirrored repos (private, not forks)](#mirrored-repos-private-not-forks)
@@ -43,6 +45,18 @@ Single-page tracker of the sites, tools, repos and resources I use, grouped by c
   - [Ojo](#ojo)
 
 Entries marked **[OJO]** are on the watch list. Entries added from the X repo feeds name the account that posted them.
+
+## My agents
+
+These are the seven coding agents I use day to day.
+
+- [Pi](https://pi.dev): minimal, extensible terminal coding agent (repo: earendil-works/pi, formerly badlogic/pi-mono)
+- [OMP](https://github.com/can1357/oh-my-pi): oh-my-pi, a terminal coding agent built on Pi with extra built-in tools
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent): Nous Research's self-improving agent that builds skills and memory from experience
+- [Factory Droid](https://factory.com): Factory's Droid coding agent for the terminal, IDE and CI
+- [Claude Code](https://github.com/anthropics/claude-code): Anthropic's agentic coding tool for the terminal, IDE and desktop
+- [Codex](https://github.com/openai/codex): OpenAI's coding agent for the terminal, IDE and cloud
+- [Antigravity](https://antigravity.google): Google's agent-first development platform with an editor, CLI and agent manager
 
 ## Private backups on this account
 
