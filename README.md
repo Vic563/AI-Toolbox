@@ -345,10 +345,11 @@ Demos <b><a href="https://github.com/boldsoftware/shoulder">Shoulder</a></b>, a 
 </tr>
 </table>
 
-Videos below are AI how-to uploads from Dec 4 to Dec 16, 2026, grouped by topic and newest first within each group.
+Videos below are AI how-to uploads from Dec 4 to Dec 17, 2026, grouped by topic and newest first within each group.
 
 ### Claude Code and coding agents
 
+- [Amazon Ergo Tutorial: How to Use Amazon’s New AI Model (Beginner to Pro)](https://www.youtube.com/watch?v=3AWLlp0uvO4): AI Master, Dec 17. Step-by-step Amazon Ergo tutorial: key settings, five real builds with costs, and how to plug Ergo into Codex and Claude Code.
 - [How to build a software factory - full walkthrough](https://www.youtube.com/watch?v=xOApfT-zMQ0): Warp, Dec 16. Full walkthrough of building a software factory from scratch as YAML and Markdown with Factory Blueprints and the Open Factory Spec.
 - [Stop Using One AI at a Time (Do This Instead)](https://www.youtube.com/watch?v=40fRFV6Yu4A): Chase AI, Dec 16. How to install and use the free Council skill that makes Claude Code, Codex and Gemini check each other's work.
 - [Claude Code's Product Lead just open-sourced his Factory setup!](https://www.youtube.com/watch?v=ZI-ptTg3tDE): AICodeKing, Dec 16. Walks through ten Claude Code tips from Addy Osmani: whole-build asks, a coordinator, a verify skill, subagents, TLA+, cloud sessions and compaction.
@@ -404,6 +405,18 @@ Videos below are AI how-to uploads from Dec 4 to Dec 16, 2026, grouped by topic 
 
 ### Agents and automation workflows
 
+- [Someone Rebuilt OpenAI's Skydive in Rust](https://www.youtube.com/watch?v=dC2XuPzVEAg): Chase AI, Dec 17. Shows DeskDive, an open-source Rust alternative to OpenAI Skydive for voice desktop control, with a Claude Code prompt that installs and configures it.
+- [Gemini Notebook is Now a POWERFUL AI Agent!](https://www.youtube.com/watch?v=HOuBgoiF0xY): Julian Goldie SEO, Dec 17. Six systems for turning Gemini Notebook into an AI agent team for code, spreadsheets, marketing and research.
+- [NEW OpenBot Update is ABSURD!](https://www.youtube.com/watch?v=LDFsN5f0v0E): Julian Goldie SEO, Dec 17. How to use the OpenBot update to have AI agents build, auto-refresh and publish live dashboards, including the step most people miss.
+- [GPT-6 Astra + Meta Ads Automation Changes EVERYTHING!](https://www.youtube.com/watch?v=XF9Qik_qqQA): Julian Goldie SEO, Dec 17. How to use GPT-6 Astra inside Agent OS to build a Meta Ads control room that monitors campaigns and drafts creatives and copy.
+- [Open Source ChatGPT Skydive Alternative Is INSANE (FREE!) 🤯](https://www.youtube.com/watch?v=_erJy5D-wmA): Julian Goldie SEO, Dec 17. How to set up Freefall, a free open-source voice and screen agent for Mac, and its four modes.
+- [NEW Hermes Mobile App is INSANE! 🤯](https://www.youtube.com/watch?v=sIUKDdK8mWw): Julian Goldie SEO, Dec 17. How to connect the Hermes Agent mobile app to Hermes on your own computer and use routines, live voice and approvals.
+- [Hermes Agent Mobile Is Finally Here: Full Setup Guide](https://www.youtube.com/watch?v=E_e4nm6QwME): Sharbel A., Dec 17. Step-by-step Hermes Agent phone setup: get the real app, choose cloud or your own computer, connect it, and what to set up first.
+- [Anthropic's New Rules for Building 24/7 AI Agents](https://www.youtube.com/watch?v=0GFJIq8QNbY): Nate Herk | AI Automation, Dec 17. Breaks down Anthropic's playbook for always-on AI agents into five parts (event inbox, timers, memory, outbox, permissions) and when a simple automation is the better choice.
+- [Google Gemini Agent Tutorial (FREE)](https://www.youtube.com/watch?v=9lP8adok1t0): Kevin Stratvert, Dec 17. Step-by-step tutorial for Google Gemini Agent: connect Gmail, Calendar and Drive, draft replies, set price alerts and continue on your phone.
+- [Hermes App: Best Features (Hermes Agent Mobile Apple + Android)](https://www.youtube.com/watch?v=fOV909IpMQw): Percy Kintu | AI Made Simple, Dec 17. Walkthrough of downloading the official Hermes Agent mobile app, connecting it to your own Hermes agent, and setting up routines and model switching.
+- [NEW Gemini Chrome Features Change EVERYTHING! 😱](https://www.youtube.com/watch?v=jIzrLkG5OGI): Julian Goldie SEO, Dec 17. How to use new Gemini in Chrome features: Gemini Skills, custom skills from your own files, Auto Browse for multi-step tasks, and connecting Gmail and Calendar.
+- [NEW Hermes Agent OS Is CRAZY! 🤯](https://www.youtube.com/watch?v=fykNOoJqmYk): Julian Goldie SEO, Dec 17. How to set up Hermes Agent OS and add tools by pasting a GitHub link, with checks before installing.
 - [The ONLY ChatGPT Skydive Tutorial You Need: How To Use OpenAI Skydive For Beginners](https://www.youtube.com/watch?v=YmWBegZZRic): Charlie Chang, Dec 16. Beginner tutorial on turning on ChatGPT Skydive, the settings to change right away, and tasks like controlling apps, email, texts, calendar, building a website and shopping.
 - [Think Twice Before Giving Skydive Control of Your Computer](https://www.youtube.com/watch?v=PHURcA-M8a8): Mark Kashef, Dec 16. How to test ChatGPT Skydive's approval behavior safely with test playgrounds, exact prompts, and a Mac request history check.
 - [ChatGPT Skydive - Use Your Mac Just by Talking to It](https://www.youtube.com/watch?v=UAQsyKIem7w): Skill Leap AI, Dec 16. How ChatGPT Skydive works, who gets it, and six things done with it by voice.
@@ -441,6 +454,8 @@ Videos below are AI how-to uploads from Dec 4 to Dec 16, 2026, grouped by topic 
 
 ### Local models and fine-tuning
 
+- [NVIDIA Nemotron 3.5 Decision Ollama Setup: Free Local AI vs Google?](https://www.youtube.com/watch?v=orw_feTb_Yo): Mervin Praison, Dec 17. Step-by-step Ollama setup for NVIDIA Nemotron 3.5 Decision 8B: pull, run from the terminal, and call the local API.
+- [Loyal 6GB Setup: FREE Local AI - Stop Paying Cloud?](https://www.youtube.com/watch?v=Kuahg9h0DK4): Mervin Praison, Dec 17. Step-by-step local setup of the Loyal 6GB compressed model in 3 commands, with catches to check before installing.
 - [How I Fine-Tune Open-Weight Models (My full workflow)](https://www.youtube.com/watch?v=NcqrqO_AvHs): Ras Mic, Dec 16. Full workflow for fine-tuning open-weight models.
 - [Your Google Plan Let's You Run Uncensored AI, Here's How (FREE GPUs)](https://www.youtube.com/watch?v=gWvH8c5mAkU): lustoykov, Dec 15. Where to find the free Google Colab GPUs included in Google AI plans and how to use them.
 - [I Built a Free Local AI for Data Analysis](https://www.youtube.com/watch?v=dyuctqKqy74): Thu Vu, Dec 13. How to use local AI for data analysis with Qwen 4, Ollama and OpenCode.
@@ -456,6 +471,8 @@ Videos below are AI how-to uploads from Dec 4 to Dec 16, 2026, grouped by topic 
 
 ### App builders
 
+- [NEW Stitch Update is CRAZY GOOD!](https://www.youtube.com/watch?v=AXddqo6h3x8): Julian Goldie SEO, Dec 17. Step-by-step look at Google Stitch: build multi-screen apps from one prompt, edit single components without breaking layouts, and rebrand a project.
+- [GPT-6.3 Astra + Codex = Full SEMrush Clone In 10 Mins ($0.04)](https://www.youtube.com/watch?v=5WygZY275GE): Income stream surfers, Dec 17. How to build a local SEMrush/Ahrefs-style rank tracker with GPT-6.3 Astra in Codex connected to the DataForSEO API.
 - [GPT-6.3 ASTRA Built My UNREAL Mech Game in 2 Days (Full Workflow)](https://www.youtube.com/watch?v=BjvgKNxYkUo): Chong-U - AI Oriented Dev, Dec 16. Full workflow for building an Unreal mech game with GPT-6.3 Astra using four prompt templates.
 - [Decide What to Build Next With Bolt.new Using Your Customer Feedback](https://www.youtube.com/watch?v=pB__uAWqmLI): Bolt․new, Dec 12. Bolt.new tutorial on deciding what to build next from customer feedback: gather feedback, count people not messages, and find the blocking problem.
 - [Migrate ANY Project to Replit](https://www.youtube.com/watch?v=Qv-dJO0n3YM): Replit, Dec 11. Repeatable playbook for migrating existing projects into Replit: ZIP, GitHub, secrets, integrations, security scans, domains and publishing.
@@ -469,6 +486,10 @@ Videos below are AI how-to uploads from Dec 4 to Dec 16, 2026, grouped by topic 
 
 ### AI for productivity and Office
 
+- [Access your dot on Apple Watch](https://www.youtube.com/watch?v=c0lNaI0BaUM): OpenAI, Dec 17. How to reach your ChatGPT dot from Apple Watch by updating the iPhone app and adding a watch face shortcut.
+- [NEW Claude Update is Absolutely WILD!](https://www.youtube.com/watch?v=uYCjavqJ6-E): Julian Goldie SEO, Dec 17. Step-by-step setup of Claude's widget update to build custom home screen widgets from text prompts and pull in app data.
+- [How to Use Canva Cora AI - Tutorial for Beginners](https://www.youtube.com/watch?v=clO4rbIsl7Q): Kevin Stratvert, Dec 17. Beginner tutorial for Canva Cora AI: finding it, writing design prompts, and making presentations, social posts and quizzes.
+- [How to Use ChatGPT Projects](https://www.youtube.com/watch?v=zRtpsKzt5mc): Kevin Stratvert, Dec 17. Beginner tutorial on ChatGPT Projects: create a project, add files and instructions, manage project memory and share it.
 - [Claude's New Projects Upgrade in 3 Mins](https://www.youtube.com/watch?v=kURrLTACMzk): I versus AI, Dec 16. Sets up a new Claude Project and walks through the coordinator, cloud threads, shared memory, context tab and settings.
 - [How to Manage Email with AI (Gmail, Outlook, Apple)](https://www.youtube.com/watch?v=WY6oZBOjsg8): Simpletivity with Scott Friesen, Dec 15. How to manage email with AI in Gmail, Outlook and Apple Mail using SaneBox AI features.
 - [How to use the NEW Copilot Workspaces - Full Tutorial (Formerly Copilot Notebooks)](https://www.youtube.com/watch?v=UIlCHSW_ii8): Mike Tholfsen, Dec 14. Full tutorial on Microsoft Copilot Workspaces (formerly Copilot Notebooks).
@@ -490,6 +511,12 @@ Videos below are AI how-to uploads from Dec 4 to Dec 16, 2026, grouped by topic 
 
 ### Image, video, voice and 3D
 
+- [I Built a Faceless Channel That Edits Itself With Claude (Muse Video 2)](https://www.youtube.com/watch?v=GxenUklt84k): Prompt Engineer 48, Dec 17. Workflow for a faceless channel video using Muse Video 2 with Claude through the Higgsfield MCP connector, including a beginner prompt and fixing a failed scene.
+- [GPT-6.3 Astra FINALLY Solved Video Editing...](https://www.youtube.com/watch?v=uKhoC9S5zMs): Riley Brown, Dec 17. How to edit videos with GPT-6.3 Astra in Codex: prompts, using old videos as templates, and having Astra review and fix its own edits.
+- [ChatGPT Makes Videos Now?](https://www.youtube.com/watch?v=pK4otouZWrI): Skill Leap AI, Dec 17. How to make 3D animated videos with GPT-6.3 Astra in ChatGPT or Codex: required plan and settings, prompts, voiceover, and using Blender in the background.
+- [How to make better 3D apps with Gemini and Nano Banana](https://www.youtube.com/watch?v=Qk0JZ5ca6oU): Google for Developers, Dec 17. Three ways to use Nano Banana with Gemini for 3D apps: draft a scene image first, generate custom textures, and feed improved screenshots back as a visual target.
+- [Okay, GPT-6.3 Astra + Blender is Insane (Full Tutorial)](https://www.youtube.com/watch?v=G3bYKnQhsHY): Futurepedia, Dec 17. Full tutorial on making 3D animation with GPT-6.3 Astra in Codex driving Blender, including setup, time-saving tips and faster or cloud rendering.
+- [AI Clipping Tutorial: How to Turn Long Videos Into Shorts with AI](https://www.youtube.com/watch?v=wb7XRRjLYnw): AI Master, Dec 17. How to turn a long video into Shorts with Klap: upload, review AI clips and virality scores, fix clips in the editor, then dubbing and auto-posting.
 - [How To Start Making Cinematic AI Commercials In 2027 (FULL Guide)](https://www.youtube.com/watch?v=uzipPXd0Tug): Pat Simmons, Dec 16. Full guide to making cinematic AI commercials, with every prompt step by step and a shot library for references.
 - [Build a Real-Time AI Avatar with Gemini 4 + LiveKit](https://www.youtube.com/watch?v=-bL153t2U1M): Prompt Engineering, Dec 16. How to build a real-time AI avatar with Gemini 4 Live and LiveKit: architecture, avatar tools, and deployment.
 - [How to Make AI Videos with Claude (Step-by-Step Tutorial)](https://www.youtube.com/watch?v=nLa604CHPWo): Kevin Stratvert, Dec 16. Step-by-step beginner tutorial on making AI videos with Claude, including connecting Claude to Higgsfield.
@@ -524,6 +551,7 @@ Videos below are AI how-to uploads from Dec 4 to Dec 16, 2026, grouped by topic 
 
 ### Workshops and talks
 
+- [Build a Personal Agent with Exa Search - Jakub Hojsan, Exa](https://www.youtube.com/watch?v=ENfIOhcxbWg): AI Engineer, Dec 17. Workshop that builds a personal agent with OpenRouter, Exa search, a Kernel browser and Mem0 memory, then connects messaging and webhooks.
 - [Hands-on Gitar: An AI Code Verification Agent for Your CI - Taylor Luttrell-Williams, Sonar](https://www.youtube.com/watch?v=d9EXwn1Eshs): AI Engineer, Dec 16. Hands-on workshop on Gitar, an AI code verification agent for CI: review rules, automated fixes, failure diagnosis and merge controls.
 - [Build Your First Kiro Crew App - Arundeep Nagaraj & Dan Kiuna, AWS](https://www.youtube.com/watch?v=5jxA7FRxFso): AI Engineer, Dec 16. Workshop building a Kiro Crew app that turns a backlog into a board for triage, fixes and review with parallel agents.
 - [Agentic Code Review with Omnigent - Elise Gonzales & Bradford Chang, Databricks](https://www.youtube.com/watch?v=TqWEJhxcWzk): AI Engineer, Dec 13. Workshop on agentic pull request review with Omnigent, GitHub Actions and review policies, including bounded automated repairs.
