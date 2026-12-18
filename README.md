@@ -251,6 +251,7 @@ Benchmarks, failure analysis and reliability checks for agents.
 - [Agent Duel](https://github.com/bottomless/agent-duel): desktop app for blind head-to-head coding agent comparisons in parallel (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer): deterministic static scanner that finds reliability and safety gaps in agent code (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [Agent Network Access Probe](https://github.com/trustabl/agent-network-access-probe): runs agent tools in an OpenShell or Docker sandbox, records the network endpoints they reach, and generates a network policy (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
+- [agent-trace (agent-strace)](https://github.com/Siddhant-K-code/agent-trace): local, no-LLM recorder and reviewer for coding agent sessions; hooks save Claude Code, Codex, Copilot, Gemini CLI, Cursor/Grok Build and OpenCode sessions to .agent-traces/ with secret redaction, then replay, health and review show what a session did and did not prove before an agent PR is merged (MIT, experimental) (posted by @Siddhant_K_code, added 2026-12-18 from X)
 
 ## AI security testing
 
