@@ -131,6 +131,10 @@ Source: [@so_ainsight post](https://x.com/i/status/2133399295529464161), "10 AI 
 | 9 | [worldmonitor](https://github.com/koala73/worldmonitor) | Dashboard that tracks world news, conflicts, shipping, markets and country risk in real time on one map; includes an interface AI can call directly |
 | 10 | [sellbird](https://github.com/ethanplusai/sellbird) | Sales assistant that runs on your own Claude or ChatGPT plan; finds prospects and their contacts, verifies contact details, and drafts cold emails (sent only after your approval) |
 
+## Agent evals & debugging
+
+- [NVIDIA AutoFA](https://github.com/NVIDIA/AutoFA) (source: [@RoundtableSpace post](https://x.com/i/status/2133498687863111832), added 2026-12-17). Automated failure analysis for models and agent harnesses, research preview, Apache-2.0 / CC-BY-4.0. Reads completed evaluation runs (local NeMo Gym / Harbor folders, remote EvalRDL, or existing AutoFA Parquet / trajectory JSONL) and explains why rollouts failed: an optional preflight cheating screen, bottom-up failure discovery where Claude Code or Codex writes reusable Python detectors (`detect(item) -> bool`) with coverage and evidence, top-down taxonomy classification (`autofa classify`), efficiency metrics, and rubric detectors (`autofa detect`). Analysis is driven by a signed-in Claude Code or Codex; LLM detectors use any OpenAI-compatible endpoint, including local vLLM / SGLang. Install: `uv sync --python 3.12 --inexact`, then `uv run --no-sync autofa`. Saved detectors live in `library.json` and can seed a later analysis with **Continue from library**. Note: raw Claude Code (`~/.claude/projects`), Codex and Pi session JSONL files are not accepted directly (tested: "unsupported rollout schema"); convert each session into one JSONL record with `steps` (or `response`) plus `is_correct` or `reward`, or run the agents under Harbor.
+
 ## Prompts
 
 ### Expert Knowledge-Gap Prompt
