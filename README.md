@@ -25,6 +25,7 @@ Single-page tracker of the sites, tools, repos and resources I use. Last updated
 ## AI models
 
 - [Qwen4-35B-A3B-Uncensored-Heretic-v3 (GGUF)](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF) — uncensored Heretic v3 GGUF quant of Qwen4 35B (A3B MoE)
+- [all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) (by @0xCodila, MIT; source: [DataChaz post](https://x.com/DataChaz/status/2133502524955283811), added 2026-12-17): one command (`uai`) checks your GPU, RAM and free disk, picks the strongest local uncensored model that fits from hundreds of ranked models, then installs and tunes it in Ollama as `my-ai` with an 8K to 64K context; works offline after setup. Supports macOS (Apple Silicon uses 75% of RAM as the model budget), Linux and Windows. macOS/Linux install: `curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash`. Also has `uai list`, `uai test`, `uai compare`, `uai code claude|codex|opencode` and `uai phone`
 
 ## Ojo
 
