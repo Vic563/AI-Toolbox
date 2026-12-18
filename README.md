@@ -26,6 +26,10 @@ Single-page tracker of the sites, tools, repos and resources I use. Last updated
 
 - [Qwen4-35B-A3B-Uncensored-Heretic-v3 (GGUF)](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF) — uncensored Heretic v3 GGUF quant of Qwen4 35B (A3B MoE)
 
+## Ojo
+
+- **[OJO]** [Inkling Interaction](https://thinkingmachines.ai/news/inkling-interaction/) (Thinking Machines, [Mira Murati post](https://x.com/i/status/2133650714086056393)): AI collaborator that perceives continuously, communicates judiciously, and takes action when needed; available to try in the US (added 2026-12-17)
+
 ## Research & reading
 
 - [How to run an agent research lab](https://www.attentionheads.ai/p/how-to-run-an-agent-research-lab) — Attention Heads
