@@ -18,6 +18,7 @@ Single-page tracker of the sites, tools, repos and resources I use. Last updated
 | [100x-engineer-skill](https://github.com/Vic563/100x-engineer-skill) | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Turns prompts into formally verified, production-ready code (former Cursor engineer) |
 | [macuse](https://github.com/Vic563/macuse) | [fitchmultz/macuse](https://github.com/fitchmultz/macuse) | Native macOS desktop automation for coding agents without moving the cursor |
 | [freefall](https://github.com/Vic563/freefall) | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Voice + screen agent for macOS, OpenAI Skydive alternative |
+| [glide](https://github.com/Vic563/glide) | [kendrekaran/glide](https://github.com/kendrekaran/glide) | **The Freefall from the AI LABS video** (repo was renamed from kendrekaran/freefall). Real-time Mac control by voice or text; works with Claude Code, OpenAI, Gemini, Ollama and more |
 | [mdarena](https://github.com/Vic563/mdarena) | [HudsonGri/mdarena](https://github.com/HudsonGri/mdarena) | Benchmark your CLAUDE.md against your own PRs |
 | [skylight](https://github.com/Vic563/skylight) | [kidGodzilla/skylight](https://github.com/kidGodzilla/skylight) | Talk to your Mac and it does the work; lives in the notch |
 
@@ -40,7 +41,7 @@ Click a thumbnail to watch.
 <td valign="top">
 <b><a href="https://www.youtube.com/watch?v=uGon_IFPOpc">This New Release Just Gave Claude Code Its Own Skydive</a></b><br>
 <sub>AI LABS · 13:07 · Dec 17, 2026</sub><br><br>
-OpenAI Skydive lets ChatGPT see your screen and click and type for you while you talk, but only inside ChatGPT. This video installs <b>Freefall</b>, a free, open-source version that runs on Claude Code, changes 3 settings, and puts it to work on a real app.<br><br>
+OpenAI Skydive lets ChatGPT see your screen and click and type for you while you talk, but only inside ChatGPT. This video installs <b>Freefall</b> (now <a href="https://github.com/Vic563/glide">glide</a>), a free, open-source version that runs on Claude Code, changes 3 settings, and puts it to work on a real app.<br><br>
 <b>Topics:</b> Mac voice and screen agent · Skydive alternative · Claude Code
 </td>
 </tr>
