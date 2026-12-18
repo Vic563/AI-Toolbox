@@ -100,4 +100,21 @@ Demos <b><a href="https://github.com/boldsoftware/shoulder">Shoulder</a></b>, a 
 | [lippy](https://github.com/Vic563/lippy) | Silently mouth text at your Mac's webcam; Lippy types it |
 | [PiG-V](https://github.com/Vic563/PiG-V) | Go port of the Pi coding agent (TypeScript codebase) |
 
+## Trending AI repos (Dec 17, 2026)
+
+Source: [@so_ainsight post](https://x.com/i/status/2133399295529464161), "10 AI repos that trended on GitHub this week" (descriptions translated from Japanese).
+
+| # | Repo | What it does |
+| --- | --- | --- |
+| 1 | [orca](https://github.com/stablyai/orca) | Runs several AI agents in parallel on your existing Claude Code or Codex accounts; give instructions from Slack or GitHub and review the diff before merging the result |
+| 2 | [hyperframes](https://github.com/heygen-com/hyperframes) | Open-source editor that exports animations built in HTML straight to MP4; edit your own footage or recreate videos with AI help |
+| 3 | [hindsight](https://github.com/hindsightai/hindsight) | Long-term memory for AI agents that improves with use; cross-checks and organizes collected facts and builds up judgments used for decisions |
+| 4 | [magnitude](https://github.com/magnitudedev/magnitude) | Runs large AI models on an ordinary Mac or PC by splitting them across GPU, RAM and SSD; works on Apple Silicon, NVIDIA, AMD, or CPU only |
+| 5 | [ponytail](https://github.com/DietrichGebert/ponytail) | Makes an AI agent think like "the laziest senior developer" and skip code it doesn't need to write; checks existing features and standard tools first, then changes only what's needed |
+| 6 | [context-mode](https://github.com/mksglu/context-mode) | Free local extension that keeps tool output from filling the AI's context window; stores large outputs on your computer and passes back only the needed parts via search |
+| 7 | [LangBot](https://github.com/langbot-app/LangBot) | Open-source platform for adding AI assistants to chat apps like Discord, Slack, LINE and Telegram; supports auto-replies based on internal documents and plugins |
+| 8 | [archify](https://github.com/tt-a1i/archify) | Skill that turns goals, plans and existing code into interactive diagrams; 10 diagram types including architecture and flow diagrams, also usable to find code problems |
+| 9 | [worldmonitor](https://github.com/koala73/worldmonitor) | Dashboard that tracks world news, conflicts, shipping, markets and country risk in real time on one map; includes an interface AI can call directly |
+| 10 | [sellbird](https://github.com/ethanplusai/sellbird) | Sales assistant that runs on your own Claude or ChatGPT plan; finds prospects and their contacts, verifies contact details, and drafts cold emails (sent only after your approval) |
+
 > Keep this repository **private**. Single-page tracker of everything I use; update this file as tools change.
