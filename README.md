@@ -132,6 +132,7 @@ Running teams of agents, and putting AI assistants into chat apps or workflows.
 
 Agents that control a computer by voice, text or screen actions.
 
+- [Claude Quick Write](https://claude.com/changelog/dictate-with-quick-write): Dictate into other apps at the cursor with Claude’s desktop beta on macOS, Windows, or Linux (X11). [Original bookmark](https://x.com/robj3d3/status/2133626172122755463).
 - [OpenSky](https://github.com/saadkamal/opensky): open-source desktop agent controlled by voice or text; opens apps, clicks, scrolls and types across windows on macOS, Windows and Linux, and works offline with Ollama and Whisper (posted by @gittrend_io, added 2026-12-18 from X)
 - [Heard](https://github.com/heardlabs/heard): macOS app that reads your coding agent's progress aloud, speaking a short summary when Claude Code or Codex finishes or fails; runs locally with Kokoro (posted by @gittrend_io, added 2026-12-18 from X)
 
@@ -201,6 +202,7 @@ Video, image, music, 3D and speech tools.
 
 End-user AI apps and AI applied to specific fields.
 
+- [Whiteboard](https://whiteboard.build/): Review pull requests as interactive RFCs with architecture diagrams that link directly to the affected lines in the diff. [Original bookmark](https://x.com/sidharthkmenon/status/2133649204472123860).
 - [Natively](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant): free local AI meeting and class assistant with live transcription, notes and local RAG; bring your own key or local model (posted by @NikolaiHri60143, added 2026-12-18 from X)
 - [hypequery](https://github.com/hypequery/hypequery): embedded semantic layer for ClickHouse in TypeScript and Python (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [AutoSim](https://github.com/SakanaAI/AutoSim): Sakana AI framework where a coding agent writes, runs and revises human-readable physics simulator code to fit measured data (posted by @NikolaiHri60143, added 2026-12-18 from X)
@@ -264,6 +266,7 @@ If it's a question, a chore or a one line fix, or I say it has to be my way, jus
 
 Articles, docs and guides.
 
+- [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/): Anthropic’s guide to setting up long-running Claude Code sessions with permission rules, sandboxed commands, and cloud environments. [Original bookmark](https://x.com/henokcrypto/status/2133680259098923430).
 - [How to run an agent research lab](https://www.attentionheads.ai/p/how-to-run-an-agent-research-lab): Attention Heads
 - [Claude Code Docs](https://code.claude.com/docs): index at `llms.txt`; site search API at `/.well-known/search?q={query}` for agents
 
