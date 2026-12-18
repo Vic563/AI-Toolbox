@@ -266,6 +266,7 @@ If it's a question, a chore or a one line fix, or I say it has to be my way, jus
 
 Articles, docs and guides.
 
+- [Shoumya Vishwakarma’s five-tool roundup](https://x.com/Shoumya23/status/2133890256235794926): Use Humanizer to edit AI prose, Context Mode to limit tool output in agent context, AiToEarn to publish across platforms, X Post Reader to read posts, and Muse XKit to search X and explore replies.
 - [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/): Anthropic’s guide to setting up long-running Claude Code sessions with permission rules, sandboxed commands, and cloud environments. [Original bookmark](https://x.com/henokcrypto/status/2133680259098923430).
 - [How to run an agent research lab](https://www.attentionheads.ai/p/how-to-run-an-agent-research-lab): Attention Heads
 - [Claude Code Docs](https://code.claude.com/docs): index at `llms.txt`; site search API at `/.well-known/search?q={query}` for agents
