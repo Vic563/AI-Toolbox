@@ -319,6 +319,15 @@ Source: [@Prayag12B post](https://x.com/i/status/2133980796520378832) (added 202
 read this entire repo and list the 5 places where a silent bug or race condition is most likely to hit in prod. ignore style, linting, and missing comments. only show bugs you can prove from the actual code paths, and write one failing test for the worst one.
 ```
 
+### Four Tactics from Anthropic's Rattle SKILL.md
+
+Source: [@daniel_mac8 post](https://x.com/daniel_mac8/status/2134066785498357940) (added 2026-12-18). Four instruction tactics drawn from the SKILL.md in [Anthropic's Rattle repo](https://github.com/anthropics/rattle/blob/main/skills/rattle/SKILL.md) (`skills/rattle/SKILL.md`), which shows how Anthropic's engineers instruct the model in a real project. Each tactic pairs the quoted SKILL.md text with the author's takeaway.
+
+1. **Tell Claude how many tries to expect.** SKILL.md (line 22): "Open goals are normal, and most proofs come to a few short lemmas by induction. A missing library lemma is no dead end: state it and prove it. Close goals one at a time, and expect twenty runs or more. Under a time limit, read the clock with `date` instead of guessing, and use the time that is left." Takeaway: if a task usually takes 20 attempts, tell your agent that before it gets stuck on attempt 3.
+2. **Spell out how it could cheat.** SKILL.md (line 24): "Never get a pass by weakening a contract, strengthening a `requires`, or adding `proved = False`, `unproved` or `axioms`, unless you were asked to. If a claim can't be proved, say which goal is open and why." Takeaway: ask what your agent could change to get a passing score without doing the work, and write that down.
+3. **Break it on purpose.** SKILL.md (line 222): "A contract can be too weak and still prove. Cover each case of the result and the new state, then break the body on purpose and check that the build refuses it." Takeaway: try this with tests. Introduce a bug you know they should catch, and see whether they still pass.
+4. **Show it what to copy.** SKILL.md (lines 224 to 230) has a "What to copy" table that maps each task type to example code to start from, for example "Claims about standard input and output" starts from `rattle/tests/programs/cat`, and `cp` or `save` beside it for files; "Recursive enums, parsers, compilers" starts from `rattle/examples/exprc`, `rattle/tests/programs/set`; "A type with an invariant and a model" starts from `rattle/tests/programs/set`, `rattle/tests/programs/by_hand/slots`. Takeaway: pick three tasks you do all the time, and for each one point your agent to the best example in your repo.
+
 ## Research and reading
 
 - [Antigravity CLI Agent View](https://antigravity.google/blog/agent-view-in-antigravity-cli/): Google’s walkthrough of the split-screen agent manager in Antigravity CLI 1.6.0 for keeping track of local and cloud sessions and seeing which ones need attention. [Original bookmark](https://x.com/shengzheyao/status/2133661211745304881).
