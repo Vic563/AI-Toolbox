@@ -114,6 +114,8 @@ Tools that run, manage or switch between coding agents.
 
 ## Agent skills and plugins
 
+- [rex-stack](https://github.com/tornikegomareli/rex-stack) adds terminal dashboards, PR panes and session checkpoints to Rex. [Source](https://x.com/tornikegomareli/status/2133938755660923128)
+- [fck-prompt](https://github.com/Ngln01ennn/fck-prompt) turns spoken or typed requests into Codex task specifications with project context and verification steps. [Source](https://x.com/N01ennn/status/2133830958528799017)
 - [How to fix your CLAUDE.md in four steps](https://x.com/free_ai_guides/status/2133593323818688738): AI Guides explains how Anthropic’s [CLAUDE.md Improver](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-md-management/skills/claude-md-improver/SKILL.md) finds the repo’s instruction files, grades them, and shows proposed edits for approval. Useful for tightening project context without rewriting every file by hand.
 
 Skills, plugins and rule sets that change how a coding agent works.
@@ -154,6 +156,8 @@ Running teams of agents, and putting AI assistants into chat apps or workflows.
 
 Agents that control a computer by voice, text or screen actions.
 
+- [Jarhead](https://github.com/Kevin-Liu-01/Jarhead) is a Mac voice assistant with local wake-word detection and a choice of Codex or Claude Code for desktop tasks. [Source](https://x.com/kevskgs/status/2134021751873118417)
+- [Superwhisper Draw](https://superwhisper.com/changelog) lets you circle a screen region while dictating and paste the screenshot inline with your words. [Source](https://x.com/superwhisper/status/2133628568894595206)
 - [Claude Quick Write](https://claude.com/changelog/dictate-with-quick-write): Dictate into other apps at the cursor with Claude’s desktop beta on macOS, Windows, or Linux (X11). [Original bookmark](https://x.com/robj3d3/status/2133626172122755463).
 - [OpenSky](https://github.com/saadkamal/opensky): open-source desktop agent controlled by voice or text; opens apps, clicks, scrolls and types across windows on macOS, Windows and Linux, and works offline with Ollama and Whisper (posted by @gittrend_io, added 2026-12-18 from X)
 - [Heard](https://github.com/heardlabs/heard): macOS app that reads your coding agent's progress aloud, speaking a short summary when Claude Code or Codex finishes or fails; runs locally with Kokoro (posted by @gittrend_io, added 2026-12-18 from X)
@@ -208,6 +212,7 @@ Long-term memory, shared context and retrieval for agents.
 
 Models, local model runners, inference servers, gateways and API lists.
 
+- [OpenAI GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/) lets API agents process live camera input while listening and speaking. [Source](https://x.com/OpenAIDevs/status/2133961310098583746)
 - [Qwen4-35B-A3B-Uncensored-Heretic-v3 (GGUF)](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF): uncensored Heretic v3 GGUF quant of Qwen4 35B (A3B MoE)
 - [all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) (by @0xCodila, MIT; source: [DataChaz post](https://x.com/DataChaz/status/2133502524955283811), added 2026-12-17): one command (`uai`) checks your GPU, RAM and free disk, picks the strongest local uncensored model that fits from hundreds of ranked models, then installs and tunes it in Ollama as `my-ai` with an 8K to 64K context; works offline after setup. Supports macOS (Apple Silicon uses 75% of RAM as the model budget), Linux and Windows. macOS/Linux install: `curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash`. Also has `uai list`, `uai test`, `uai compare`, `uai code claude|codex|opencode` and `uai phone`
 - [Magnitude](https://github.com/magnitudedev/magnitude): runs large AI models on an ordinary Mac or PC by splitting them across GPU, RAM and SSD; works on Apple Silicon, NVIDIA, AMD, or CPU only (from [@so_ainsight, Dec 17, 2026 list](https://x.com/i/status/2133399295529464161))
@@ -459,6 +464,9 @@ Videos below are AI how-to uploads from Dec 4 to Dec 17, 2026, grouped by topic 
 
 ### Prompting, skills and usage optimization
 
+- [Microsoft Freehand Cuts Claude Code Bills 49% (Full Setup)](https://www.youtube.com/watch?v=PwstX8nsZrA): Mervin Praison, Dec 19. Walks through Freehand installation, minimal tools and agent-managed memory.
+- [Give me 15 Minutes, I’ll Make Your Claude Code 10X Better](https://www.youtube.com/watch?v=407v4oV1iNU): Nathan Sebhastian, Dec 19. Shows how to avoid redundant verification prompts and unnecessary subagent requests.
+- [Something You Said Once Is Still Hijacking Your AI. Here's How to Find It.](https://www.youtube.com/watch?v=PygvyBR-dt4): Matt Maher, Dec 18. Finds saved instructions that still influence later tasks.
 - [Claude Usage Limit? Do THIS Instead!](https://www.youtube.com/watch?v=cHitqg1uD8E): Julian Goldie SEO, Dec 15. Fixes for hitting Claude usage limits: avoid pasted data and large command output, trim tools and CLAUDE.md, use /clear and /compact, and find drains with /usage.
 - [Delete Your Agent Scaffolding in 10 Minutes](https://www.youtube.com/watch?v=ew9lW8ckbgQ): Developers Digest, Dec 12. Optimization lesson from Anthropic, Microsoft Research and Hatchery: deleting bloated system prompts, tool wrappers and vector memory can make agents smarter and cheaper.
 - [Claude Code Token Savers Don't Save Your Limit (Here's What Does)](https://www.youtube.com/watch?v=BWLfJhCxA78): Solo Swift Crafter, Dec 10. Explains what actually drains a Claude Code limit (busted prompt cache and oversized models) and the fixes that hold up.
@@ -476,6 +484,8 @@ Videos below are AI how-to uploads from Dec 4 to Dec 17, 2026, grouped by topic 
 
 ### Agents and automation workflows
 
+- [I'm Begging You To Start Using Claude's New Projects](https://www.youtube.com/watch?v=9WxDKVf3DWY): Nate Herk | AI Automation, Dec 19. Demonstrates local and cloud project setup, settings and when to use Duet.
+- [Hermes Memory Fix: Why Your Agent Forgets (and Ways to Fix It)](https://www.youtube.com/watch?v=KZ3o4liwFCc): Percy Kintu | AI Made Simple, Dec 18. Tests recall to diagnose why Hermes misses saved information.
 - [Someone Rebuilt OpenAI's Skydive in Rust](https://www.youtube.com/watch?v=dC2XuPzVEAg): Chase AI, Dec 17. Shows DeskDive, an open-source Rust alternative to OpenAI Skydive for voice desktop control, with a Claude Code prompt that installs and configures it.
 - [Gemini Notebook is Now a POWERFUL AI Agent!](https://www.youtube.com/watch?v=HOuBgoiF0xY): Julian Goldie SEO, Dec 17. Six systems for turning Gemini Notebook into an AI agent team for code, spreadsheets, marketing and research.
 - [NEW OpenBot Update is ABSURD!](https://www.youtube.com/watch?v=LDFsN5f0v0E): Julian Goldie SEO, Dec 17. How to use the OpenBot update to have AI agents build, auto-refresh and publish live dashboards, including the step most people miss.
@@ -557,6 +567,7 @@ Videos below are AI how-to uploads from Dec 4 to Dec 17, 2026, grouped by topic 
 
 ### AI for productivity and Office
 
+- [ChatGPT Skydive Tutorial for Beginners](https://www.youtube.com/watch?v=n6xVNRmRofw): Kevin Stratvert, Dec 18. Demonstrates Excel charts, PowerPoint assistance and taking back control on Mac.
 - [Access your dot on Apple Watch](https://www.youtube.com/watch?v=c0lNaI0BaUM): OpenAI, Dec 17. How to reach your ChatGPT dot from Apple Watch by updating the iPhone app and adding a watch face shortcut.
 - [NEW Claude Update is Absolutely WILD!](https://www.youtube.com/watch?v=uYCjavqJ6-E): Julian Goldie SEO, Dec 17. Step-by-step setup of Claude's widget update to build custom home screen widgets from text prompts and pull in app data.
 - [How to Use Canva Cora AI - Tutorial for Beginners](https://www.youtube.com/watch?v=clO4rbIsl7Q): Kevin Stratvert, Dec 17. Beginner tutorial for Canva Cora AI: finding it, writing design prompts, and making presentations, social posts and quizzes.
