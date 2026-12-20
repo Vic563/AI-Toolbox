@@ -103,6 +103,8 @@ My own projects.
 
 - [PI-Desktop](https://github.com/vastsa/PI-Desktop): A local-first desktop workspace that keeps coding agents, models, plugins, and projects together across macOS, Windows, and Linux. [Original bookmark](https://x.com/GitTrend0x/status/2133819573686145429).
 
+- [Pi Web](https://github.com/zhudatou630/pi-web): local browser workspace for the Pi coding agent that shares Pi's local config and session files, so a session started in the terminal can continue in the browser and back; multi-tab split chat, side chats, Git diffs, file editing, notes, built-in terminal and browser (MIT; started as a fork of agegr/pi-web) (posted by [@Shoumya23 on X](https://x.com/i/status/2134629041026261452), added 2026-12-20 from X)
+
 Tools that run, manage or switch between coding agents.
 
 - [Orca](https://github.com/stablyai/orca): runs several AI agents in parallel on your existing Claude Code or Codex accounts; give instructions from Slack or GitHub and review the diff before merging the result (from [@so_ainsight, Dec 17, 2026 list](https://x.com/i/status/2133399295529464161))
@@ -132,6 +134,9 @@ Skills, plugins and rule sets that change how a coding agent works.
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill): skill that researches a topic across 15+ sources such as Reddit, X, YouTube, TikTok and Hacker News and summarizes it (posted by @so_ainsight, added 2026-12-18 from X)
 - [Impeccable](https://github.com/pbakaus/impeccable): design skill and local checker with 62 rules that catch generic AI-looking front-end design in agent-written UI code, without calling a model (posted by @NikolaiHri60143, added 2026-12-18 from X)
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill): Cloudflare skill that has an AI look for security weaknesses in code; rebuilt Dec 9 (posted by @NikolaiHri60143 and @opensourcelab9, added 2026-12-18 from X)
+- [LangSmith Pi Extension](https://github.com/langchain-ai/langsmith-pi-extension): Pi extension that traces Pi coding agent runs to LangSmith, to observe turns, debug tool calls, track token usage and inspect individual LLM calls (MIT) (posted by [@Shoumya23 on X](https://x.com/i/status/2134629041026261452), added 2026-12-20 from X)
+- [Pi Background Tasks](https://github.com/ismailsaleekh/pi-background-tasks): Pi extension that runs long shell jobs in the background without blocking, delegates inspect-only child Pi investigations, and combines model perspectives through multi-model Fusion (ISC) (posted by [@Shoumya23 on X](https://x.com/i/status/2134629041026261452), added 2026-12-20 from X)
+- [Vision](https://github.com/getpipher/vision): capability-aware vision and paste extension for Pi; sends image analysis to a vision model only when the active model is text-only, and passes images through natively for multimodal models (MIT) (posted by [@Shoumya23 on X](https://x.com/i/status/2134629041026261452), added 2026-12-20 from X)
 
 ## Agent orchestration, multi-agent and chat bots
 
