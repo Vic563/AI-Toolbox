@@ -99,6 +99,8 @@ My own projects.
 
 ## Coding agents and harnesses
 
+- [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code): MIT-licensed course that builds a Claude Code-style agent harness from scratch in 17 progressive lessons, covering the agent loop, tool use, permissions, hooks, subagents, skill loading, context compaction, memory, cron scheduling, agent teams and MCP plugins. [Original bookmark](https://x.com/i/status/2134560231355207728).
+
 - [PI-Desktop](https://github.com/vastsa/PI-Desktop): A local-first desktop workspace that keeps coding agents, models, plugins, and projects together across macOS, Windows, and Linux. [Original bookmark](https://x.com/GitTrend0x/status/2133819573686145429).
 
 Tools that run, manage or switch between coding agents.
