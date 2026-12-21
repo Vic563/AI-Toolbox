@@ -1,6 +1,6 @@
 # Victor's Sites & Tools
 
-Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-18.
+Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-21.
 
 ## Contents
 
@@ -126,6 +126,10 @@ Tools that run, manage or switch between coding agents.
 - [OpenWork](https://github.com/different-ai/openwork): open-source desktop agent workspace built on OpenCode, a Claude Cowork style setup that can reuse Cowork skills, plugins and MCP servers and works with your own keys or local models (posted by @NikolaiHri60143, added 2026-12-18 from X)
 - [Tura](https://github.com/Tura-AI/tura): Rust-based local coding agent runtime that runs multi-step tasks (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [Codealong](https://github.com/codealong/codealong): desktop app and CLI for macOS and Linux that organizes coding agent sessions (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
+- [OpenCode](https://github.com/anomalyco/opencode): open-source coding agent with build and read-only plan modes, subagents, CLI and desktop app (posted by @NikolaiHri60143, added 2026-12-21 from X)
+- [jcode](https://github.com/1jehuang/jcode): high-performance Rust terminal coding agent harness built for heavy multi-agent workflows and parallel swarm collaboration (posted by @NikolaiHri60143, added 2026-12-21 from X)
+- [dsh-go](https://github.com/ccch1mneyyy/dsh-Go): cross-platform mobile and desktop client for running DeepSeek Harness, Claude Code and Codex locally or controlling remote machines (posted by @NikolaiHri60143, added 2026-12-21 from X)
+- [Harness2](https://github.com/google-research/harness2): Google Research open-source AI agent harness (Apache 2.0) designed to improve agent task performance without changing the underlying model (posted by @opensourcelab9, added 2026-12-21 from X)
 
 ## Agent skills and plugins
 
@@ -155,6 +159,11 @@ Skills, plugins and rule sets that change how a coding agent works.
 - [pi-extensions](https://github.com/luongnv89/pi-extensions): collection of extensions, 1 skill and 8 themes for Pi: provider bridges to Claude Code, Grok, OpenCode, agy, Cursor and 9router CLI models, plus a status line, message timestamps, a subagents panel, an advisor tool, a sidekick delegate tool and a model debugger (MIT) (posted by [@GitTrend0x on X](https://x.com/i/status/2130558279302496634), added 2026-12-20 from X)
 - [pi-gauntlet](https://github.com/jjuraszek/pi-gauntlet): gated workflow for Pi (brainstorm, plan, implement, verify, ship) where each stage must close before the next opens, with a multi-model spec critique, adversarial code review and a final check of the diff and docs against the original prompt; inspired by obra/superpowers and requires the pi-cohort subagent extension (MIT) (posted by [@GitTrend0x on X](https://x.com/i/status/2130558279302496634), added 2026-12-20 from X)
 - [tstack catch-up](https://github.com/t3dotgg/tstack/blob/main/skills/catch-up/SKILL.md): Theo's (t3.gg) `catch-up` skill ("ketchup"), MIT, from his [tstack](https://github.com/t3dotgg/tstack) skills repo. Say "catch up" or "catch me up" on an old agent thread and it checks live GitHub and the default branch, then either drops work that is no longer needed (closes the thread's own PRs and issues, cleans up task-started resources, settles the thread) or continues it (rebases onto the latest base with `--force-with-lease` and gives a 15-second plain-English summary of where it stands and the next step). It uses `leaving-pr-comments` for GitHub comments. Its description is only the trigger, "Trigger this if the user says 'catch up' or 'catch me up'.", an example of Theo's advice to write skill descriptions as trigger keywords rather than explanations ([@chantastic on X](https://x.com/chantastic/status/2134426091939098709), [Theo's video on X](https://x.com/theo/status/2134164303947460643), added 2026-12-20 from X)
+- [Cinetic](https://github.com/Leonxlnx/cinetic): motion design skill that lets coding agents like Claude Code and Codex direct launch films and animated videos from code (posted by @gittrend_io, @opensourcelab9, @trending_repos, @NikolaiHri60143, added 2026-12-21 from X)
+- [blender-skills](https://github.com/arjun988/blender-skills): 94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex with an MCP-powered 3D production pipeline (posted by @so_ainsight, added 2026-12-21 from X)
+- [demolab](https://github.com/google-gemini/demolab): official Google Gemini team skills, prompts and scripts used to build and reproduce Gemini model demos (posted by @NikolaiHri60143, added 2026-12-21 from X)
+- [seo-skills](https://github.com/everyinfra/seo-skills): free global SEO and GEO workbench skill for Claude Code, Codex and other agent hosts across 18 language markets (posted by @gittrend_io, added 2026-12-21 from X)
+- [youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills): AI agent skills for YouTube research including outlier videos, niche validation, comment mining and competitor analysis (posted by @gittrend_io, added 2026-12-21 from X)
 
 ## Agent orchestration, multi-agent and chat bots
 
@@ -177,6 +186,8 @@ Running teams of agents, and putting AI assistants into chat apps or workflows.
 - [intentic](https://github.com/intentic/intentic): multi-agent workspace for running Claude Code, Codex, Cursor and other coding agents in sandboxes (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [Omega](https://github.com/future-agi/omega): open-source TypeScript framework for long-running, self-improving autonomous AI agents and agent teams with durable workflows, webhooks, schedules and Slack triggers (posted by @gittrend_io, added 2026-12-18 from X)
 - [Orkas](https://github.com/Orkas-AI/Orkas): local-first multi-agent desktop app where a Commander agent coordinates other agents (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
+- [nanobot](https://github.com/HKUDS/nanobot): lightweight open-source personal AI agent built for low memory footprint and everyday automation (posted by @NikolaiHri60143, added 2026-12-21 from X)
+- [Agoragentic Desktop](https://github.com/Agoragentic/agoragentic-desktop): local Windows and macOS workspace for running a team of AI agents with a bundled offline model, MCP tools and action receipts (posted by @gittrend_io, added 2026-12-21 from X)
 
 ## Desktop, voice and computer-use agents
 
@@ -188,6 +199,7 @@ Agents that control a computer by voice, text or screen actions.
 - [Claude Quick Write](https://claude.com/changelog/dictate-with-quick-write): Dictate into other apps at the cursor with Claude’s desktop beta on macOS, Windows, or Linux (X11). [Original bookmark](https://x.com/robj3d3/status/2133626172122755463).
 - [OpenSky](https://github.com/saadkamal/opensky): open-source desktop agent controlled by voice or text; opens apps, clicks, scrolls and types across windows on macOS, Windows and Linux, and works offline with Ollama and Whisper (posted by @gittrend_io, added 2026-12-18 from X)
 - [Heard](https://github.com/heardlabs/heard): macOS app that reads your coding agent's progress aloud, speaking a short summary when Claude Code or Codex finishes or fails; runs locally with Kokoro (posted by @gittrend_io, added 2026-12-18 from X)
+- [OpenUltron](https://github.com/codeWithNitish01/OpenUltron): free Windows voice AI assistant with offline wake word, speaker verification, local Ollama fallback and PC control (posted by @gittrend_io, added 2026-12-21 from X)
 
 ### Open-source OpenAI Skydive alternatives
 
@@ -238,6 +250,7 @@ Long-term memory, shared context and retrieval for agents.
 - [ClickHouse Loom](https://github.com/ClickHouse/loom): self-hosted shared memory, document search and code intelligence for agents (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [Moss](https://github.com/usemoss/moss): low-latency LLM inference with built-in retrieval for real-time and long-running agents, with Python, TypeScript and OpenAI-compatible APIs (posted by @gittrend_io, added 2026-12-18 from X)
 - [pi-honcho](https://github.com/plastic-labs/pi-honcho): Honcho persistent memory extension for Pi; saves each session, adds memory directives and your peer card to the system prompt at session start, looks up relevant memory before each turn, and adds `honcho_chat` and `honcho_search` tools (MIT) (posted by [@GitTrend0x on X](https://x.com/i/status/2130558279302496634), added 2026-12-20 from X)
+- [LightRAG](https://github.com/HKUDS/LightRAG): fast knowledge-graph and dual-level retrieval-augmented generation framework for local and self-hosted AI knowledge bases (posted by @NikolaiHri60143, added 2026-12-21 from X)
 
 ## Models, local inference and AI gateways
 
@@ -263,6 +276,9 @@ Models, local model runners, inference servers, gateways and API lists.
 - [PeaProxy](https://github.com/ks1686/peaproxy): local multi-provider AI gateway in Go with subscription OAuth (including Meta Muse), API keys and free/local providers, a live model catalog, and OpenAI- and Claude-compatible endpoints (posted by @Shoumya23 in the [five Muse tools post](https://x.com/i/status/2133928790845948177), added 2026-12-18 from X)
 - [OpenProxy](https://github.com/quangdang46/openproxy): AI proxy router that connects Claude Code, Cursor, Codex, Copilot and other coding tools to 40+ AI providers, with auto-fallback from subscription to cheap to free providers (posted by @Shoumya23 in the [five Muse tools post](https://x.com/i/status/2133928790845948177), added 2026-12-18 from X)
 - [Google AI Studio](https://aistudio.google.com/): Google's web playground for prompting and building with Gemini models, with free API keys (posted by @Shoumya23 in the [five Muse tools post](https://x.com/i/status/2133928790845948177), added 2026-12-18 from X)
+- [Experiential](https://github.com/experientiallabs/experiential): open-source zero-markup AI gateway for BYOK, self-hosted and marketplace models that learns from traffic to cut costs and recommend models (posted by @so_ainsight, added 2026-12-21 from X)
+- [chonk.cpp](https://github.com/V3sr/chonk.cpp): CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference (posted by @NikolaiHri60143, added 2026-12-21 from X)
+- [nvdriver](https://github.com/nvdriver/nvdriver): clean-room Rust Linux kernel driver for NVIDIA GPUs supporting unmodified CUDA, PyTorch, NVML and Vulkan workloads (posted by @gittrend_io, added 2026-12-21 from X)
 
 ## Media, voice and creative AI
 
@@ -283,6 +299,8 @@ Video, image, music, 3D and speech tools.
 - [ai-studio-skill](https://github.com/scrolltide/ai-studio-skill): skill that builds scroll-driven landing pages from nine real source builds, checked with screenshots at scroll checkpoints (posted by @gittrend_io, added 2026-12-18 from X)
 - [Game-Anything](https://github.com/HKUDS/Game-Anything): AI tool that turns learning topics into interactive browser games (posted by @gittrend_io, added 2026-12-18 from X)
 - [Popost](https://github.com/PopostAI/popost): turns links from TikTok, Instagram, YouTube and 10+ platforms into editable video and image-carousel projects to remake locally with AI agents, with 200+ templates (posted by @gittrend_io, added 2026-12-18 from X)
+- [VoiceStudio](https://github.com/debpalash/VoiceStudio): fully local open-source ElevenLabs alternative for voice cloning, voice design, video dubbing, transcription and audiobooks across 646 languages (posted by @NikolaiHri60143, added 2026-12-21 from X)
+- [GNM](https://github.com/google/GNM): Google open-source ecosystem of parametric digital human models and 3D face perception stacks, starting with GNM Head (posted by @NikolaiHri60143, added 2026-12-21 from X)
 
 ## AI apps and applied AI
 
@@ -296,6 +314,8 @@ End-user AI apps and AI applied to specific fields.
 - [open-net-worth](https://github.com/open-net-worth-ai/open-net-worth): self-hosted finance app where an AI agent can read and change your ledger, with tool approval on by default (posted by @gittrend_io, added 2026-12-18 from X)
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift): multi-market quantitative equity screener and research agent (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [CLI Printing Press](https://github.com/mvanhorn/cli-printing-press): generates agent-first CLIs, Claude Code/Codex skills and MCP servers from API documentation or websites (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
+- [Anarlog](https://github.com/fastrepl/anarlog): open-source local-first AI meeting notepad (formerly Hyprnote) built in Rust and GPUI, bot-free with local SQLite and BYOK (posted by @NikolaiHri60143, @opensourcelab9, added 2026-12-21 from X)
+- [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading): open-source personal trading AI agent from HKUDS (posted by @NikolaiHri60143, added 2026-12-21 from X)
 
 ## Agent evals and debugging
 
@@ -318,6 +338,7 @@ AI agents and tools for authorized security testing.
 
 - [Decepticon](https://github.com/BitterSecurity/Decepticon): autonomous red team hacking agent that looks for weaknesses from an attacker's view, meant only for authorized targets (posted by @so_ainsight and @trending_repos, added 2026-12-18 from X)
 - [Shannon](https://github.com/KeygraphHQ/shannon): open-source AI penetration testing tool for web apps and APIs that tries real exploits to confirm a finding, meant only for your own or authorized systems (posted by @NikolaiHri60143, added 2026-12-18 from X)
+- [OpenHack](https://github.com/openhackai/OpenHack): open-source AI pentest harness that uses Claude Code or Codex to scan codebases for vulnerabilities and generate PoC scripts (posted by @opensourcelab9, added 2026-12-21 from X)
 
 ## ML pipelines and orchestration
 
@@ -328,8 +349,11 @@ Workflow orchestrators for ML and data pipelines.
 - [Argo Workflows](https://github.com/argoproj/argo-workflows): Kubernetes-native workflow engine for jobs and pipelines (Apache-2.0) (posted by @opensrc_ai, added 2026-12-18 from X)
 - [Kubeflow](https://github.com/kubeflow/kubeflow): machine learning toolkit for Kubernetes (Apache-2.0) (posted by @opensrc_ai, added 2026-12-18 from X)
 - [Dagster](https://github.com/dagster-io/dagster): data and ML pipeline orchestrator built around software-defined assets (Apache-2.0) (posted by @opensrc_ai, added 2026-12-18 from X)
+- [NVIDIA PhysicsNeMo](https://github.com/NVIDIA/physicsnemo): open-source PyTorch framework for researching, training and deploying Physics-AI and scientific ML models (posted by @NikolaiHri60143, added 2026-12-21 from X)
 
 ## Prompts
+
+- [Awesome GPT Image 2 API Prompts](https://github.com/Anil-matcha/Awesome-GPT-Image-2-API-Prompts): curated ready-to-use prompts formatted for the OpenAI GPT Image 2 API (posted by @gittrend_io, added 2026-12-21 from X)
 
 ### Expert Knowledge-Gap Prompt
 
@@ -391,6 +415,7 @@ Articles, docs and guides.
   - **The watch (`/ship` and `/steward`):** Claude works on its own review findings, failing checks (reads GitHub Actions logs and re-runs failed jobs), merge conflicts, and comments from reviewers it trusts (on GitHub, people with write access). It pushes fixes and answers threads, but never approves or merges; Claude Code blocks merge, approve, auto-merge and force-push commands while it acts. The watch ends when the PR is merged or closed, or after seven days, and it also ends if you close the session, check out another branch, or press Esc. Add a trusted review bot with `+`, e.g. `/steward +my-lint-bot`.
   - **Caveats:** run a watch only where you trust everyone who can merge to the base branch or push to your branch, because they can end up running programs on your computer with your credentials. `/ship` checks file names for secrets (such as `.env`), not their contents. If auto-merge is on, a Claude action that satisfies the rules (like resolving a thread) can trigger the merge. Keep the session open, the computer awake and the branch checked out, since Claude edits the same checkout you do.
   - **Author's advice:** adopt these one step at a time rather than jumping straight to full automation.
+- [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice): community guide and patterns for moving from vibe coding to agentic engineering with Claude Code (posted by @so_ainsight, added 2026-12-21 from X)
 
 ## Video guides
 
