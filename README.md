@@ -99,6 +99,7 @@ My own projects.
 
 ## Coding agents and harnesses
 
+- [Tern](https://stencil.so/tern): Manage Oh My Pi sessions in a native terminal workspace that keeps sessions running after windows close. [Source](https://x.com/acrogenesis/status/2134688106246799685).
 - [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code): MIT-licensed course that builds a Claude Code-style agent harness from scratch in 17 progressive lessons, covering the agent loop, tool use, permissions, hooks, subagents, skill loading, context compaction, memory, cron scheduling, agent teams and MCP plugins. [Original bookmark](https://x.com/i/status/2134560231355207728).
 
 - [PI-Desktop](https://github.com/vastsa/PI-Desktop): A local-first desktop workspace that keeps coding agents, models, plugins, and projects together across macOS, Windows, and Linux. [Original bookmark](https://x.com/GitTrend0x/status/2133819573686145429).
@@ -128,6 +129,9 @@ Tools that run, manage or switch between coding agents.
 
 ## Agent skills and plugins
 
+- [Anthropic Doc Co-Authoring](https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md): Draft specs and decision documents through context gathering, structured revision and a fresh-reader check. [Source](https://x.com/nurijanian/status/2133989810562052146).
+- [Jane Street Socratic Tutor](https://github.com/janestreet/agent_skills): Learn one question at a time with an initial diagnostic, skill tracking and spaced review. [Source](https://x.com/SohamR_7113/status/2134625025181585649).
+- [Skills from MCP servers in Claude](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available): Learn how MCP servers deliver reusable instructions alongside tools and how access varies by plan. [Source](https://x.com/DennisCode/status/2134371677358420394).
 - [rex-stack](https://github.com/tornikegomareli/rex-stack) adds terminal dashboards, PR panes and session checkpoints to Rex. [Source](https://x.com/tornikegomareli/status/2133938755660923128)
 - [fck-prompt](https://github.com/Ngln01ennn/fck-prompt) turns spoken or typed requests into Codex task specifications with project context and verification steps. [Source](https://x.com/N01ennn/status/2133830958528799017)
 - [How to fix your CLAUDE.md in four steps](https://x.com/free_ai_guides/status/2133593323818688738): AI Guides explains how Anthropic’s [CLAUDE.md Improver](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-md-management/skills/claude-md-improver/SKILL.md) finds the repo’s instruction files, grades them, and shows proposed edits for approval. Useful for tightening project context without rewriting every file by hand.
@@ -178,6 +182,7 @@ Running teams of agents, and putting AI assistants into chat apps or workflows.
 
 Agents that control a computer by voice, text or screen actions.
 
+- [Vovy](https://www.vovy.ai/): Use voice to ask about on-screen controls and perform tasks across Mac and Windows apps. [Source](https://x.com/vovy_ai/status/2134415400855011363).
 - [Jarhead](https://github.com/Kevin-Liu-01/Jarhead) is a Mac voice assistant with local wake-word detection and a choice of Codex or Claude Code for desktop tasks. [Source](https://x.com/kevskgs/status/2134021751873118417)
 - [Superwhisper Draw](https://superwhisper.com/changelog) lets you circle a screen region while dictating and paste the screenshot inline with your words. [Source](https://x.com/superwhisper/status/2133628568894595206)
 - [Claude Quick Write](https://claude.com/changelog/dictate-with-quick-write): Dictate into other apps at the cursor with Claude’s desktop beta on macOS, Windows, or Linux (X11). [Original bookmark](https://x.com/robj3d3/status/2133626172122755463).
@@ -209,6 +214,9 @@ Free, open-source versions and alternatives to OpenAI Skydive (the voice and scr
 
 MCP servers, browser and CLI tools, and utilities agents call.
 
+- [GitHub MCP Server](https://github.com/github/github-mcp-server): Give coding agents access to repositories, issues and pull requests with an optional read-only mode. [Source](https://x.com/Ai_Khushboo/status/2134175529863422196).
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp): Navigate and test web pages through structured accessibility snapshots. [Source](https://x.com/Ai_Khushboo/status/2134175529863422196).
+- [Oxylabs Web API MCP](https://github.com/oxylabs/web-api-mcp): Self-host an MCP server for search and page extraction through the Oxylabs Web API. [Source](https://x.com/Ai_Khushboo/status/2134175529863422196).
 - [Context Mode](https://github.com/mksglu/context-mode): free local extension that keeps tool output from filling the AI's context window; stores large outputs on your computer and passes back only the needed parts via search (from [@so_ainsight, Dec 17, 2026 list](https://x.com/i/status/2133399295529464161))
 - [WorldMonitor](https://github.com/koala73/worldmonitor): dashboard that tracks world news, conflicts, shipping, markets and country risk in real time on one map; includes an interface AI can call directly (from [@so_ainsight, Dec 17, 2026 list](https://x.com/i/status/2133399295529464161))
 - [OpenCLI](https://github.com/jackwener/OpenCLI): lets Claude Code or Cursor operate websites through your logged-in Chrome, with dedicated commands for 100+ sites (posted by @so_ainsight, added 2026-12-18 from X)
@@ -358,6 +366,8 @@ Source: [@daniel_mac8 post](https://x.com/daniel_mac8/status/2134066785498357940
 
 ## Research and reading
 
+- [Addy Osmani’s Claude Code Stop hook tip](https://x.com/addyosmani/status/2134453729986560380): Run fast tests, type checks and lint before Claude Code finishes so it can address failures in the same turn.
+- [Problem First](https://nurijanian.substack.com/p/problem-first-a-simple-skill-to-invert): Use an agent skill to uncover the user problem behind a proposed feature. [Source](https://x.com/nurijanian/status/2134688780007383540).
 - [Antigravity CLI Agent View](https://antigravity.google/blog/agent-view-in-antigravity-cli/): Google’s walkthrough of the split-screen agent manager in Antigravity CLI 1.6.0 for keeping track of local and cloud sessions and seeing which ones need attention. [Original bookmark](https://x.com/shengzheyao/status/2133661211745304881).
 
 Articles, docs and guides.
@@ -558,6 +568,8 @@ Videos below are AI how-to uploads from Dec 4 to Dec 17, 2026, grouped by topic 
 
 ### Local models and fine-tuning
 
+- [Run 180B Local AI + Claude Code FREE Off SSD (Setup)](https://www.youtube.com/watch?v=NUwvGA90UdQ): Mervin Praison, Dec 21. Configure Magnitude SSD streaming, memory limits and local Claude Code inference on an NVIDIA DGX Spark.
+- [NVIDIA SceneFields: Tiny 12M AI Gives Robots Depth Vision](https://www.youtube.com/watch?v=HZWW0HgQp3o): Prompt Engineer 48, Dec 21. Run stereo depth estimation in WSL2 on an RTX 4060 and compare results with OpenCV.
 - [NVIDIA Nemotron 3.5 Decision Ollama Setup: Free Local AI vs Google?](https://www.youtube.com/watch?v=orw_feTb_Yo): Mervin Praison, Dec 17. Step-by-step Ollama setup for NVIDIA Nemotron 3.5 Decision 8B: pull, run from the terminal, and call the local API.
 - [Loyal 6GB Setup: FREE Local AI - Stop Paying Cloud?](https://www.youtube.com/watch?v=Kuahg9h0DK4): Mervin Praison, Dec 17. Step-by-step local setup of the Loyal 6GB compressed model in 3 commands, with catches to check before installing.
 - [How I Fine-Tune Open-Weight Models (My full workflow)](https://www.youtube.com/watch?v=NcqrqO_AvHs): Ras Mic, Dec 16. Full workflow for fine-tuning open-weight models.
