@@ -105,6 +105,16 @@ My own projects.
 
 - [Pi Web](https://github.com/zhudatou630/pi-web): local browser workspace for the Pi coding agent that shares Pi's local config and session files, so a session started in the terminal can continue in the browser and back; multi-tab split chat, side chats, Git diffs, file editing, notes, built-in terminal and browser (MIT; started as a fork of agegr/pi-web) (posted by [@Shoumya23 on X](https://x.com/i/status/2134629041026261452), added 2026-12-20 from X)
 
+- [FreeHand](https://github.com/microsoft/FreeHand): minimal agent harness from Microsoft Research that keeps only one bash tool, a roughly 200-word prompt, a context the model manages itself, and a meter for context, cost and time, leaving the rest to the model; part of the AgentOpt series (MIT) (posted by [@xiaomovps on X](https://x.com/xiaomovps/status/2134807562117960004), added 2026-12-20 from X)
+
+- [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent): roughly 100-line AI agent from the SWE-agent team that solves GitHub issues or helps in the command line, with no huge configs or giant monorepo; scores over 74% on SWE-bench verified (MIT) (posted by [@xiaomovps on X](https://x.com/xiaomovps/status/2134807562117960004), added 2026-12-20 from X)
+
+- [zerostack](https://github.com/gi-dellav/zerostack): lightweight coding agent written in Rust, optimized for memory footprint and performance (GPL-3.0) (posted by [@xiaomovps on X](https://x.com/xiaomovps/status/2134807562117960004), added 2026-12-20 from X)
+
+- [CoreCoder](https://github.com/he-yufeng/CoreCoder): minimal AI coding agent (about 1,000 lines of Python) inspired by Claude Code that works with any LLM, described as NanoGPT for coding agents; formerly NanoCoder (MIT) (posted by [@xiaomovps on X](https://x.com/xiaomovps/status/2134807562117960004), added 2026-12-20 from X)
+
+- [Aider](https://github.com/Aider-AI/aider): AI pair programming in your terminal (Apache-2.0) (posted by [@xiaomovps on X](https://x.com/xiaomovps/status/2134807562117960004), added 2026-12-20 from X)
+
 Tools that run, manage or switch between coding agents.
 
 - [Orca](https://github.com/stablyai/orca): runs several AI agents in parallel on your existing Claude Code or Codex accounts; give instructions from Slack or GitHub and review the diff before merging the result (from [@so_ainsight, Dec 17, 2026 list](https://x.com/i/status/2133399295529464161))
