@@ -130,6 +130,7 @@ Tools that run, manage or switch between coding agents.
 - [jcode](https://github.com/1jehuang/jcode): high-performance Rust terminal coding agent harness built for heavy multi-agent workflows and parallel swarm collaboration (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [dsh-go](https://github.com/ccch1mneyyy/dsh-Go): cross-platform mobile and desktop client for running DeepSeek Harness, Claude Code and Codex locally or controlling remote machines (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [Harness2](https://github.com/google-research/harness2): Google Research open-source AI agent harness (Apache 2.0) designed to improve agent task performance without changing the underlying model (posted by @opensourcelab9, added 2026-12-21 from X)
+- [Plannotator](https://github.com/backnotprop/plannotator): local review and annotation workspace for plans, diffs and feedback from coding agents like Claude Code, Codex and Gemini CLI (posted by @NikolaiHri60143, added 2026-12-22 from X)
 
 ## Agent skills and plugins
 
@@ -164,6 +165,7 @@ Skills, plugins and rule sets that change how a coding agent works.
 - [demolab](https://github.com/google-gemini/demolab): official Google Gemini team skills, prompts and scripts used to build and reproduce Gemini model demos (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [seo-skills](https://github.com/everyinfra/seo-skills): free global SEO and GEO workbench skill for Claude Code, Codex and other agent hosts across 18 language markets (posted by @gittrend_io, added 2026-12-21 from X)
 - [youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills): AI agent skills for YouTube research including outlier videos, niche validation, comment mining and competitor analysis (posted by @gittrend_io, added 2026-12-21 from X)
+- [Anthropic Claude API Skill](https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md): official Anthropic reference skill for building with the Claude API and SDKs, updated for Claude Opus 5.6 defaults, model IDs, streaming, tool use, MCP and caching (posted by @opensourcelab9, added 2026-12-22 from X)
 
 ## Agent orchestration, multi-agent and chat bots
 
@@ -200,6 +202,8 @@ Agents that control a computer by voice, text or screen actions.
 - [OpenSky](https://github.com/saadkamal/opensky): open-source desktop agent controlled by voice or text; opens apps, clicks, scrolls and types across windows on macOS, Windows and Linux, and works offline with Ollama and Whisper (posted by @gittrend_io, added 2026-12-18 from X)
 - [Heard](https://github.com/heardlabs/heard): macOS app that reads your coding agent's progress aloud, speaking a short summary when Claude Code or Codex finishes or fails; runs locally with Kokoro (posted by @gittrend_io, added 2026-12-18 from X)
 - [OpenUltron](https://github.com/codeWithNitish01/OpenUltron): free Windows voice AI assistant with offline wake word, speaker verification, local Ollama fallback and PC control (posted by @gittrend_io, added 2026-12-21 from X)
+- [NOCA](https://github.com/NVIDIA/NOCA): NVIDIA Open Computer Agent, a computer-use agent and CLI for desktop, browser and terminal workflows on isolated target machines (posted by @trending_repos, added 2026-12-22 from X)
+- [Nod](https://github.com/n8n-io/nod): open-source personal desktop agent by n8n (Apache 2.0) with its own browser and computer environment to handle web tasks locally and ask before acting (posted by @NikolaiHri60143, added 2026-12-22 from X)
 
 ### Open-source OpenAI Skydive alternatives
 
@@ -241,6 +245,8 @@ MCP servers, browser and CLI tools, and utilities agents call.
 - [zword](https://github.com/sai2fast/zword): reverse engineering engine that decompiles every function in a binary for AI agents, with a native MCP server and answers that cite the original bytes (posted by @gittrend_io, added 2026-12-18 from X)
 - [Infisical](https://github.com/Infisical/infisical): open-source platform for managing secrets, certificates and access, including credentials used by AI agents (posted by @so_ainsight, added 2026-12-18 from X)
 - [svgdiagram](https://github.com/tonyzedginidze/svgdiagram): 1,073 publication-grade SVG editorial diagram templates that AI agents can render locally from JSON via CLI, stdio MCP server, Agent Skill or JS SDK (posted by @opensrc_ai, added 2026-12-18 from X)
+- [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp): native C code intelligence MCP server with 17 MCP tools and hybrid LSP type resolution that links code, docs and infrastructure configs in a persistent graph (posted by @NikolaiHri60143, added 2026-12-22 from X)
+- [rust-anything](https://github.com/erkamyaman/rust-anything): CLI and MCP pipeline for coding agents to incrementally rewrite apps from 12+ languages into Rust while verifying behavior against the original at every step (posted by @NikolaiHri60143, added 2026-12-22 from X)
 
 ## Memory and context
 
@@ -251,6 +257,7 @@ Long-term memory, shared context and retrieval for agents.
 - [Moss](https://github.com/usemoss/moss): low-latency LLM inference with built-in retrieval for real-time and long-running agents, with Python, TypeScript and OpenAI-compatible APIs (posted by @gittrend_io, added 2026-12-18 from X)
 - [pi-honcho](https://github.com/plastic-labs/pi-honcho): Honcho persistent memory extension for Pi; saves each session, adds memory directives and your peer card to the system prompt at session start, looks up relevant memory before each turn, and adds `honcho_chat` and `honcho_search` tools (MIT) (posted by [@GitTrend0x on X](https://x.com/i/status/2130558279302496634), added 2026-12-20 from X)
 - [LightRAG](https://github.com/HKUDS/LightRAG): fast knowledge-graph and dual-level retrieval-augmented generation framework for local and self-hosted AI knowledge bases (posted by @NikolaiHri60143, added 2026-12-21 from X)
+- [Graphify](https://github.com/Graphify-Labs/graphify): Apache-2.0 `/graphify` skill for Claude Code, Cursor, Codex and Gemini CLI that turns codebases, docs, SQL schemas, configs and PDFs into a queryable knowledge graph using local AST parsing without a vector store (posted by @NikolaiHri60143, added 2026-12-22 from X)
 
 ## Models, local inference and AI gateways
 
@@ -301,6 +308,7 @@ Video, image, music, 3D and speech tools.
 - [Popost](https://github.com/PopostAI/popost): turns links from TikTok, Instagram, YouTube and 10+ platforms into editable video and image-carousel projects to remake locally with AI agents, with 200+ templates (posted by @gittrend_io, added 2026-12-18 from X)
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio): fully local open-source ElevenLabs alternative for voice cloning, voice design, video dubbing, transcription and audiobooks across 646 languages (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [GNM](https://github.com/google/GNM): Google open-source ecosystem of parametric digital human models and 3D face perception stacks, starting with GNM Head (posted by @NikolaiHri60143, added 2026-12-21 from X)
+- [OpenTV](https://github.com/nexu-io/opentv): open-source local-first tool for making short dramas and motion comics with 200+ remixable templates driven by coding agents like Claude Code and Codex (posted by @gittrend_io, added 2026-12-22 from X)
 
 ## AI apps and applied AI
 
