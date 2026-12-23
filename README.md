@@ -48,7 +48,7 @@ Entries marked **[OJO]** are on the watch list. Entries added from the X repo fe
 
 ## My agents
 
-These are the seven coding agents I use day to day.
+These are the agents I use day to day: seven coding agents, plus the Grok CLI and Grok Bot, added 2026-12-23. All nine share the same synced rules.
 
 - [Pi](https://pi.dev): minimal, extensible terminal coding agent (repo: earendil-works/pi, formerly badlogic/pi-mono)
 - [OMP](https://github.com/can1357/oh-my-pi): oh-my-pi, a terminal coding agent built on Pi with extra built-in tools
@@ -57,6 +57,8 @@ These are the seven coding agents I use day to day.
 - [Claude Code](https://github.com/anthropics/claude-code): Anthropic's agentic coding tool for the terminal, IDE and desktop
 - [Codex](https://github.com/openai/codex): OpenAI's coding agent for the terminal, IDE and cloud
 - [Antigravity](https://antigravity.google): Google's agent-first development platform with an editor, CLI and agent manager
+- Grok CLI: xAI's Grok Build terminal coding agent (`grok`). It reads the shared rules through Claude compatibility
+- Grok Bot: my primary assistant bot and single point of contact, which routes work to my other bots and follows the same shared rules
 
 ## Private backups on this account
 
