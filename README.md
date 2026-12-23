@@ -486,10 +486,14 @@ Demos <b><a href="https://github.com/boldsoftware/shoulder">Shoulder</a></b>, a 
 </tr>
 </table>
 
-Videos below are AI how-to uploads from Dec 4 to Dec 21, 2026, grouped by topic and newest first within each group.
+Videos below are AI how-to uploads from Dec 4 to Dec 22, 2026, grouped by topic and newest first within each group.
 
 ### Claude Code and coding agents
 
+- [Opus 5.6 + 3D Builds Just Reinvented Web Design (Full Breakdown)](https://www.youtube.com/watch?v=JAK_xEmRack): Chase AI, Dec 22. Five-step workflow for building a scrollable 3D website with Claude Opus 5.6 and 3D Builds: reference images, parts list, 3D model, then Three.js or Blender.
+- [Pi Roam: Every AI Lab Is Going To Copy This... It's Brilliant](https://www.youtube.com/watch?v=dsX6jOm4IN0): lustoykov, Dec 22. Step-by-step look at Pi Roam, the desktop app from the Pi coding agent makers, covering models, plugins, widgets, projects, and multiplayer agents.
+- [Meta Just Released Their Ultimate Claude Code System](https://www.youtube.com/watch?v=ljZqAFnEtDM): AI LABS, Dec 22. Six-step Claude Code workflow modeled on Meta's agent app-building process, with setup and prompts so Claude plans, builds, and checks its own work.
+- [Claude Changed Completely: Here's What Matters (in 2027)](https://www.youtube.com/watch?v=Ck_0F6BGSP0): Jeff Su, Dec 22. Shows how to move Claude Chat preferences into Claude Code in the desktop app without using the terminal, including settings and using Claude Code on your files.
 - [How to build agents that fix their own production bugs](https://www.youtube.com/watch?v=xM9zjjioyCc): Warp, Dec 21. Warp lesson: connecting error monitoring to a software factory with webhooks so it reads a stack trace and opens a pull request with the fix automatically.
 - [Spec-driven development for coding agents](https://www.youtube.com/watch?v=fIU3hu16UXY): Warp, Dec 21. Warp lesson: adding triage and speccing stages with a human gate so a coding agent asks clarifying questions and commits an agreed markdown spec before writing code.
 - [Agents should decide when code is ready to merge](https://www.youtube.com/watch?v=KMOu8deASIY): Warp, Dec 21. Warp lesson: adding a verification skill that uses computer use to click through the app and attach screenshots to each PR, plus a merge-risk skill that scores alignment, blast radius, verification and rollback cost.
@@ -550,6 +554,9 @@ Videos below are AI how-to uploads from Dec 4 to Dec 21, 2026, grouped by topic 
 
 ### Prompting, skills and usage optimization
 
+- [Claude Usage Limit? Do THIS Instead!](https://www.youtube.com/watch?v=7r3zA6gVkho): Julian Goldie SEO, Dec 22. Ten fixes to cut Claude token use and avoid usage limits, such as uploading data instead of pasting it, limiting giant command output, trimming tools, and shortening the rules file.
+- [Claude Is INSANE When You Set Up This Folder Correctly](https://www.youtube.com/watch?v=DUjdAzf9DeU): Rick Mulready, Dec 22. Method for organizing Claude context into one business folder so instructions do not conflict or pile up.
+- [I Tried 200+ Claude Plugins, These 14 Are The Best](https://www.youtube.com/watch?v=3nFkl33KZDw): Ben AI, Dec 22. Walks through 14 Claude plugins and skills chosen from 200+, covering gaps such as reading websites and pulling social data.
 - [Claude Just Revealed How They ACTUALLY Use Opus 5.6](https://www.youtube.com/watch?v=4dgCIiKzS8Q): Nate Herk | AI Automation, Dec 21. Anthropic's prompting advice for Claude Opus 5.6, such as giving Claude a measurable goal and using screenshots, sketches and PDFs, plus a CLAUDE.md change to stop Claude rerunning tests that already passed.
 - [NEW Claude Code Skill is WILD!](https://www.youtube.com/watch?v=x7aJF1wIlQk): Julian Goldie SEO, Dec 21. How Claude Code skills work (one folder with a skill.md, personal vs project folders, auto-pick or slash command) and 5 steps to build your first skill with guard rails.
 - [NEW Mistral 5 Is CRAZY GOOD!](https://www.youtube.com/watch?v=LYxQRz6Xg2A): Julian Goldie SEO, Dec 20. Introduces Mistral 5 Nano and Flash and a Lane Switchboard page that routes each job to the right model to save tokens and avoid limits.
@@ -578,6 +585,19 @@ Videos below are AI how-to uploads from Dec 4 to Dec 21, 2026, grouped by topic 
 
 ### Agents and automation workflows
 
+- [Gemini Notebook Mission Control is INSANE!](https://www.youtube.com/watch?v=nijlzO0RMw8): Julian Goldie SEO, Dec 22. Shows how to connect Gemini Notebook to AgentOS through an MCP connector so agents can automate research, podcasts, presentations, and feedback analysis.
+- [Grok Bot now builds self running businesses](https://www.youtube.com/watch?v=MeaWfjXJyiI): Alex Finn, Dec 22. Prompt sequence for using Grok Bot to generate a business idea, build an autonomous site, and deploy it on Vercel.
+- [How to Build Persistent Agents with LangSmith](https://www.youtube.com/watch?v=NA2RAuZ3rZU): LangChain, Dec 22. Shows how to build persistent agents with LangSmith, covering four pillars and building up from the Deep Agents harness through evals and governance.
+- [I Built a Free Grok Bot That's Better Than the Real One](https://www.youtube.com/watch?v=9HF6EUspiHg): Sharbel A., Dec 22. Setup walkthrough for a free Grok Bot-style agent: install it, pick the model, give bots one job, and run a team from a phone.
+- [Claude Duet Finally Clicked When I Learned This](https://www.youtube.com/watch?v=KIZbmH_1LY8): Paul J Lipsky, Dec 22. Shows how to use Claude Duet as a task-based assistant through the Everything tab, channels as roles, and the Tasks view.
+- [Claude 5.6, FREE Google & NVIDIA 30B: 12 New AI Tools](https://www.youtube.com/watch?v=YGrxwCuQ9eY): Mervin Praison, Dec 22. Roundup of new AI tools you can use, including Claude 5.6, Google Antigravity mobile agents, and local models, with copy-paste commands.
+- [ChatGPT Can Now Use Your Computer For You](https://www.youtube.com/watch?v=sOmt7S5DoSA): Leon van Zyl, Dec 22. Walks through setting up ChatGPT Skydive computer use on Windows, then using it with Blender, Unreal Engine, Claude Code, and Codex.
+- [Claude Duet Chief of Staff Is Absolutely INSANE! 🤯](https://www.youtube.com/watch?v=XpxgPopBgOk): Julian Goldie SEO, Dec 22. Setup for using Claude Duet as a chief of staff: six skills, a standing rules sheet, a weekly rhythm, and a dashboard.
+- [AI Employee Tutorial: How to Set Up Viktor for Your Business](https://www.youtube.com/watch?v=Oyo1YNMqZ70): AI Master, Dec 22. Shows how to set up Viktor, an AI employee in Slack, and hand it team jobs such as video research, sponsor pitches, channel monitoring, and contract review.
+- [Gemini in Chrome Is WILD! (5 New Features)](https://www.youtube.com/watch?v=EdZCHfdN0Qw): Julian Goldie SEO, Dec 22. Shows how to use five Gemini in Chrome features: select from screen, image editing, custom prompt skills, interactive quizzes, and auto browse.
+- [Grok Bot’s New Marketing Factory Is CRAZY GOOD! 🤯](https://www.youtube.com/watch?v=EZxEEkO3lE0): Julian Goldie SEO, Dec 22. Shows how a Grok Bot marketing factory turns one sentence into marketing drafts, with an inspector bot and an approval gate before anything goes out, plus a copy-paste prompt.
+- [Grok Bot + Claude: Automate ANYTHING! 🤯](https://www.youtube.com/watch?v=eNjSMfAttnU): Julian Goldie SEO, Dec 22. Method for pairing Grok Bot with Claude Code around one business file: ask for a spoken briefing, then hand the build to Claude Code.
+- [NEW FREE DeepSeek Super Agent Is WILD! 🤯](https://www.youtube.com/watch?v=cqiA5y3_f_E): Julian Goldie SEO, Dec 22. Shows how to use DeepSeek's free Super Agent, including 8 skills for ads, landing pages, and content, and the rule to follow before starting.
 - [Claude Code Agent OS Is WILD!](https://www.youtube.com/watch?v=qvHB-vKo-Yw): Julian Goldie SEO, Dec 21. How to set up Agent OS, a shared-memory dashboard on top of Claude Code, with its 3D memory galaxy, self-checking video system, ad studio and morning briefing, in 7 setup steps.
 - [Researchers Are Using Gemini for Wild Things Now (And It Still Hallucinates)](https://www.youtube.com/watch?v=86Aa8KxxnAY): Andy Stapleton, Dec 21. How researchers use Gemini in Antigravity with science plugins such as Citation Checker to audit references and fact-check claims, plus Google's 16-line deep research skill that sends sub-agents to research several angles in parallel and returns a cited report.
 - [How I Made Grok Bot My Go-To AI Assistant](https://www.youtube.com/watch?v=j7gueZdGtIQ): The AI Advantage, Dec 21. How to set up Grok Bot as an AI assistant: download and setup, connecting apps, automating an inbox, daily routines, meeting prep and creating bots from templates.
@@ -689,6 +709,8 @@ Videos below are AI how-to uploads from Dec 4 to Dec 21, 2026, grouped by topic 
 
 ### App builders
 
+- [Build Your Own Business Booking System](https://www.youtube.com/watch?v=0AAU96RcXNA): Lovable, Dec 22. Lovable tutorial for building a business booking system: write the business plan first, then build staff check-in and booking flows.
+- [How i Built a 3-Agent Business App in Minutes with EnterPro](https://www.youtube.com/watch?v=LQkC1YUd5GY): The Metaverse Guy, Dec 22. Walks through building a small business app in EnterPro with three agents for customer inquiries, lead qualification, and task management.
 - [I Built & Shipped a Full Game in 12 Hours With Gemini Helium](https://www.youtube.com/watch?v=ii_gprQCp2c): Chong-U - AI Oriented Dev, Dec 21. Step-by-step workflow for building and shipping a game with Gemini Helium: premise, mockups, character and scene assets with Meshy and Blender, remixing mechanics, music, and shipping to web, PC, Mac, iOS and Android.
 - [Google Dropped ABSOLUTE Game Changing Updates! 🤯](https://www.youtube.com/watch?v=FlTOHQMZibo): Julian Goldie SEO, Dec 21. How business owners can use Google's Stitch for web design, Gemini Agent for automated workflows and Stitch Loop for continuous improvement.
 - [NEW Google AI Studio Update is ABSURD!](https://www.youtube.com/watch?v=yPNUGy_q8bw): Julian Goldie SEO, Dec 18. Walks through new Google AI Studio features (built-in analytics, live database viewer, publishing up to 10 live apps) by building a simple lead tracker app.
@@ -709,6 +731,9 @@ Videos below are AI how-to uploads from Dec 4 to Dec 21, 2026, grouped by topic 
 
 ### AI for productivity and Office
 
+- [How to Use Gemini Notebook in 7 Minutes](https://www.youtube.com/watch?v=08qAxcXDkAA): The AI Advantage, Dec 22. Shows how to use Gemini Notebook: set up a notebook, ask questions, check answers against sources, and turn research into podcasts and videos.
+- [Stop Sending PDFs! Use Gemini to Build an Interactive Site](https://www.youtube.com/watch?v=9Uwh_yCH4E8): Simpletivity with Scott Friesen, Dec 22. Shows how to use Gemini Notebook to turn a source and a prompt into an interactive one-page site or quiz instead of sending a PDF.
+- [NEW Claude Update is ABSURD! (FREE)](https://www.youtube.com/watch?v=cb4iibh0uOA): Julian Goldie SEO, Dec 22. Shows how to set up Claude Quick Write to dictate and generate text inside other apps.
 - [Make f*ck you money with Claude Opus 5.6 + free GitHub repos](https://www.youtube.com/watch?v=HbR0VF11gMg): Corey Ganim, Dec 21. Method for using Claude Opus 5.6 to turn a free GitHub repo into a sellable offer in under an hour, with the exact prompts, costs, landing page, sample ads and outreach scripts.
 - [I Passed the Claude Certified Architect Exam (Here's What You Need to Know)](https://www.youtube.com/watch?v=vmIRKqOxa2w): Mansel Scheffel, Dec 21. How to prepare for the Claude Certified Architect exam: eligibility, Architect vs Developer, reading the exam guides, the 5 principles of AI system design, and using Claude to turn exam guides into practice tests.
 - [Gemini Notebook Just Got HUGE Upgrades!](https://www.youtube.com/watch?v=xdJhZYWtREY): Julian Goldie SEO, Dec 21. How to use Gemini Notebook (formerly NotebookLM) agentic chat and cloud computer to build Word, PDF, PowerPoint and Excel files from your sources, with 6 copy-ready setups.
@@ -742,6 +767,12 @@ Videos below are AI how-to uploads from Dec 4 to Dec 21, 2026, grouped by topic 
 
 ### Image, video, voice and 3D
 
+- [How to Make AI UGC Ads from Product Photos (Video Ad Maker by Photoroom)](https://www.youtube.com/watch?v=zdvpLbbMGwU): AI Master, Dec 22. Shows how to make short AI UGC ads from product photos in Photoroom Video Ad Maker, including preset characters, virtual try-on, and Photoroom MCP in Claude.
+- [Make Realistic AI Movies Starring YOU (Step by Step)](https://www.youtube.com/watch?v=eak2YSmsyX4): AI Andy, Dec 22. Step-by-step workflow to star in an AI movie: build a character and voice from your photos, turn a rough idea into a shot list in ChatGPT, generate scenes in Muse Video 2 on Higgsfield, match the character across scenes, and edit the best takes.
+- [Google Antigravity Voice Studio Is Absolutely INSANE! 🤯](https://www.youtube.com/watch?v=F2wbIz8bAYM): Julian Goldie SEO, Dec 22. Steps to build a Voice Studio and Content Studio in Antigravity voice mode so one idea becomes a carousel, short, post, ads, and voiceover.
+- [Opus 5.6 Made a Real AI Commercial (Full Workflow)](https://www.youtube.com/watch?v=wH5YwjGf090): Prompt Engineer 48, Dec 22. Full workflow where Claude Opus 5.6 plans, prompts, checks, and edits a commercial and Muse Video 2 generates the shots, including Higgsfield MCP setup.
+- [Google Antigravity 3D Shorts Are Absolutely INSANE! 🤯](https://www.youtube.com/watch?v=xgwqfL95rHU): Julian Goldie SEO, Dec 22. Shows how to make 3D vertical shorts in Google Antigravity on the free plan, including the render setup and a safe-zone check.
+- [Grok Bot Just Got HUGE Voice Upgrades! 🔥](https://www.youtube.com/watch?v=3-3NW0udf9c): Julian Goldie SEO, Dec 22. Four-step setup for having Grok Bot and Claude Code turn agent reports into spoken briefings with character voices.
 - [Google GNM Is CRAZY Good at 3D Faces... Then I Gave It a Cat](https://www.youtube.com/watch?v=7G7f4Sc4A7g): Prompt Engineer 48, Dec 21. How to run Google's open-source GNM 3D face model locally to turn a photo into an animatable 3D head, using Google's demos and example scripts.
 - [Claude Code + VoiceStudio Sounds Scary GOOD!](https://www.youtube.com/watch?v=GXQarHbFd9k): Julian Goldie SEO, Dec 21. Setup of Voice Studio with Claude Code over MCP to clone a voice from 20 seconds of audio, turn a blog post into an audiobook and dub videos into other languages locally.
 - [Hermes Agent + Kimi K3.1 Is WILD! 🤯](https://www.youtube.com/watch?v=56SEgp7dTAo): Julian Goldie SEO, Dec 21. Three Hermes Agent skills inside Agent OS for making animated ads: a cartoon studio, a consistent mascot, and a robot that posts a new reel every morning.
