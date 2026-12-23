@@ -133,6 +133,7 @@ Tools that run, manage or switch between coding agents.
 - [dsh-go](https://github.com/ccch1mneyyy/dsh-Go): cross-platform mobile and desktop client for running DeepSeek Harness, Claude Code and Codex locally or controlling remote machines (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [Harness2](https://github.com/google-research/harness2): Google Research open-source AI agent harness (Apache 2.0) designed to improve agent task performance without changing the underlying model (posted by @opensourcelab9, added 2026-12-21 from X)
 - [Plannotator](https://github.com/backnotprop/plannotator): local review and annotation workspace for plans, diffs and feedback from coding agents like Claude Code, Codex and Gemini CLI (posted by @NikolaiHri60143, added 2026-12-22 from X)
+- [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent): Prime Intellect's self-improving Recursive Language Model (RLM) agent harness for coding workflows and long-running autonomous tasks (posted by @NikolaiHri60143, added 2026-12-23 from X)
 
 ## Agent skills and plugins
 
@@ -168,6 +169,7 @@ Skills, plugins and rule sets that change how a coding agent works.
 - [seo-skills](https://github.com/everyinfra/seo-skills): free global SEO and GEO workbench skill for Claude Code, Codex and other agent hosts across 18 language markets (posted by @gittrend_io, added 2026-12-21 from X)
 - [youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills): AI agent skills for YouTube research including outlier videos, niche validation, comment mining and competitor analysis (posted by @gittrend_io, added 2026-12-21 from X)
 - [Anthropic Claude API Skill](https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md): official Anthropic reference skill for building with the Claude API and SDKs, updated for Claude Opus 5.6 defaults, model IDs, streaming, tool use, MCP and caching (posted by @opensourcelab9, added 2026-12-22 from X)
+- [unrefuse](https://github.com/day50-dev/unrefuse): MIT plugin for Claude Code, OpenCode 2.6+ and Pi that detects false model refusals, strips the refusal from context and switches the turn to a fallback model with cost estimation (posted by @NikolaiHri60143, added 2026-12-23 from X)
 
 ## Agent orchestration, multi-agent and chat bots
 
@@ -192,6 +194,7 @@ Running teams of agents, and putting AI assistants into chat apps or workflows.
 - [Orkas](https://github.com/Orkas-AI/Orkas): local-first multi-agent desktop app where a Commander agent coordinates other agents (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [nanobot](https://github.com/HKUDS/nanobot): lightweight open-source personal AI agent built for low memory footprint and everyday automation (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [Agoragentic Desktop](https://github.com/Agoragentic/agoragentic-desktop): local Windows and macOS workspace for running a team of AI agents with a bundled offline model, MCP tools and action receipts (posted by @gittrend_io, added 2026-12-21 from X)
+- [OpenManus](https://github.com/FoundationAgents/OpenManus): open-source platform for building and managing collaborative AI agents and multi-agent workflows (posted by @gittrend_io, added 2026-12-23 from X)
 
 ## Desktop, voice and computer-use agents
 
@@ -288,6 +291,7 @@ Models, local model runners, inference servers, gateways and API lists.
 - [Experiential](https://github.com/experientiallabs/experiential): open-source zero-markup AI gateway for BYOK, self-hosted and marketplace models that learns from traffic to cut costs and recommend models (posted by @so_ainsight, added 2026-12-21 from X)
 - [chonk.cpp](https://github.com/V3sr/chonk.cpp): CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [nvdriver](https://github.com/nvdriver/nvdriver): clean-room Rust Linux kernel driver for NVIDIA GPUs supporting unmodified CUDA, PyTorch, NVML and Vulkan workloads (posted by @gittrend_io, added 2026-12-21 from X)
+- [INTELLECT-4](https://huggingface.co/PrimeIntellect/INTELLECT-4): Prime Intellect's MIT open-weight 284B-total (13B-active) long-horizon agent model post-trained natively as a Recursive Language Model (posted by @NikolaiHri60143, added 2026-12-23 from X)
 
 ## Media, voice and creative AI
 
@@ -312,6 +316,7 @@ Video, image, music, 3D and speech tools.
 - [GNM](https://github.com/google/GNM): Google open-source ecosystem of parametric digital human models and 3D face perception stacks, starting with GNM Head (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [OpenTV](https://github.com/nexu-io/opentv): open-source local-first tool for making short dramas and motion comics with 200+ remixable templates driven by coding agents like Claude Code and Codex (posted by @gittrend_io, added 2026-12-22 from X)
 - [ExcaliFlow Live](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/excaliflow_live): open-source voice-controlled whiteboard app from [Shubham Saboo's X post](https://x.com/Saboo_Shubham_/status/2135631512007750132) (@Saboo_Shubham_, Wed Dec 23, 2026, 2:00 AM ET, added 2026-12-23 from X). The post says Excaliflow is now fully voice controlled: you talk and Gemini Live draws the diagram, explains it, and turns it into a video, and that it is 100% open source, built with Gemini 4 Neon in Antigravity. The post links the [awesome-llm-apps collection](https://github.com/Shubhamsaboo/awesome-llm-apps); the voice version lives in its `voice_ai_agents/excaliflow_live` folder, and the shared canvas and MCP app are in [advanced_llm_apps/excaliflow](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/excaliflow). These are the post's own claims and were not independently verified.
+- [KittenTTS](https://github.com/KittenML/KittenTTS): open-source text-to-speech and ASR system supporting multiple languages, natural voice synthesis and custom voice model training (posted by @gittrend_io, added 2026-12-23 from X)
 
 ## AI apps and applied AI
 
@@ -342,6 +347,7 @@ Benchmarks, failure analysis and reliability checks for agents.
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer): deterministic static scanner that finds reliability and safety gaps in agent code (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [Agent Network Access Probe](https://github.com/trustabl/agent-network-access-probe): runs agent tools in an OpenShell or Docker sandbox, records the network endpoints they reach, and generates a network policy (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [agent-trace (agent-strace)](https://github.com/Siddhant-K-code/agent-trace): local, no-LLM recorder and reviewer for coding agent sessions; hooks save Claude Code, Codex, Copilot, Gemini CLI, Cursor/Grok Build and OpenCode sessions to .agent-traces/ with secret redaction, then replay, health and review show what a session did and did not prove before an agent PR is merged (MIT, experimental) (posted by @Siddhant_K_code, added 2026-12-18 from X)
+- [CommonTraces](https://github.com/MonliH/commontraces): CC0 public-domain dataset and local privacy-redacting uploader for sharing real coding-agent interaction trajectories (site: commontraces.org) (posted by @NikolaiHri60143, added 2026-12-23 from X)
 
 ## AI security testing
 
