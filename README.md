@@ -137,6 +137,7 @@ Tools that run, manage or switch between coding agents.
 
 ## Agent skills and plugins
 
+- [/tear-apart (micr-tear-apart)](https://github.com/Microck/skills/tree/main/skills/micr-tear-apart): Microck's skill that guides an agent to find concurrency, state and protocol bugs in any repository. Built on [tear](https://github.com/anomalyco/tear) by @anomalyco, it tests real code thoroughly with no internal mocks, and can run with a time or step limit or overnight. Install with `npx skills add Microck/skills`. [Source](https://x.com/JustMicrock/status/2135769368197763536).
 - [Anthropic Doc Co-Authoring](https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md): Draft specs and decision documents through context gathering, structured revision and a fresh-reader check. [Source](https://x.com/nurijanian/status/2133989810562052146).
 - [Jane Street Socratic Tutor](https://github.com/janestreet/agent_skills): Learn one question at a time with an initial diagnostic, skill tracking and spaced review. [Source](https://x.com/SohamR_7113/status/2134625025181585649).
 - [Skills from MCP servers in Claude](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available): Learn how MCP servers deliver reusable instructions alongside tools and how access varies by plan. [Source](https://x.com/DennisCode/status/2134371677358420394).
