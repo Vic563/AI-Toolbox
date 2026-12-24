@@ -172,6 +172,10 @@ Skills, plugins and rule sets that change how a coding agent works.
 - [youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills): AI agent skills for YouTube research including outlier videos, niche validation, comment mining and competitor analysis (posted by @gittrend_io, added 2026-12-21 from X)
 - [Anthropic Claude API Skill](https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md): official Anthropic reference skill for building with the Claude API and SDKs, updated for Claude Opus 5.6 defaults, model IDs, streaming, tool use, MCP and caching (posted by @opensourcelab9, added 2026-12-22 from X)
 - [unrefuse](https://github.com/day50-dev/unrefuse): MIT plugin for Claude Code, OpenCode 2.6+ and Pi that detects false model refusals, strips the refusal from context and switches the turn to a fallback model with cost estimation (posted by @NikolaiHri60143, added 2026-12-23 from X)
+- [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): AI UI/UX design skill with a design system generator and delivery checklist for building cleaner frontends with coding agents (posted by @NikolaiHri60143, added 2026-12-24 from X)
+- [immersive-section-skill](https://github.com/DanteboIz420/immersive-section-skill): free Claude and ChatGPT skill that turns a reference image and rough prompt into a 3D, scroll-driven website section (posted by @gittrend_io, added 2026-12-24 from X)
+- [linkedin-skills](https://github.com/sergebulaev/linkedin-skills): 12 Claude Code and Codex skills for writing LinkedIn posts, crafting comments, analyzing feeds, and managing a publishing cadence from the terminal (posted by @gittrend_io, added 2026-12-24 from X)
+- [OpenAI Plugins](https://github.com/openai/plugins): OpenAI's official sample plugins repository for Codex covering integrations like Figma, Notion, app development, and slides (posted by @so_ainsight, added 2026-12-24 from X)
 
 ## Agent orchestration, multi-agent and chat bots
 
@@ -198,6 +202,10 @@ Running teams of agents, and putting AI assistants into chat apps or workflows.
 - [nanobot](https://github.com/HKUDS/nanobot): lightweight open-source personal AI agent built for low memory footprint and everyday automation (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [Agoragentic Desktop](https://github.com/Agoragentic/agoragentic-desktop): local Windows and macOS workspace for running a team of AI agents with a bundled offline model, MCP tools and action receipts (posted by @gittrend_io, added 2026-12-21 from X)
 - [OpenManus](https://github.com/FoundationAgents/OpenManus): open-source platform for building and managing collaborative AI agents and multi-agent workflows (posted by @gittrend_io, added 2026-12-23 from X)
+- [Ruflo](https://github.com/ruvnet/ruflo): TypeScript agent harness for deploying multi-agent swarms and autonomous workflows with adaptive memory, RAG, and native Claude Code, Codex, and Hermes integration (posted by @opensrc_ai, added 2026-12-24 from X)
+- [Paperclip](https://github.com/paperclipai/paperclip): open-source Node.js and React app for orchestrating and managing teams of AI agents with org charts, budgets, governance, and goal tracking (posted by @opensrc_ai, added 2026-12-24 from X)
+- [Sim Studio](https://github.com/simstudioai/sim): open-source TypeScript platform for turning company workflows into background AI agents with 280+ integrations, durable execution, and observability (posted by @opensrc_ai, added 2026-12-24 from X)
+- [Mastra](https://github.com/mastra-ai/mastra): TypeScript framework for building AI-powered applications and agents with workflows, RAG, and observability (posted by @opensrc_ai, added 2026-12-24 from X)
 
 ## Desktop, voice and computer-use agents
 
@@ -212,6 +220,7 @@ Agents that control a computer by voice, text or screen actions.
 - [OpenUltron](https://github.com/codeWithNitish01/OpenUltron): free Windows voice AI assistant with offline wake word, speaker verification, local Ollama fallback and PC control (posted by @gittrend_io, added 2026-12-21 from X)
 - [NOCA](https://github.com/NVIDIA/NOCA): NVIDIA Open Computer Agent, a computer-use agent and CLI for desktop, browser and terminal workflows on isolated target machines (posted by @trending_repos, added 2026-12-22 from X)
 - [Nod](https://github.com/n8n-io/nod): open-source personal desktop agent by n8n (Apache 2.0) with its own browser and computer environment to handle web tasks locally and ask before acting (posted by @NikolaiHri60143, added 2026-12-22 from X)
+- [Page Agent](https://github.com/alibaba/page-agent): Alibaba's open-source JavaScript in-page GUI agent for controlling web interfaces with natural language without a browser extension or headless browser (posted by @opensrc_ai, added 2026-12-24 from X)
 
 ### Open-source OpenAI Skydive alternatives
 
@@ -255,6 +264,8 @@ MCP servers, browser and CLI tools, and utilities agents call.
 - [svgdiagram](https://github.com/tonyzedginidze/svgdiagram): 1,073 publication-grade SVG editorial diagram templates that AI agents can render locally from JSON via CLI, stdio MCP server, Agent Skill or JS SDK (posted by @opensrc_ai, added 2026-12-18 from X)
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp): native C code intelligence MCP server with 17 MCP tools and hybrid LSP type resolution that links code, docs and infrastructure configs in a persistent graph (posted by @NikolaiHri60143, added 2026-12-22 from X)
 - [rust-anything](https://github.com/erkamyaman/rust-anything): CLI and MCP pipeline for coding agents to incrementally rewrite apps from 12+ languages into Rust while verifying behavior against the original at every step (posted by @NikolaiHri60143, added 2026-12-22 from X)
+- [sandbox-runtime](https://github.com/anthropics/sandbox-runtime): Anthropic's lightweight OS-level sandboxing tool (`srt`) that enforces filesystem and network allowlist restrictions on AI agents and local MCP servers without containers (posted by @opensourcelab9, added 2026-12-24 from X)
+- [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer): tool that captures website network traffic and generates typed API clients in 10 languages, usable from Claude Code, Codex, Cursor, and OpenCode (posted by @so_ainsight, added 2026-12-24 from X)
 
 ## Memory and context
 
@@ -295,6 +306,7 @@ Models, local model runners, inference servers, gateways and API lists.
 - [chonk.cpp](https://github.com/V3sr/chonk.cpp): CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [nvdriver](https://github.com/nvdriver/nvdriver): clean-room Rust Linux kernel driver for NVIDIA GPUs supporting unmodified CUDA, PyTorch, NVML and Vulkan workloads (posted by @gittrend_io, added 2026-12-21 from X)
 - [INTELLECT-4](https://huggingface.co/PrimeIntellect/INTELLECT-4): Prime Intellect's MIT open-weight 284B-total (13B-active) long-horizon agent model post-trained natively as a Recursive Language Model (posted by @NikolaiHri60143, added 2026-12-23 from X)
+- [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb): Apache 2.0 ternary-compressed 27B local model from Loyal AI (based on Qwen 3.8 27B) packed into a 6.16 GB file with 262K context, thinking mode, and tool calling (posted by @NikolaiHri60143, added 2026-12-24 from X)
 
 ## Media, voice and creative AI
 
@@ -351,6 +363,8 @@ Benchmarks, failure analysis and reliability checks for agents.
 - [Agent Network Access Probe](https://github.com/trustabl/agent-network-access-probe): runs agent tools in an OpenShell or Docker sandbox, records the network endpoints they reach, and generates a network policy (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [agent-trace (agent-strace)](https://github.com/Siddhant-K-code/agent-trace): local, no-LLM recorder and reviewer for coding agent sessions; hooks save Claude Code, Codex, Copilot, Gemini CLI, Cursor/Grok Build and OpenCode sessions to .agent-traces/ with secret redaction, then replay, health and review show what a session did and did not prove before an agent PR is merged (MIT, experimental) (posted by @Siddhant_K_code, added 2026-12-18 from X)
 - [CommonTraces](https://github.com/MonliH/commontraces): CC0 public-domain dataset and local privacy-redacting uploader for sharing real coding-agent interaction trajectories (site: commontraces.org) (posted by @NikolaiHri60143, added 2026-12-23 from X)
+- [promptfoo](https://github.com/promptfoo/promptfoo): open-source CLI and CI/CD tool for testing, tracking, evaluating, and red-teaming prompts, agents, and RAG pipelines across LLM providers (posted by @gittrend_io, added 2026-12-24 from X)
+- [Hugging Face Local LLM Leaderboard](https://openevals-local-llm-leaderboard.static.hf.space/): Hugging Face v0.1 preview leaderboard benchmarking specific local model quantizations and inference engines on coding and terminal agent tasks with VRAM filters (posted by @NikolaiHri60143, added 2026-12-24 from X)
 
 ## AI security testing
 
@@ -359,6 +373,7 @@ AI agents and tools for authorized security testing.
 - [Decepticon](https://github.com/BitterSecurity/Decepticon): autonomous red team hacking agent that looks for weaknesses from an attacker's view, meant only for authorized targets (posted by @so_ainsight and @trending_repos, added 2026-12-18 from X)
 - [Shannon](https://github.com/KeygraphHQ/shannon): open-source AI penetration testing tool for web apps and APIs that tries real exploits to confirm a finding, meant only for your own or authorized systems (posted by @NikolaiHri60143, added 2026-12-18 from X)
 - [OpenHack](https://github.com/openhackai/OpenHack): open-source AI pentest harness that uses Claude Code or Codex to scan codebases for vulnerabilities and generate PoC scripts (posted by @opensourcelab9, added 2026-12-21 from X)
+- [garak](https://github.com/NVIDIA/garak): NVIDIA's open-source LLM vulnerability scanner with 190+ probes for testing prompt injection, data leakage, hallucinations, and other unwanted behaviors (posted by @so_ainsight, added 2026-12-24 from X)
 
 ## ML pipelines and orchestration
 
