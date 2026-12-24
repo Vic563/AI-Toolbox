@@ -406,6 +406,14 @@ Source: [@daniel_mac8 post](https://x.com/daniel_mac8/status/2134066785498357940
 3. **Break it on purpose.** SKILL.md (line 222): "A contract can be too weak and still prove. Cover each case of the result and the new state, then break the body on purpose and check that the build refuses it." Takeaway: try this with tests. Introduce a bug you know they should catch, and see whether they still pass.
 4. **Show it what to copy.** SKILL.md (lines 224 to 230) has a "What to copy" table that maps each task type to example code to start from, for example "Claims about standard input and output" starts from `rattle/tests/programs/cat`, and `cp` or `save` beside it for files; "Recursive enums, parsers, compilers" starts from `rattle/examples/exprc`, `rattle/tests/programs/set`; "A type with an invariant and a model" starts from `rattle/tests/programs/set`, `rattle/tests/programs/by_hand/slots`. Takeaway: pick three tasks you do all the time, and for each one point your agent to the best example in your repo.
 
+### Explainer Video Prompt Tip from Alex Albert
+
+Source: [@alexalbert__ post](https://x.com/alexalbert__/status/2136114693060313461) by @alexalbert__, Thu Dec 24, 2026 (added 2026-12-24 from X). Add this line to your prompt to make the explainer videos Opus 5.6 generates much better. Alex says it "really helps Claude with theory of mind of the viewer". The post quotes [Boris Cherny on explanatory videos and artifacts](https://x.com/bcherny/status/2135821803000156538).
+
+```text
+Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.
+```
+
 ## Research and reading
 
 - [Addy Osmani’s Claude Code Stop hook tip](https://x.com/addyosmani/status/2134453729986560380): Run fast tests, type checks and lint before Claude Code finishes so it can address failures in the same turn.
