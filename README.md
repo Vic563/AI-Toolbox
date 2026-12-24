@@ -414,6 +414,20 @@ Source: [@alexalbert__ post](https://x.com/alexalbert__/status/21361146930603134
 Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.
 ```
 
+### Let Your Agents Complain Prompt
+
+Source: [@leodev post](https://x.com/leodev/status/2136084230514016266) by @leodev, Thu Dec 24, 2026 (added 2026-12-24 from X). Leo recommends letting your agents "complain", and says the idea came from @kentcdodds, so this prompt is adapted from @kentcdodds. Leo also says not to just copy the prompt, but to adjust it to your own workflows. It is stored here as posted.
+
+```text
+When you finish a task, complain about it.
+
+Tell me what slowed you down: flaky tests, broken scripts, stale docs. You get two complaints, so pick the worst.
+
+File each one as an issue. Say what happened, how to reproduce it and what it cost you. Don't fix it now.
+
+Every night, group the complaints and open PRs. Anything risky waits for me.
+```
+
 ## Research and reading
 
 - [Addy Osmani’s Claude Code Stop hook tip](https://x.com/addyosmani/status/2134453729986560380): Run fast tests, type checks and lint before Claude Code finishes so it can address failures in the same turn.
