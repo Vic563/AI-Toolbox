@@ -176,6 +176,8 @@ Skills, plugins and rule sets that change how a coding agent works.
 - [immersive-section-skill](https://github.com/DanteboIz420/immersive-section-skill): free Claude and ChatGPT skill that turns a reference image and rough prompt into a 3D, scroll-driven website section (posted by @gittrend_io, added 2026-12-24 from X)
 - [linkedin-skills](https://github.com/sergebulaev/linkedin-skills): 12 Claude Code and Codex skills for writing LinkedIn posts, crafting comments, analyzing feeds, and managing a publishing cadence from the terminal (posted by @gittrend_io, added 2026-12-24 from X)
 - [OpenAI Plugins](https://github.com/openai/plugins): OpenAI's official sample plugins repository for Codex covering integrations like Figma, Notion, app development, and slides (posted by @so_ainsight, added 2026-12-24 from X)
+- [ghost-editor](https://github.com/kurbaitaev/ghost-editor): Claude Code skill that turns raw talking-head phone footage into a finished 1080x1920 reel with 21 edit styles, rendering locally on Apple Silicon Macs (posted by @gittrend_io, added 2026-12-25 from X)
+- [motion-studio](https://github.com/seeconever/motion-studio): free Claude Code skill and prompt pack for generating motion-design animations with Opus 5.6, including 18 viral clip prompts and fixes for AI-looking motion (posted by @so_ainsight, added 2026-12-25 from X)
 
 ## Agent orchestration, multi-agent and chat bots
 
@@ -277,6 +279,7 @@ Long-term memory, shared context and retrieval for agents.
 - [pi-honcho](https://github.com/plastic-labs/pi-honcho): Honcho persistent memory extension for Pi; saves each session, adds memory directives and your peer card to the system prompt at session start, looks up relevant memory before each turn, and adds `honcho_chat` and `honcho_search` tools (MIT) (posted by [@GitTrend0x on X](https://x.com/i/status/2130558279302496634), added 2026-12-20 from X)
 - [LightRAG](https://github.com/HKUDS/LightRAG): fast knowledge-graph and dual-level retrieval-augmented generation framework for local and self-hosted AI knowledge bases (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [Graphify](https://github.com/Graphify-Labs/graphify): Apache-2.0 `/graphify` skill for Claude Code, Cursor, Codex and Gemini CLI that turns codebases, docs, SQL schemas, configs and PDFs into a queryable knowledge graph using local AST parsing without a vector store (posted by @NikolaiHri60143, added 2026-12-22 from X)
+- [session-master-kit](https://github.com/lsliwko/session-master-kit): open-source toolkit for long-horizon AI coding with a persistent Master planning session, swappable multi-provider Worker agents, an append-only decision ledger, and a pre-compaction handoff hook (posted by @NikolaiHri60143, added 2026-12-25 from X)
 
 ## Models, local inference and AI gateways
 
@@ -307,6 +310,9 @@ Models, local model runners, inference servers, gateways and API lists.
 - [nvdriver](https://github.com/nvdriver/nvdriver): clean-room Rust Linux kernel driver for NVIDIA GPUs supporting unmodified CUDA, PyTorch, NVML and Vulkan workloads (posted by @gittrend_io, added 2026-12-21 from X)
 - [INTELLECT-4](https://huggingface.co/PrimeIntellect/INTELLECT-4): Prime Intellect's MIT open-weight 284B-total (13B-active) long-horizon agent model post-trained natively as a Recursive Language Model (posted by @NikolaiHri60143, added 2026-12-23 from X)
 - [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb): Apache 2.0 ternary-compressed 27B local model from Loyal AI (based on Qwen 3.8 27B) packed into a 6.16 GB file with 262K context, thinking mode, and tool calling (posted by @NikolaiHri60143, added 2026-12-24 from X)
+- [Inferrax](https://github.com/erfanzar/inferrax): open-source Rust and Metal 4.1 LLM inference and serving engine for Apple Silicon that memory-maps SafeTensors with bounded selective MoE residency, running 95B MoE models in about 23 GiB RAM without Python, MLX, or llama.cpp (posted by @NikolaiHri60143, added 2026-12-25 from X)
+- [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4): Zhipu AI's open-weight 754B flagship model with a 1M context window built on a Loop Transformer architecture that reuses 28 middle layers for 106 effective layers of depth (posted by @NikolaiHri60143, added 2026-12-25 from X)
+- [open-fable-alternatives](https://github.com/RitOnchain/open-fable-alternatives): ranked list of 59 free alternatives to Claude Fable 5.2 for coding and agent work (43 with no signup or credit card), with setup guides for phones, laptops, gaming PCs, and free cloud GPUs (posted by @gittrend_io, added 2026-12-25 from X)
 
 ## Media, voice and creative AI
 
@@ -347,6 +353,7 @@ End-user AI apps and AI applied to specific fields.
 - [CLI Printing Press](https://github.com/mvanhorn/cli-printing-press): generates agent-first CLIs, Claude Code/Codex skills and MCP servers from API documentation or websites (posted by @opensrc_ai in its weekly list, added 2026-12-18 from X)
 - [Anarlog](https://github.com/fastrepl/anarlog): open-source local-first AI meeting notepad (formerly Hyprnote) built in Rust and GPUI, bot-free with local SQLite and BYOK (posted by @NikolaiHri60143, @opensourcelab9, added 2026-12-21 from X)
 - [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading): open-source personal trading AI agent from HKUDS (posted by @NikolaiHri60143, added 2026-12-21 from X)
+- [ai-meeting-assistant-copilot](https://github.com/tanzeeldevAi/ai-meeting-assistant-copilot): real-time AI meeting assistant that listens to Zoom, Google Meet, and Teams calls and shows suggested responses on a private overlay hidden from screen sharing using your Claude or ChatGPT subscription (posted by @gittrend_io, added 2026-12-25 from X)
 
 ## Agent evals and debugging
 
@@ -365,6 +372,7 @@ Benchmarks, failure analysis and reliability checks for agents.
 - [CommonTraces](https://github.com/MonliH/commontraces): CC0 public-domain dataset and local privacy-redacting uploader for sharing real coding-agent interaction trajectories (site: commontraces.org) (posted by @NikolaiHri60143, added 2026-12-23 from X)
 - [promptfoo](https://github.com/promptfoo/promptfoo): open-source CLI and CI/CD tool for testing, tracking, evaluating, and red-teaming prompts, agents, and RAG pipelines across LLM providers (posted by @gittrend_io, added 2026-12-24 from X)
 - [Hugging Face Local LLM Leaderboard](https://openevals-local-llm-leaderboard.static.hf.space/): Hugging Face v0.1 preview leaderboard benchmarking specific local model quantizations and inference engines on coding and terminal agent tasks with VRAM filters (posted by @NikolaiHri60143, added 2026-12-24 from X)
+- [is-agent-ready](https://github.com/erkamyaman/is-agent-ready): audits a website against Cloudflare's Level 5 agent-readiness criteria, reviewing public interfaces including OpenAPI, OAuth metadata, and MCP discovery (posted by @gittrend_io, added 2026-12-25 from X)
 
 ## AI security testing
 
