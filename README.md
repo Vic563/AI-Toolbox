@@ -445,6 +445,35 @@ File each one as an issue. Say what happened, how to reproduce it and what it co
 Every night, group the complaints and open PRs. Anything risky waits for me.
 ```
 
+### Parallel Quota-Burn Prompt from @indexsy
+
+Source: [@indexsy post](https://x.com/indexsy/status/2136248928584802562) by @indexsy, Thu Dec 24, 2026 (added 2026-12-24 from X). The post opens "Here's the prompt, Merry Xmas everyone:" and quotes [Theo's post about burning Claude resets](https://x.com/theo/status/2136186618751193346). It is stored here as posted.
+
+```text
+Use parallel sub-agents and work autonomously until my quota expires at Fri Dec 25, 2026 12:59 AM PDT: hard stop at Fri Dec 25, 2026 at 12:49 AM PDT (10-minute safety buffer so you never burn next week's fresh quota). Do NOT push to production/main without my final OK; keep all code fixes verified locally or in staging branches/diffs.
+
+Run these 4 passes in parallel:
+
+1. Extend history & mine failures into evals:
+   - Check all Claude Code / Codex / agent configs on this machine and extend history retention to 6+ months (instead of the 30-day default).
+   - Mine the last 30 days of agent logs for recurring failures, wasted turns, bad tool calls, and human corrections.
+   - Turn the top failure modes into a repeatable local eval suite, verify they fail against current skills/CLAUDE.md/tools, iterate until the eval hits 100%, then trim the skills/prompts down to the smallest context that still scores 100%.
+
+2. Kill slow tool calls & compute bottlenecks:
+   - From the same 30-day history, rank the top 10 slowest commands (>30s), flaky dev servers, port/lock collisions, disk/RAM bottlenecks, and slow CI steps (>5 min).
+   - Build and benchmark concrete fixes that speed them up 5x-10x so parallel agents don't collide and stay inside the 1-hour prompt cache.
+
+3. Slop audit + 50% size/speed sweep (on our main active repo):
+   - Hunt LLM-added junk (dead abstractions, redundant wrappers, unused helpers, bloated CSS/JS) and unit tests that only test mocks or never catch real regressions.
+   - Target a 50% reduction in initial load payload and build/CI time using only locally verified, low-risk changes.
+
+4. Multi-model verification & reasoning calibration:
+   - Have a second model (Neon or Codex) cross-review every proposed diff for bugs and simplicity (max 3 loops, drop anything risky).
+   - Replay 10 real High/Max tasks from history at Low/Medium reasoning and give me a 1-page rule sheet of what safely runs at Low/Medium with zero quality loss.
+
+When done (or at 12:49 AM PDT on Dec 25, whichever comes first), stop all sub-agents and return one concise executive summary with: before/after numbers, lines deleted, eval scores, exact diffs ready for my 1-tap ship, and anything needing my call.
+```
+
 ## Research and reading
 
 - [Addy Osmani’s Claude Code Stop hook tip](https://x.com/addyosmani/status/2134453729986560380): Run fast tests, type checks and lint before Claude Code finishes so it can address failures in the same turn.
