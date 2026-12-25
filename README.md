@@ -474,6 +474,16 @@ Run these 4 passes in parallel:
 When done (or at 12:49 AM PDT on Dec 25, whichever comes first), stop all sub-agents and return one concise executive summary with: before/after numbers, lines deleted, eval scores, exact diffs ready for my 1-tap ship, and anything needing my call.
 ```
 
+### Skill Iteration Loop Prompt from @coreyganim
+
+Source: [@coreyganim post](https://x.com/coreyganim/status/2136158123974865238) by @coreyganim, Thu Dec 24, 2026 (added 2026-12-25 from X). The post quotes [Corey Ganim's earlier post](https://x.com/coreyganim/status/2135786230617125098) ("This takes 10 seconds but improves the output of your AI agents by 5-10x (or more)"). It is stored here as posted.
+
+```text
+Take the workflow that we just ran and turn it into a skill. Consider the skill version 1. Once you finish version 1, I want you to run in a loop until you can either make the skill 10x more efficient or cut the time it takes to perform the workflow in half. Deploy subagents as needed and don’t come back to me until you’ve achieved the goal.
+```
+
+Then have it create a table showing you the performance of each iteration of the skill (example screenshot attached) so you can understand what changed during each iteration.
+
 ## Research and reading
 
 - [Addy Osmani’s Claude Code Stop hook tip](https://x.com/addyosmani/status/2134453729986560380): Run fast tests, type checks and lint before Claude Code finishes so it can address failures in the same turn.
