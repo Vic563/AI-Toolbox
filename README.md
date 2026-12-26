@@ -1,6 +1,6 @@
 # Victor's Sites & Tools
 
-Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-21.
+Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-26.
 
 ## Contents
 
@@ -137,6 +137,7 @@ Tools that run, manage or switch between coding agents.
 
 ## Agent skills and plugins
 
+- [/be-delusional](https://github.com/DannyMac180/skills/tree/main/be-delusional): Dan McAteer's free, open-source Attention Heads skill. Give it a task or improvement idea and it raises the target by an order of magnitude, naming the tame ceiling, the 10x to 100x lever, the hard invariant, and the proof bar, then rewrites the prompt and stops so you can review it. [Source](https://x.com/daniel_mac8/status/2136888895983780226). [Install notes](https://www.attentionheads.ai/p/be-delusional).
 - /excellent-explainer: Dan McAteer's skill, which he says he made by turning [Alex Albert's explainer video prompt tip](#explainer-video-prompt-tip-from-alex-albert) into a reusable skill. He then used it to create an explainer video about Boris Cherny's "verify" pattern (give Claude a way to check its own work). The post does not link the skill file, and it was not found in the thread or in Dan's public [skills repo](https://github.com/DannyMac180/skills) as of Dec 24, 2026, so only this record is kept here. [Source](https://x.com/daniel_mac8/status/2136137462439096732).
 - [/tear-apart (micr-tear-apart)](https://github.com/Microck/skills/tree/main/skills/micr-tear-apart): Microck's skill that guides an agent to find concurrency, state and protocol bugs in any repository. Built on [tear](https://github.com/anomalyco/tear) by @anomalyco, it tests real code thoroughly with no internal mocks, and can run with a time or step limit or overnight. Install with `npx skills add Microck/skills`. [Source](https://x.com/JustMicrock/status/2135769368197763536).
 - [Anthropic Doc Co-Authoring](https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md): Draft specs and decision documents through context gathering, structured revision and a fresh-reader check. [Source](https://x.com/nurijanian/status/2133989810562052146).
