@@ -1,6 +1,6 @@
 # Victor's Sites & Tools
 
-Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-26.
+Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-28.
 
 ## Contents
 
@@ -136,6 +136,7 @@ Tools that run, manage or switch between coding agents.
 - [Harness2](https://github.com/google-research/harness2): Google Research open-source AI agent harness (Apache 2.0) designed to improve agent task performance without changing the underlying model (posted by @opensourcelab9, added 2026-12-21 from X)
 - [Plannotator](https://github.com/backnotprop/plannotator): local review and annotation workspace for plans, diffs and feedback from coding agents like Claude Code, Codex and Gemini CLI (posted by @NikolaiHri60143, added 2026-12-22 from X)
 - [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent): Prime Intellect's self-improving Recursive Language Model (RLM) agent harness for coding workflows and long-running autonomous tasks (posted by @NikolaiHri60143, added 2026-12-23 from X)
+- [t3os](https://github.com/pingdotgg/t3os): early-alpha headless OS built on Ubuntu for running coding agents like Claude Code and Codex on a dedicated machine, aimed at cutting tool-call and permission failures (posted by @so_ainsight, added 2026-12-28 from X)
 
 ## Agent skills and plugins
 
@@ -181,6 +182,10 @@ Skills, plugins and rule sets that change how a coding agent works.
 - [OpenAI Plugins](https://github.com/openai/plugins): OpenAI's official sample plugins repository for Codex covering integrations like Figma, Notion, app development, and slides (posted by @so_ainsight, added 2026-12-24 from X)
 - [ghost-editor](https://github.com/kurbaitaev/ghost-editor): Claude Code skill that turns raw talking-head phone footage into a finished 1080x1920 reel with 21 edit styles, rendering locally on Apple Silicon Macs (posted by @gittrend_io, added 2026-12-25 from X)
 - [motion-studio](https://github.com/seeconever/motion-studio): free Claude Code skill and prompt pack for generating motion-design animations with Opus 5.6, including 18 viral clip prompts and fixes for AI-looking motion (posted by @so_ainsight, added 2026-12-25 from X)
+- [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge): agent skills for Claude Code and Codex that turn a request into 2D game art (characters, moves, maps) and now whole single-file browser games (posted by @opensourcelab9, added 2026-12-28 from X)
+- [wondelai/skills](https://github.com/wondelai/skills): 67 agent skills that apply methods from well-known books to marketing, UX, sales and code design work for Claude, Codex, Cursor and other agents (posted by @opensourcelab9, added 2026-12-28 from X)
+- [viral-hook-launch](https://github.com/atharvamhaske/viral-hook-launch): agent skill that turns one website link into a 7-second 1080p 60 fps launch video using your logo, colors, fonts and screenshots (posted by @gittrend_io, added 2026-12-28 from X)
+- [ghost-studio](https://github.com/effe-exe/ghost-studio): Claude Code skill that runs a full design studio from brief to shipped build (research, art direction, Figma, build, polish, QA) with approval gates per phase (posted by @gittrend_io, added 2026-12-28 from X)
 
 ## Agent orchestration, multi-agent and chat bots
 
@@ -271,6 +276,9 @@ MCP servers, browser and CLI tools, and utilities agents call.
 - [rust-anything](https://github.com/erkamyaman/rust-anything): CLI and MCP pipeline for coding agents to incrementally rewrite apps from 12+ languages into Rust while verifying behavior against the original at every step (posted by @NikolaiHri60143, added 2026-12-22 from X)
 - [sandbox-runtime](https://github.com/anthropics/sandbox-runtime): Anthropic's lightweight OS-level sandboxing tool (`srt`) that enforces filesystem and network allowlist restrictions on AI agents and local MCP servers without containers (posted by @opensourcelab9, added 2026-12-24 from X)
 - [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer): tool that captures website network traffic and generates typed API clients in 10 languages, usable from Claude Code, Codex, Cursor, and OpenCode (posted by @so_ainsight, added 2026-12-24 from X)
+- [Agent-Reach](https://github.com/Panniantong/Agent-Reach): one CLI that lets AI agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and XiaoHongShu with no API fees (posted by @trending_repos, added 2026-12-28 from X)
+- [AnywhereMCP](https://github.com/farrashaykar/AnywhereMCP): self-hosted Rust MCP gateway giving AI agents scoped, per-client token access to your machines, with human approvals and audit logs (posted by @gittrend_io, added 2026-12-28 from X)
+- [lusor](https://github.com/lusor-ai/lusor): drive real iPhone and Android apps from a coding agent or Playwright-style scripts, including scraping app screens as Markdown (posted by @gittrend_io, added 2026-12-28 from X)
 
 ## Memory and context
 
@@ -283,6 +291,7 @@ Long-term memory, shared context and retrieval for agents.
 - [LightRAG](https://github.com/HKUDS/LightRAG): fast knowledge-graph and dual-level retrieval-augmented generation framework for local and self-hosted AI knowledge bases (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [Graphify](https://github.com/Graphify-Labs/graphify): Apache-2.0 `/graphify` skill for Claude Code, Cursor, Codex and Gemini CLI that turns codebases, docs, SQL schemas, configs and PDFs into a queryable knowledge graph using local AST parsing without a vector store (posted by @NikolaiHri60143, added 2026-12-22 from X)
 - [session-master-kit](https://github.com/lsliwko/session-master-kit): open-source toolkit for long-horizon AI coding with a persistent Master planning session, swappable multi-provider Worker agents, an append-only decision ledger, and a pre-compaction handoff hook (posted by @NikolaiHri60143, added 2026-12-25 from X)
+- [MinerU](https://github.com/opendatalab/MinerU): converts PDFs, Word, Excel, PowerPoint and scanned images into LLM-ready Markdown or JSON for agent workflows (posted by @opensourcelab9, added 2026-12-28 from X)
 
 ## Models, local inference and AI gateways
 
@@ -341,6 +350,7 @@ Video, image, music, 3D and speech tools.
 - [OpenTV](https://github.com/nexu-io/opentv): open-source local-first tool for making short dramas and motion comics with 200+ remixable templates driven by coding agents like Claude Code and Codex (posted by @gittrend_io, added 2026-12-22 from X)
 - [ExcaliFlow Live](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/excaliflow_live): open-source voice-controlled whiteboard app from [Shubham Saboo's X post](https://x.com/Saboo_Shubham_/status/2135631512007750132) (@Saboo_Shubham_, Wed Dec 23, 2026, 2:00 AM ET, added 2026-12-23 from X). The post says Excaliflow is now fully voice controlled: you talk and Gemini Live draws the diagram, explains it, and turns it into a video, and that it is 100% open source, built with Gemini 4 Neon in Antigravity. The post links the [awesome-llm-apps collection](https://github.com/Shubhamsaboo/awesome-llm-apps); the voice version lives in its `voice_ai_agents/excaliflow_live` folder, and the shared canvas and MCP app are in [advanced_llm_apps/excaliflow](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/excaliflow). These are the post's own claims and were not independently verified.
 - [KittenTTS](https://github.com/KittenML/KittenTTS): open-source text-to-speech and ASR system supporting multiple languages, natural voice synthesis and custom voice model training (posted by @gittrend_io, added 2026-12-23 from X)
+- [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator): open-source real-time speech translation with bilingual captions on Web, iOS, macOS and Android, self-hostable with Docker Compose (posted by @gittrend_io, added 2026-12-28 from X)
 
 ## AI apps and applied AI
 
@@ -357,6 +367,8 @@ End-user AI apps and AI applied to specific fields.
 - [Anarlog](https://github.com/fastrepl/anarlog): open-source local-first AI meeting notepad (formerly Hyprnote) built in Rust and GPUI, bot-free with local SQLite and BYOK (posted by @NikolaiHri60143, @opensourcelab9, added 2026-12-21 from X)
 - [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading): open-source personal trading AI agent from HKUDS (posted by @NikolaiHri60143, added 2026-12-21 from X)
 - [ai-meeting-assistant-copilot](https://github.com/tanzeeldevAi/ai-meeting-assistant-copilot): real-time AI meeting assistant that listens to Zoom, Google Meet, and Teams calls and shows suggested responses on a private overlay hidden from screen sharing using your Claude or ChatGPT subscription (posted by @gittrend_io, added 2026-12-25 from X)
+- [Horizon](https://github.com/Thysrael/Horizon): AI news radar that aggregates multiple sources into daily English and Chinese briefings, delivered via Feishu bot or webhooks (posted by @gittrend_io, added 2026-12-28 from X)
+- [OpenUI](https://github.com/thesysdev/openui): open standard and framework for turning model output into streaming, structured generative UI, with runtimes for React, Vue, Svelte, SwiftUI and more (posted by @gittrend_io, added 2026-12-28 from X)
 
 ## Agent evals and debugging
 
