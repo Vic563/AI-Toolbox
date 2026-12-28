@@ -108,6 +108,8 @@ My own projects.
 
 - [Pi Web](https://github.com/zhudatou630/pi-web): local browser workspace for the Pi coding agent that shares Pi's local config and session files, so a session started in the terminal can continue in the browser and back; multi-tab split chat, side chats, Git diffs, file editing, notes, built-in terminal and browser (MIT; started as a fork of agegr/pi-web) (posted by [@Shoumya23 on X](https://x.com/i/status/2134629041026261452), added 2026-12-20 from X)
 
+- [GatPi-Fleet (pi-dash)](https://github.com/Gattic/GatPi-Fleet): terminal dashboard that watches and drives every running Pi coding session on this machine and on other machines over ssh, including live state, resources, context, usage and crash recovery, plus an optional private Android gateway ([gatpi.dev](https://gatpi.dev), MIT) (posted by [@Gattic on X](https://x.com/Gattic/status/2137392878879981782), added 2026-12-27 from X)
+
 - [FreeHand](https://github.com/microsoft/FreeHand): minimal agent harness from Microsoft Research that keeps only one bash tool, a roughly 200-word prompt, a context the model manages itself, and a meter for context, cost and time, leaving the rest to the model; part of the AgentOpt series (MIT) (posted by [@xiaomovps on X](https://x.com/xiaomovps/status/2134807562117960004), added 2026-12-20 from X)
 
 - [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent): roughly 100-line AI agent from the SWE-agent team that solves GitHub issues or helps in the command line, with no huge configs or giant monorepo; scores over 74% on SWE-bench verified (MIT) (posted by [@xiaomovps on X](https://x.com/xiaomovps/status/2134807562117960004), added 2026-12-20 from X)
