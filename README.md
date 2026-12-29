@@ -1,6 +1,6 @@
 # Victor's Sites & Tools
 
-Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-28.
+Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-29.
 
 ## Contents
 
@@ -186,6 +186,8 @@ Skills, plugins and rule sets that change how a coding agent works.
 - [wondelai/skills](https://github.com/wondelai/skills): 67 agent skills that apply methods from well-known books to marketing, UX, sales and code design work for Claude, Codex, Cursor and other agents (posted by @opensourcelab9, added 2026-12-28 from X)
 - [viral-hook-launch](https://github.com/atharvamhaske/viral-hook-launch): agent skill that turns one website link into a 7-second 1080p 60 fps launch video using your logo, colors, fonts and screenshots (posted by @gittrend_io, added 2026-12-28 from X)
 - [ghost-studio](https://github.com/effe-exe/ghost-studio): Claude Code skill that runs a full design studio from brief to shipped build (research, art direction, Figma, build, polish, QA) with approval gates per phase (posted by @gittrend_io, added 2026-12-28 from X)
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills): 28 Blender 5.3 agent skills plus 45 CLI tools for Claude Code, Codex, Gemini CLI, Copilot and Cursor covering modeling, UVs, PBR, rigging, animation, rendering and export QA (posted by @opensourcelab9, added 2026-12-29 from X)
+- [web-agent-testers](https://github.com/pierridotite/web-agent-testers): Claude Code plugin where AI tester personas browse your site like real people on desktop and phone, and every path becomes a Playwright test that replays in CI (posted by @gittrend_io, added 2026-12-29 from X)
 
 ## Agent orchestration, multi-agent and chat bots
 
@@ -279,6 +281,9 @@ MCP servers, browser and CLI tools, and utilities agents call.
 - [Agent-Reach](https://github.com/Panniantong/Agent-Reach): one CLI that lets AI agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and XiaoHongShu with no API fees (posted by @trending_repos, added 2026-12-28 from X)
 - [AnywhereMCP](https://github.com/farrashaykar/AnywhereMCP): self-hosted Rust MCP gateway giving AI agents scoped, per-client token access to your machines, with human approvals and audit logs (posted by @gittrend_io, added 2026-12-28 from X)
 - [lusor](https://github.com/lusor-ai/lusor): drive real iPhone and Android apps from a coding agent or Playwright-style scripts, including scraping app screens as Markdown (posted by @gittrend_io, added 2026-12-28 from X)
+- [openboard](https://github.com/igorsyrbu/openboard): local-first personal project manager (kanban or list boards, single SQLite file) with a CLI and MCP server so AI agents can manage work items (posted by @gittrend_io, added 2026-12-29 from X)
+- [magic-scraper](https://github.com/Abomination81/magic-scraper): local Python scraper and MCP server that extracts JSON and CSV from websites, APIs and documents, with field-level source tracing and resumable collections (posted by @gittrend_io, added 2026-12-29 from X)
+- [blood-browser](https://github.com/context-dot-dev/blood-browser): headless browser in a single 26 MB file with MCP, CDP and drop-in Playwright, Puppeteer and Selenium support for agent scraping and automation (posted by @gittrend_io, added 2026-12-29 from X)
 
 ## Memory and context
 
@@ -351,6 +356,7 @@ Video, image, music, 3D and speech tools.
 - [ExcaliFlow Live](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/excaliflow_live): open-source voice-controlled whiteboard app from [Shubham Saboo's X post](https://x.com/Saboo_Shubham_/status/2135631512007750132) (@Saboo_Shubham_, Wed Dec 23, 2026, 2:00 AM ET, added 2026-12-23 from X). The post says Excaliflow is now fully voice controlled: you talk and Gemini Live draws the diagram, explains it, and turns it into a video, and that it is 100% open source, built with Gemini 4 Neon in Antigravity. The post links the [awesome-llm-apps collection](https://github.com/Shubhamsaboo/awesome-llm-apps); the voice version lives in its `voice_ai_agents/excaliflow_live` folder, and the shared canvas and MCP app are in [advanced_llm_apps/excaliflow](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/excaliflow). These are the post's own claims and were not independently verified.
 - [KittenTTS](https://github.com/KittenML/KittenTTS): open-source text-to-speech and ASR system supporting multiple languages, natural voice synthesis and custom voice model training (posted by @gittrend_io, added 2026-12-23 from X)
 - [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator): open-source real-time speech translation with bilingual captions on Web, iOS, macOS and Android, self-hostable with Docker Compose (posted by @gittrend_io, added 2026-12-28 from X)
+- [clipmint-app](https://github.com/bennettc1213/clipmint-app): free open-source AI video clipper (OpusClip alternative) that turns long videos into captioned vertical clips locally and scores each clip 0 to 99 (posted by @gittrend_io, added 2026-12-29 from X)
 
 ## AI apps and applied AI
 
