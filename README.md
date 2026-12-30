@@ -1,6 +1,6 @@
 # Victor's Sites & Tools
 
-Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-29.
+Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-30.
 
 ## Contents
 
@@ -188,6 +188,8 @@ Skills, plugins and rule sets that change how a coding agent works.
 - [ghost-studio](https://github.com/effe-exe/ghost-studio): Claude Code skill that runs a full design studio from brief to shipped build (research, art direction, Figma, build, polish, QA) with approval gates per phase (posted by @gittrend_io, added 2026-12-28 from X)
 - [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills): 28 Blender 5.3 agent skills plus 45 CLI tools for Claude Code, Codex, Gemini CLI, Copilot and Cursor covering modeling, UVs, PBR, rigging, animation, rendering and export QA (posted by @opensourcelab9, added 2026-12-29 from X)
 - [web-agent-testers](https://github.com/pierridotite/web-agent-testers): Claude Code plugin where AI tester personas browse your site like real people on desktop and phone, and every path becomes a Playwright test that replays in CI (posted by @gittrend_io, added 2026-12-29 from X)
+- [cursor/plugins](https://github.com/cursor/plugins): Cursor's plugin specification and official plugins for the Cursor coding agent (posted by @trending_repos, added 2026-12-30 from X)
+- [cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll): free skill for Claude Code, Codex, Cursor or any coding agent that builds cinematic scroll-driven websites, with ten scroll designs and the full prompt for each (posted by @gittrend_io, added 2026-12-30 from X)
 
 ## Agent orchestration, multi-agent and chat bots
 
@@ -254,6 +256,7 @@ Free, open-source versions and alternatives to OpenAI Skydive (the voice and scr
 - [Open Voice Cursor](https://github.com/voice-cursor/open-voice-cursor): open-source, fast voice control for your Mac (posted by [@jerrybigmoney](https://x.com/i/status/2133581711581778043), added 2026-12-18 from X)
 - [Freefall for Windows](https://github.com/lingdujieshuo/freefall-windows): Windows version of Freefall that connects to local open-source vision models through llama.cpp or Ollama (posted by [@lingdujiemi](https://x.com/i/status/2133907597673853392), added 2026-12-18 from X)
 - [Awesome Skydive Alternatives](https://github.com/manuelpaulo/awesome-skydive-alternatives): curated comparison of open-source alternatives to OpenAI Skydive by platform, models, local support, safety and maturity (posted by [@BhDrManusH](https://x.com/i/status/2133615714120638585), added 2026-12-18 from X)
+- [Skyfall](https://github.com/PycKamil/skyfall): local-first macOS computer-use agent powered by Gemma and Apple Core AI that reads your screen, plans actions on-device and asks before acting (posted by [@gittrend_io](https://x.com/i/status/2138366420975042664), added 2026-12-30 from X)
 
 ## MCP servers and agent tools
 
@@ -357,6 +360,7 @@ Video, image, music, 3D and speech tools.
 - [KittenTTS](https://github.com/KittenML/KittenTTS): open-source text-to-speech and ASR system supporting multiple languages, natural voice synthesis and custom voice model training (posted by @gittrend_io, added 2026-12-23 from X)
 - [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator): open-source real-time speech translation with bilingual captions on Web, iOS, macOS and Android, self-hostable with Docker Compose (posted by @gittrend_io, added 2026-12-28 from X)
 - [clipmint-app](https://github.com/bennettc1213/clipmint-app): free open-source AI video clipper (OpusClip alternative) that turns long videos into captioned vertical clips locally and scores each clip 0 to 99 (posted by @gittrend_io, added 2026-12-29 from X)
+- [tinyasr](https://github.com/dkaraush/tinyasr): lightweight on-device speech recognition library (Rust, Apache 2.0) with ~30 to 38 MiB quantized models for 75 languages that run on CPU, mobile and in-browser WebAssembly; models are on Hugging Face as TelegramMessenger/TinyASR (posted by @NikolaiHri60143, added 2026-12-30 from X)
 
 ## AI apps and applied AI
 
