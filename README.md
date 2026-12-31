@@ -1,6 +1,6 @@
 # Victor's Sites & Tools
 
-Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-30.
+Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-31.
 
 ## Contents
 
@@ -257,6 +257,7 @@ Free, open-source versions and alternatives to OpenAI Skydive (the voice and scr
 - [Freefall for Windows](https://github.com/lingdujieshuo/freefall-windows): Windows version of Freefall that connects to local open-source vision models through llama.cpp or Ollama (posted by [@lingdujiemi](https://x.com/i/status/2133907597673853392), added 2026-12-18 from X)
 - [Awesome Skydive Alternatives](https://github.com/manuelpaulo/awesome-skydive-alternatives): curated comparison of open-source alternatives to OpenAI Skydive by platform, models, local support, safety and maturity (posted by [@BhDrManusH](https://x.com/i/status/2133615714120638585), added 2026-12-18 from X)
 - [Skyfall](https://github.com/PycKamil/skyfall): local-first macOS computer-use agent powered by Gemma and Apple Core AI that reads your screen, plans actions on-device and asks before acting (posted by [@gittrend_io](https://x.com/i/status/2138366420975042664), added 2026-12-30 from X)
+- [Valen-Skydive](https://github.com/Valen-Team/Valen-Skydive): open-source, cross-platform OpenAI Skydive alternative for macOS, Windows and Linux; steer and annotate your desktop by voice or text with local English and Mandarin speech recognition, OCR and approval before each click (posted by [@gittrend_io](https://x.com/i/status/2138751953085628922), added 2026-12-31 from X)
 
 ## MCP servers and agent tools
 
@@ -300,6 +301,9 @@ Long-term memory, shared context and retrieval for agents.
 - [Graphify](https://github.com/Graphify-Labs/graphify): Apache-2.0 `/graphify` skill for Claude Code, Cursor, Codex and Gemini CLI that turns codebases, docs, SQL schemas, configs and PDFs into a queryable knowledge graph using local AST parsing without a vector store (posted by @NikolaiHri60143, added 2026-12-22 from X)
 - [session-master-kit](https://github.com/lsliwko/session-master-kit): open-source toolkit for long-horizon AI coding with a persistent Master planning session, swappable multi-provider Worker agents, an append-only decision ledger, and a pre-compaction handoff hook (posted by @NikolaiHri60143, added 2026-12-25 from X)
 - [MinerU](https://github.com/opendatalab/MinerU): converts PDFs, Word, Excel, PowerPoint and scanned images into LLM-ready Markdown or JSON for agent workflows (posted by @opensourcelab9, added 2026-12-28 from X)
+- [Milvus](https://github.com/milvus-io/milvus): high-performance, cloud-native vector database for scalable vector similarity search over embeddings (posted by [@opensrc_ai](https://x.com/i/status/2138692359688958392), added 2026-12-31 from X)
+- [Faiss](https://github.com/facebookresearch/faiss): Meta's library for efficient similarity search and clustering of dense vectors; a library rather than a database (posted by [@opensrc_ai](https://x.com/i/status/2138692359688958392), added 2026-12-31 from X)
+- [Qdrant](https://github.com/qdrant/qdrant): high-performance vector database and vector search engine for AI apps, self-hosted or in Qdrant Cloud (posted by [@opensrc_ai](https://x.com/i/status/2138692359688958392), added 2026-12-31 from X)
 
 ## Models, local inference and AI gateways
 
@@ -333,6 +337,8 @@ Models, local model runners, inference servers, gateways and API lists.
 - [Inferrax](https://github.com/erfanzar/inferrax): open-source Rust and Metal 4.1 LLM inference and serving engine for Apple Silicon that memory-maps SafeTensors with bounded selective MoE residency, running 95B MoE models in about 23 GiB RAM without Python, MLX, or llama.cpp (posted by @NikolaiHri60143, added 2026-12-25 from X)
 - [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4): Zhipu AI's open-weight 754B flagship model with a 1M context window built on a Loop Transformer architecture that reuses 28 middle layers for 106 effective layers of depth (posted by @NikolaiHri60143, added 2026-12-25 from X)
 - [open-fable-alternatives](https://github.com/RitOnchain/open-fable-alternatives): ranked list of 59 free alternatives to Claude Fable 5.2 for coding and agent work (43 with no signup or credit card), with setup guides for phones, laptops, gaming PCs, and free cloud GPUs (posted by @gittrend_io, added 2026-12-25 from X)
+- [MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o): MiniCPM-o 5.5 from OpenBMB (ModelBest and Tsinghua THUNLP), an Apache-2.0 open-weight omni model that keeps seeing, listening and speaking in real time while thinking and calling tools; pairs with CPM-o Desktop and background agents for computer-use tasks (posted by [@opensourcelab9](https://x.com/i/status/2138767154359242923), added 2026-12-31 from X)
+- [OpenDM (DM1-Flash)](https://github.com/dexmal/opendm): Dexmal's Apache-2.0 5B robotics foundation model unifying vision, language, reasoning and action, with thinking and fast non-thinking modes; runs on a single RTX 4090 (vendor-reported 62.92% zero-shot success on 178 real-world tasks) (posted by [@NikolaiHri60143](https://x.com/i/status/2138447286753702050), added 2026-12-31 from X)
 
 ## Media, voice and creative AI
 
