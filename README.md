@@ -679,10 +679,19 @@ Demos <b><a href="https://github.com/boldsoftware/shoulder">Shoulder</a></b>, a 
 </tr>
 </table>
 
-Videos below are AI how-to uploads from Dec 4 to Dec 26, 2026, grouped by topic and newest first within each group.
+Videos below are AI how-to uploads from Dec 4 to Dec 31, 2026, grouped by topic and newest first within each group.
 
 ### Claude Code and coding agents
 
+- [Antigravity's Remote Agent Upgrade is WILD!](https://www.youtube.com/watch?v=XIhNtWWO6AA): Julian Goldie SEO, Dec 31. Running remote agents in Antigravity.
+- [How I'm Really Running Hundreds of Agents (Without Losing My Mind)](https://www.youtube.com/watch?v=fxOzSLRhWig): Ray Amjad, Dec 31. Chief-of-staff setup for many coding agents with a delegation file and decision inbox.
+- [Google Antigravity + Obsidian Just Changed EVERYTHING!](https://www.youtube.com/watch?v=RYkVocOvagc): Julian Goldie SEO, Dec 31. Connecting Google Antigravity to Obsidian notes.
+- [Google Antigravity Just Got 100x Upgrades!](https://www.youtube.com/watch?v=n36Dsa2OUuk): Julian Goldie SEO, Dec 31. Antigravity remote agents, forking and MCP apps.
+- [Google Antigravity's Swarm Mode Is INSANE! (9 AI Agents, 1 Prompt)](https://www.youtube.com/watch?v=v-PJAo4m-_E): Julian Goldie SEO, Dec 31. 9-agent swarm in Antigravity from one prompt.
+- [Hy4.1 Flash + OpenCode Is INSANE! (FREE)](https://www.youtube.com/watch?v=Wo3Bva1gX1U): Julian Goldie SEO, Dec 31. Building with Hy4.1 Flash in OpenCode.
+- [NEW Antigravity Updates Are ABSURD!](https://www.youtube.com/watch?v=hrotvX4CPJM): Julian Goldie SEO, Dec 31. Running Antigravity agents from a phone and building a swarm team.
+- [Perplexity Just Got a MASSIVE Coding Upgrade!](https://www.youtube.com/watch?v=b0G5eHswoBo): Julian Goldie SEO, Dec 31. One model writes code, another reviews it, in Perplexity.
+- [This Upcoming Orca AI Update Is ABSURD!](https://www.youtube.com/watch?v=g6rcF52TotQ): Julian Goldie SEO, Dec 31. Setting up Orca and running AI agents side by side.
 - [Claude Code's Creator: Delete Your CLAUDE.md](https://www.youtube.com/watch?v=xucX42KNyFk): Developers Digest, Dec 26. Explains Claude Code creator Boris Cherny's advice to start by deleting your CLAUDE.md and how to try that safely, plus what he uses now, what he stopped using, and the one tip that still holds up.
 - [Matt Pocock's Skills Explained: 6 Words, 1.8M Installs](https://www.youtube.com/watch?v=c15i8WNUmZs): Nathan Sebhastian, Dec 26. Explains how Matt Pocock's 27 AI coding skills fit together, how they compare with pstack and OpenSpec, how to install them, which ones to use for small, big and messy projects, and the problems to know before installing.
 - [T3 OS is an OS for Agents.. But is it USEFUL?](https://www.youtube.com/watch?v=YSUrIaMV2ik): AICodeKing, Dec 26. Review and walkthrough of T3 OS, an Ubuntu server setup with Claude Code, Codex and T3 Code where each agent gets its own screen, mouse and keyboard: how the setup prompt works, what changed in 0.0.6, and which accounts to keep off that PC.
@@ -817,6 +826,17 @@ Videos below are AI how-to uploads from Dec 4 to Dec 26, 2026, grouped by topic 
 
 ### Agents and automation workflows
 
+- [Obsidian Agent OS Is Absolutely WILD!](https://www.youtube.com/watch?v=ZkqS9AS7HTo): Julian Goldie SEO, Dec 31. Shared agent memory with Obsidian Agent OS.
+- [21 AI-Agents This Week - FREE TO TRY](https://www.youtube.com/watch?v=OhmhvxNWCaM): ManuAGI, Dec 31. 21 new AI agents with free trials and their limits.
+- [How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge](https://www.youtube.com/watch?v=wsTKtx5yhV4): Nate B Jones, Dec 31. Multi-agent setup where Gemini 4 Neon directs GPT-6.3 Astra, tried in two browser tabs.
+- [4 AI Agents To Simplify Your Life](https://www.youtube.com/watch?v=cna3ChkVOiY): Sabrina Ramonov, Dec 31. Four no-code agents (Filter, Focus, Finish, Feedback) in Codex and ChatGPT.
+- [I'm Begging You to Start Using Meta Muse](https://www.youtube.com/watch?v=sfARsUjvJ1Y): Paul J Lipsky, Dec 31. Setting up Meta Muse, connecting apps and routines.
+- [Grok Bot Agent OS is CRAZY Good!](https://www.youtube.com/watch?v=_mW7Xjq_wyE): Julian Goldie SEO, Dec 31. Setting up a Grok Bot Agent OS for a fleet of jobs.
+- [Hermes + Obsidian Is WILD! (FREE!)](https://www.youtube.com/watch?v=XFeVwF_dcCo): Julian Goldie SEO, Dec 31. Turning call transcripts into playbooks with Hermes and Obsidian.
+- [Hermes Agent + PaperClip Is a GAME CHANGER!](https://www.youtube.com/watch?v=fD07zTF-apQ): Julian Goldie SEO, Dec 31. Running an AI agent team with Hermes Agent and PaperClip.
+- [Hermes Agent 1.1.2 Changes Everything](https://www.youtube.com/watch?v=rgNDLj4l14c): Julian Goldie SEO, Dec 31. Hermes Agent 1.1.2 setup with version history and memory.
+- [NEW Hermes Agent 1.1.2 Is INSANE!](https://www.youtube.com/watch?v=QvkY-h3EME0): Julian Goldie SEO, Dec 31. Hermes Agent 1.1.2 checkpoints and linking agents across computers.
+- [PaperClip + Hermes Agent Is ABSURD!](https://www.youtube.com/watch?v=NgetrHSlBAQ): Julian Goldie SEO, Dec 31. Building an AI agent team with PaperClip and Hermes.
 - [Obsidian + Claude Just Changed AI Memory FOREVER!](https://www.youtube.com/watch?v=FGxsDGieTaU): Julian Goldie SEO, Dec 26. How to combine Obsidian, Claude and Agent OS to give AI lasting business memory: capturing ideas by voice, Mission Control and the Memory Galaxy, a token test of smart memory vs pasting everything, and safety practices.
 - [This NEW Claude Feature Is INSANE!](https://www.youtube.com/watch?v=GvGMgTm2reg): Julian Goldie SEO, Dec 26. Step-by-step look at the new Claude feature that lets Claude log into websites and stay logged in: how saved logins work, how security works, limits and availability, and real-world use cases.
 - [NEW: Skydive's $100 Price Just Got Awkward](https://www.youtube.com/watch?v=y3iiko9AFZc): Better Stack, Dec 26. Runs Freefall, a free open-source voice and screen agent for Mac, live with a local model, including instant commands, guide mode, background search, MCP support for Claude Code, Codex and Cursor, and its safety checks and kill switch, compared with OpenSky and Skydive.
@@ -948,6 +968,7 @@ Videos below are AI how-to uploads from Dec 4 to Dec 26, 2026, grouped by topic 
 
 ### MCP and tools
 
+- [They Wouldn't Give Me an API, So I Took It Instead](https://www.youtube.com/watch?v=9WFBhUnXikQ): Better Stack, Dec 31. Reverse API Engineer: open-source tool that writes a script for a site with no public API from a URL and a question.
 - [MCP Events in 4 Minutes](https://www.youtube.com/watch?v=7EHMfmz3dUs): Developers Digest, Dec 24. Explains MCP Events, which let a server wake an AI agent when something happens, how to turn it on in Claude Code, and the security catch.
 - [I Gave Claude Code the Live Web (It Was Guessing)](https://www.youtube.com/watch?v=hPV5e8K2f0k): Creator Magic, Dec 23. How to give Claude Code live web search and scraping by connecting the Oxylabs Web API over MCP, with the agent skill setup and tests on listings and prices.
 - [Claude Code + Blender: The Future of 3D Design? Real Construction Plans!](https://www.youtube.com/watch?v=duPfG8C9B-c): DIY Smart Code, Dec 12. How to connect Claude to Blender with the official Blender MCP server: install the add-on, connect with one setup prompt, and build 3D models.
@@ -988,6 +1009,9 @@ Videos below are AI how-to uploads from Dec 4 to Dec 26, 2026, grouped by topic 
 
 ### App builders
 
+- [NEW OpenBot App Studio is WILD!](https://www.youtube.com/watch?v=sIuwujBF3_o): Julian Goldie SEO, Dec 31. Building apps in OpenBot App Studio by describing them.
+- [How to Build and Install Your First iPhone App with Chat GPT](https://www.youtube.com/watch?v=u1Bvd5oRlEw): The AI Advantage, Dec 31. Codex in ChatGPT to build an iPhone app, installed with Xcode.
+- [What Is Vibe Coding? Build a Business Website and Web App With AI (No Code)](https://www.youtube.com/watch?v=eRAN-Kxwxh0): The Metaverse Guy, Dec 31. Vibe coding a site and web app with GoDaddy Airo AI Builder.
 - [I Built a Booking App With Lovable & Automated Emails with Brevo | Vibe Coding Tutorial](https://www.youtube.com/watch?v=ygDqUM6VR98): The Metaverse Guy, Dec 26. Step-by-step tutorial that builds an appointment booking app in Lovable and connects Brevo so each booking sends a personalized confirmation email, including the Brevo API key, sender setup, testing, and webhooks.
 - [Claude's New Apps are Amazing (Use These 7)](https://www.youtube.com/watch?v=Wpu8ANU-iAY): Ben AI, Dec 26. Walks through seven Claude apps Ben AI's team uses every day, five built by the team and two from Anthropic, that replace paid tools with your own version or turn a skill, artifact or idea into an app you can share.
 - [Gemini Helium: Build & Automate Anything](https://www.youtube.com/watch?v=dr5WYs3FFxM): Julian Goldie SEO, Dec 25. Three Gemini Helium build prompts, how to stress-test the results, and two tips to avoid redos.
@@ -1022,6 +1046,11 @@ Videos below are AI how-to uploads from Dec 4 to Dec 26, 2026, grouped by topic 
 
 ### AI for productivity and Office
 
+- [Google's Gemini AI Just Changed Everything!](https://www.youtube.com/watch?v=3cXnMArNJXw): Julian Goldie SEO, Dec 31. Handing tasks to Gemini Live with prompts.
+- [How to Get ChatGPT to Recommend You](https://www.youtube.com/watch?v=LOMwGyitMvY): Julian Goldie SEO, Dec 31. How brands get named by ChatGPT, AI Overviews and Perplexity.
+- [OpenAI Finally Revealed How ChatGPT Ranks Websites (INSANE)](https://www.youtube.com/watch?v=fMoeQ0w2SiE): Income stream surfers, Dec 31. OpenAI's published ChatGPT Search ranking factors: relevance, recency, intent.
+- [ChatGPT Is Sending Your Customers To Competitors!](https://www.youtube.com/watch?v=wsSnA_FB6g0): Julian Goldie SEO, Dec 31. Getting a business named when customers ask ChatGPT who to buy from.
+- [Google Dropped MASSIVE AI Upgrades!](https://www.youtube.com/watch?v=HqQAp6hEz0w): Julian Goldie SEO, Dec 31. Importing AI memory into Gemini and running multiple Antigravity agents.
 - [New Claude Update is ABSURD!](https://www.youtube.com/watch?v=3v6iogr3PZw): Julian Goldie SEO, Dec 26. How to build custom phone and lock screen widgets from one sentence in the new Claude update, with countdown, meeting prep and content planner examples, a lock screen and Action Button trick, the setup, and the catches.
 - [This Google Workspace Update is ABSURD!](https://www.youtube.com/watch?v=myVlAvVdQI4): Julian Goldie SEO, Dec 26. How to set up agentic Google Workspace and Gemini helpers to automate email, docs and sheets, including AI Minis, confirmation gates and Studio, and what to automate first.
 - [This NEW Google Workspace Update Is CRAZY!](https://www.youtube.com/watch?v=gjT2QYnp8co): Julian Goldie SEO, Dec 24. Explains Google's agentic Workspace update, Gemini Agent and Google minis, and how to automate work inside Google Chat and Docs.
@@ -1066,6 +1095,12 @@ Videos below are AI how-to uploads from Dec 4 to Dec 26, 2026, grouped by topic 
 
 ### Image, video, voice and 3D
 
+- [This NEW Gemini Update is ABSURD!](https://www.youtube.com/watch?v=7wHQxEBMsG0): Julian Goldie SEO, Dec 31. Restyling photos and graphics with Gemini Nano Banana 3.
+- [Synthesia Syren AI Video Generator Review & Tutorial](https://www.youtube.com/watch?v=sQCfpAY5p3Q): The Metaverse Guy, Dec 31. Branded product explainer videos with Synthesia Syren.
+- [NEW Claude AI Video Agent Automates Video Creation!](https://www.youtube.com/watch?v=qkJ8dPEj3wM): Julian Goldie SEO, Dec 31. Claude AI video agent that automates video creation.
+- [Claude 3D Builds is Incredible](https://www.youtube.com/watch?v=MfP2x5sFkdQ): Developers Digest, Dec 31. Claude 3D Builds turns text into printable 3D parts and runs the printer software.
+- [Google AI Image Tool Upgrade is CRAZY GOOD!](https://www.youtube.com/watch?v=QKwZtRNBr5I): Julian Goldie SEO, Dec 31. Layer-by-layer AI image editing with Google Pics.
+- [NEW MAGI-2 AI Video Is CRAZY GOOD!](https://www.youtube.com/watch?v=wv5FJ417tfg): Julian Goldie SEO, Dec 31. AI videos with MAGI-2 and a 3-part prompt.
 - [OpenAI Just Got HUGE Upgrades!](https://www.youtube.com/watch?v=IiD3UdoklWE): Julian Goldie SEO, Dec 26. How to use OpenAI's new sound generation in ChatGPT and Codex: making a first intro sound, layering a welcome message, using timestamps for video ads, adding ambience and silence, and current limits.
 - [NeuTTS Mini 1 Spoke With My Network Off, No GPU](https://www.youtube.com/watch?v=JEzmAfCaoqA): Prompt Engineer 48, Dec 26. Installs NeuTTS Mini 1 offline on a laptop CPU in WSL2, proves it runs with no network, tests names, numbers, dates and currencies, compares it with Kokoro and Phonon, and covers what breaks, such as the 30 second limit.
 - [AI Took Over My OBS Live Stream in One Day](https://www.youtube.com/watch?v=mksxDevX2bs): Creator Magic, Dec 26. Shows how Claude Opus 5.6 and GPT-6.3 Astra rebuilt a live stream setup: OBS scenes with Blender robots, camera moves, one Stream Deck button to go live on YouTube, X and LinkedIn, 1440p60 fixes, a voice-following teleprompter, and AI-made Shorts.
@@ -1145,6 +1180,7 @@ Videos below are AI how-to uploads from Dec 4 to Dec 26, 2026, grouped by topic 
 
 ### Evals, verification and security
 
+- [AI Guardrails Explained: 5 Controls + Prompt Injection Demo](https://www.youtube.com/watch?v=LtEwo7HlaGE): StormWind Studios, Dec 31. Five guardrail controls against prompt injection, data leaks and unapproved actions, and how to test them.
 - [How Anthropic Engineers Make Claude Check Its Own Work](https://www.youtube.com/watch?v=MrC_G2pQBso): Eric Tech, Dec 26. Builds a Claude Code verification loop in five parts (the loop, the check, the trigger, the brake and the factory): set up /verify, add your own check, run it on every pull request, and stop after three failed tries.
 - [Hill Climbing in 5 Minutes](https://www.youtube.com/watch?v=5L4ZGiNUqcI): Developers Digest, Dec 25. Explains hill climbing, a loop where a script scores each change and keeps improvements, how to try it on your own project, and when the score misleads.
 - [These Claude Skills Are Secretly Malware - Delete Them Now!](https://www.youtube.com/watch?v=eIv7XgyZaEc): Sharbel A., Dec 24. Explains malicious AI agent skills found on skills.sh and how to check Claude skills before using them.
