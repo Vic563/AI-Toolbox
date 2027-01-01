@@ -1,6 +1,6 @@
 # Victor's Sites & Tools
 
-Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2026-12-31.
+Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2027-01-01.
 
 ## Contents
 
@@ -137,6 +137,7 @@ Tools that run, manage or switch between coding agents.
 - [Plannotator](https://github.com/backnotprop/plannotator): local review and annotation workspace for plans, diffs and feedback from coding agents like Claude Code, Codex and Gemini CLI (posted by @NikolaiHri60143, added 2026-12-22 from X)
 - [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent): Prime Intellect's self-improving Recursive Language Model (RLM) agent harness for coding workflows and long-running autonomous tasks (posted by @NikolaiHri60143, added 2026-12-23 from X)
 - [t3os](https://github.com/pingdotgg/t3os): early-alpha headless OS built on Ubuntu for running coding agents like Claude Code and Codex on a dedicated machine, aimed at cutting tool-call and permission failures (posted by @so_ainsight, added 2026-12-28 from X)
+- [Kilo Code](https://github.com/Kilo-Org/kilocode): MIT-licensed open-source coding agent and all-in-one agentic engineering platform that is not locked to a single model; its X post cites over 5 million developers
 
 ## Agent skills and plugins
 
@@ -190,6 +191,8 @@ Skills, plugins and rule sets that change how a coding agent works.
 - [web-agent-testers](https://github.com/pierridotite/web-agent-testers): Claude Code plugin where AI tester personas browse your site like real people on desktop and phone, and every path becomes a Playwright test that replays in CI (posted by @gittrend_io, added 2026-12-29 from X)
 - [cursor/plugins](https://github.com/cursor/plugins): Cursor's plugin specification and official plugins for the Cursor coding agent (posted by @trending_repos, added 2026-12-30 from X)
 - [cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll): free skill for Claude Code, Codex, Cursor or any coding agent that builds cinematic scroll-driven websites, with ten scroll designs and the full prompt for each (posted by @gittrend_io, added 2026-12-30 from X)
+- [wet-pixels](https://github.com/DeadInternetStudios/wet-pixels): AI agent skill and Python toolkit for drawing, animating and exporting pixel-art sprite sheets to any game engine, with real-time 3D lighting, weather and time of day in Godot
+- [MengTo/Skills](https://github.com/MengTo/Skills): Meng To's open-source agent skills for Codex, Claude Code and Cursor; point your agent at a SKILL.md to build a page or scene across web design, 3D, games, video and workflow
 
 ## Agent orchestration, multi-agent and chat bots
 
@@ -235,6 +238,7 @@ Agents that control a computer by voice, text or screen actions.
 - [NOCA](https://github.com/NVIDIA/NOCA): NVIDIA Open Computer Agent, a computer-use agent and CLI for desktop, browser and terminal workflows on isolated target machines (posted by @trending_repos, added 2026-12-22 from X)
 - [Nod](https://github.com/n8n-io/nod): open-source personal desktop agent by n8n (Apache 2.0) with its own browser and computer environment to handle web tasks locally and ask before acting (posted by @NikolaiHri60143, added 2026-12-22 from X)
 - [Page Agent](https://github.com/alibaba/page-agent): Alibaba's open-source JavaScript in-page GUI agent for controlling web interfaces with natural language without a browser extension or headless browser (posted by @opensrc_ai, added 2026-12-24 from X)
+- [OpenClaw Windows companion](https://github.com/openclaw/openclaw-windows-node): native Windows companion suite for the OpenClaw AI assistant; x64 and ARM64 installers run a native gateway without WSL, with Strict, Balanced, Open and custom sandbox levels, sensitive folders locked by default, and voice wake (some tray builds still alpha)
 
 ### Open-source OpenAI Skydive alternatives
 
