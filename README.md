@@ -1,6 +1,6 @@
 # Victor's Sites & Tools
 
-Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2027-01-01.
+Single-page tracker of the sites, tools, repos and resources I use, grouped by category. Last updated 2027-01-02.
 
 ## Contents
 
@@ -529,6 +529,7 @@ Then have it create a table showing you the performance of each iteration of the
 
 ## Research and reading
 
+- [From Prompts to Factories](https://x.com/akshay_pachaar/status/2138976062092771752) by Akshay Pachaar (Jan 1, 2027) follows a password reset link that expires immediately. A clear prompt gets possible causes. Adding the database schema reveals the code compares milliseconds with seconds. An agent with tools (a harness) can fix the code and run a test. A loop retries until the full suite passes or it hits a limit. A software factory runs several loops in separate Git worktrees with an independent reviewer. **When to scale** — Check one loop by hand until its tests and review catch the mistakes you would. Then run jobs in parallel and keep judgment calls with a person.
 - [Addy Osmani’s Claude Code Stop hook tip](https://x.com/addyosmani/status/2134453729986560380): Run fast tests, type checks and lint before Claude Code finishes so it can address failures in the same turn.
 - [Problem First](https://nurijanian.substack.com/p/problem-first-a-simple-skill-to-invert): Use an agent skill to uncover the user problem behind a proposed feature. [Source](https://x.com/nurijanian/status/2134688780007383540).
 - [Antigravity CLI Agent View](https://antigravity.google/blog/agent-view-in-antigravity-cli/): Google’s walkthrough of the split-screen agent manager in Antigravity CLI 1.6.0 for keeping track of local and cloud sessions and seeing which ones need attention. [Original bookmark](https://x.com/shengzheyao/status/2133661211745304881).
