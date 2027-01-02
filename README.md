@@ -193,6 +193,13 @@ Skills, plugins and rule sets that change how a coding agent works.
 - [cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll): free skill for Claude Code, Codex, Cursor or any coding agent that builds cinematic scroll-driven websites, with ten scroll designs and the full prompt for each (posted by @gittrend_io, added 2026-12-30 from X)
 - [wet-pixels](https://github.com/DeadInternetStudios/wet-pixels): AI agent skill and Python toolkit for drawing, animating and exporting pixel-art sprite sheets to any game engine, with real-time 3D lighting, weather and time of day in Godot
 - [MengTo/Skills](https://github.com/MengTo/Skills): Meng To's open-source agent skills for Codex, Claude Code and Cursor; point your agent at a SKILL.md to build a page or scene across web design, 3D, games, video and workflow
+- [SkillOpt](https://github.com/microsoft/SkillOpt): Microsoft's open-source tool that automatically improves agent skills without changing the underlying model. It reviews past runs, rewrites the skill instructions, and keeps changes that improve results on separate test tasks. Works with Claude Code and Codex CLI (MIT; repeated evaluation uses a lot of tokens) (posted by [@777iiikk on X](https://x.com/777iiikk/status/2139238975617343491), added 2027-01-02 from X). [Docs](https://github.com/microsoft/SkillOpt/blob/main/docs/index.md).
+
+  Starter prompt from the post, as posted: it asks an agent to read the SkillOpt docs, tune one frequently used skill for a few rounds, show before and after results, and back up the original skill without overwriting it.
+
+  ```text
+  阅读SkillOpt 的文档，选一个我常用的 Skill，拉个测试集帮我自动调优几轮。跑完把优化前后的效果对比给我看，记得备份好原技能，别直接覆盖
+  ```
 
 ## Agent orchestration, multi-agent and chat bots
 
