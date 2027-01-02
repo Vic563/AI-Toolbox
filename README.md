@@ -679,10 +679,17 @@ Demos <b><a href="https://github.com/boldsoftware/shoulder">Shoulder</a></b>, a 
 </tr>
 </table>
 
-Videos below are AI how-to uploads from Dec 4 to Dec 31, 2026, grouped by topic and newest first within each group.
+Videos below are AI how-to uploads from Dec 4, 2026 to Jan 1, 2027, grouped by topic and newest first within each group.
 
 ### Claude Code and coding agents
 
+- [I Built a Tiny Pocket AI Language Tutor (Code Included)](https://www.youtube.com/watch?v=UxdNKZXKoG4): Pat Simmons, Jan 1. Builds a pocket AI Spanish tutor with ElevenLabs and Claude Code on an ESP32, with prompts, code, and a parts list.
+- [Claude Code Put My Laptop App LIVE! (It Broke First)](https://www.youtube.com/watch?v=T2XTlGLRwgw): Prompt Engineer 48, Jan 1. Uses Claude Code and Codex to deploy a local feedback form online with a Postgres database, keeping development and production separate.
+- [They Just Unveiled The Greatest Claude Code Workflow Ever](https://www.youtube.com/watch?v=tKdhFh9WP8g): AI LABS, Jan 1. Shows a Claude Code workflow, inspired by Microsoft's Photos rebuild, that tests an app like a real user and keeps fixed bugs from returning.
+- [What's new in GPT-6.3 Astra in Copilot](https://www.youtube.com/watch?v=Cmw40P0PIds): GitHub, Jan 1. Live VS Code demo of GPT-6.3 Astra in GitHub Copilot adding features to an interactive furniture web app.
+- [Google Antigravity Agent OS Is ABSURD!](https://www.youtube.com/watch?v=9J6_HIr8g-w): Julian Goldie SEO, Jan 1. Uses a Google Antigravity agent swarm in Agent OS to turn one idea into a week of content, with a style-lock file for consistent slides.
+- [Google Antigravity Agents Are CRAZY GOOD!](https://www.youtube.com/watch?v=J26h8uSH7jA): Julian Goldie SEO, Jan 1. Seven Google Antigravity agents in Agent OS turning one customer question into a week of marketing content.
+- [NEW Google Antigravity Update is INSANE!](https://www.youtube.com/watch?v=w-Rq4axr4eo): Julian Goldie SEO, Jan 1. Uses Google Antigravity's custom plugin interfaces in a four-agent studio that turns one sentence into an Instagram carousel.
 - [Antigravity's Remote Agent Upgrade is WILD!](https://www.youtube.com/watch?v=XIhNtWWO6AA): Julian Goldie SEO, Dec 31. Running remote agents in Antigravity.
 - [How I'm Really Running Hundreds of Agents (Without Losing My Mind)](https://www.youtube.com/watch?v=fxOzSLRhWig): Ray Amjad, Dec 31. Chief-of-staff setup for many coding agents with a delegation file and decision inbox.
 - [Google Antigravity + Obsidian Just Changed EVERYTHING!](https://www.youtube.com/watch?v=RYkVocOvagc): Julian Goldie SEO, Dec 31. Connecting Google Antigravity to Obsidian notes.
@@ -782,6 +789,9 @@ Videos below are AI how-to uploads from Dec 4 to Dec 31, 2026, grouped by topic 
 
 ### Prompting, skills and usage optimization
 
+- [Paste Anthropic's NEW Rules Into Claude Code, Never Hit Your Limit Again](https://www.youtube.com/watch?v=MJhwTSOk4wQ): Sharbel A., Jan 1. Explains how Claude Code usage limits work and seven changes that help you avoid them.
+- [FULL Claude Course for Beginners in 2027! (Become a PRO!)](https://www.youtube.com/watch?v=RcC6iVl9uWI): AI Master, Jan 1. Step-by-step beginner course on Claude: skills, plugins, artifacts, Claude Code, Cowork automations, and prompting.
+- [FREE Perplexity Academy Is Absolutely INSANE!](https://www.youtube.com/watch?v=dwNTT-ahm6A): Julian Goldie SEO, Jan 1. Walks through Perplexity Academy's free lessons, including the three-part request and when to use Perplexity Computer instead of search.
 - [Claude Opus 5.6 Prompting Guide: Anthropic's Own Prompts](https://www.youtube.com/watch?v=xlJpivDXyZc): DIY Smart Code, Dec 26. Goes through Anthropic's Opus 5.6 prompting guide and its real prompts: giving Claude the full problem, showing drawings and screenshots, changing requirements midway, computer use, animations, and CLAUDE.md rules that stop too much self-testing.
 - [Claude Engineering Lead Explains: How the Top 1% Use Claude](https://www.youtube.com/watch?v=WAgDpy3XecM): Nate Herk | AI Automation, Dec 26. Interview with Claude engineering lead Felix Rieseberg on how to be more ambitious with Claude: four kinds of ambition, why to give it unreasonable goals, why it should not grade its own work, and why to replace nouns with verbs.
 - [Karpathy's 3 Rules To Code With AI So Well It's Almost Unfair](https://www.youtube.com/watch?v=ulAgx8xPBiY): The Coding Gopher, Dec 26. Covers Karpathy's three rules for coding with AI: own the context, build a loop, and be an orchestrator.
@@ -826,6 +836,20 @@ Videos below are AI how-to uploads from Dec 4 to Dec 31, 2026, grouped by topic 
 
 ### Agents and automation workflows
 
+- [Grok Bot Local SEO is INSANE!](https://www.youtube.com/watch?v=EkqkGpMFlC0): Julian Goldie SEO, Jan 1. Seven copyable Grok Bot prompts for local AI SEO, including checking AI mentions, drafting local pages, and replying to reviews.
+- [Claude SEO Engine Is WILD!](https://www.youtube.com/watch?v=tAeu7ckk24Y): Julian Goldie SEO, Jan 1. A Claude SEO engine that finds missing searches and writes or fixes pages from Obsidian notes for human approval.
+- [100+ INSANE Grok Bots for 2027!](https://www.youtube.com/watch?v=iJ6fiRFYBGo): Julian Goldie SEO, Jan 1. Tours 112 reusable Grok Bots and shows how to copy their prompts and how Grok Bot routines work.
+- [NEW Grok Bot Shopping Update is WILD!](https://www.youtube.com/watch?v=gZFfjYRox0M): Julian Goldie SEO, Jan 1. Walks through Grok Bot's shopping update: letting the signed bot in, claiming a website, and adding products.
+- [How to Build Your Own AI Operating System! (FREE)](https://www.youtube.com/watch?v=xpuVPvPQy5g): Julian Goldie SEO, Jan 1. Builds a free AI operating system that combines ChatGPT, Claude, and Grok with shared memory, task handoffs, and an AI critic, using Obsidian and Ollama.
+- [15 INSANE Hermes Agent Use Cases (Steal These for 2027)](https://www.youtube.com/watch?v=kWZobYbpfLQ): Percy Kintu | AI Made Simple, Jan 1. 15 reusable Hermes Agent projects, plus a multi-agent workflow for researching, writing, fact-checking, and editing videos.
+- [Grok Bot + Agent OS Changes Everything!](https://www.youtube.com/watch?v=B518V70lubE): Julian Goldie SEO, Jan 1. Shows how to use Grok Bot phone calls and shopping features with Agent OS to manage leads, replies, and follow-ups.
+- [Gemini Notebook + Agent OS Is WILD!](https://www.youtube.com/watch?v=F8Q5FNPOvF0): Julian Goldie SEO, Jan 1. Connects Gemini Notebook with Agent OS, Claude, Codex, and Grok to automate support, onboarding, podcasts, videos, and presentations.
+- [NEW Hermes Agent OS Changes AI FOREVER!](https://www.youtube.com/watch?v=WBLstRJteeU): Julian Goldie SEO, Jan 1. Tours the Hermes Agent OS: agent profiles, voice interaction, shared memory, and adding one tool at a time.
+- [Claude Fable 5.2 JARVIS Is SCARY GOOD!](https://www.youtube.com/watch?v=dl_l6zk6TTk): Julian Goldie SEO, Jan 1. Gives a seven-part reusable prompt recipe for building a visual, speaking Jarvis assistant with Claude Fable 5.2.
+- [NEW Agent OS + Hermes is CRAZY GOOD!](https://www.youtube.com/watch?v=do9Ck96q2_A): Julian Goldie SEO, Jan 1. Tutorial on combining Agent OS and Hermes to make videos, pictures, voices, and ebooks from one place.
+- [ChatGPT Dots + Agent OS Changes Everything!](https://www.youtube.com/watch?v=hDbVHqIwxkI): Julian Goldie SEO, Jan 1. Shows how to pass work from ChatGPT Dots to Agent OS, with prompts for customer email, a launch email and web page, and client reports.
+- [50 Grok Bot Automations Are INSANE!](https://www.youtube.com/watch?v=r-5Z-m7AX50): Julian Goldie SEO, Jan 1. 50 Grok Bot automations for leads, content, SEO, and daily tasks, including three to set up first and one that saves weekly usage.
+- [NEW Grok Bot Agent OS Changes AI FOREVER!](https://www.youtube.com/watch?v=v-A-iJ-NdkE): Julian Goldie SEO, Jan 1. Builds a Grok Bot Agent OS to run store and agency work while the user reviews the results.
 - [Obsidian Agent OS Is Absolutely WILD!](https://www.youtube.com/watch?v=ZkqS9AS7HTo): Julian Goldie SEO, Dec 31. Shared agent memory with Obsidian Agent OS.
 - [21 AI-Agents This Week - FREE TO TRY](https://www.youtube.com/watch?v=OhmhvxNWCaM): ManuAGI, Dec 31. 21 new AI agents with free trials and their limits.
 - [How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge](https://www.youtube.com/watch?v=wsTKtx5yhV4): Nate B Jones, Dec 31. Multi-agent setup where Gemini 4 Neon directs GPT-6.3 Astra, tried in two browser tabs.
@@ -968,6 +992,8 @@ Videos below are AI how-to uploads from Dec 4 to Dec 31, 2026, grouped by topic 
 
 ### MCP and tools
 
+- [Claude Ran a Dental Front Desk in HighLevel. It Got One Thing Wrong](https://www.youtube.com/watch?v=ISuK2jjiS_Y): Prompt Engineer 48, Jan 1. Connects Claude to HighLevel MCP step by step and tests it as a dental clinic front desk.
+- [I Tried 100+ AI Tools. These 10 Are the Best](https://www.youtube.com/watch?v=aMql0YbZzY0): The Next New Thing, Jan 1. Walks through ten open-source tools for building AI agents, running local models, and connecting agents across computers.
 - [They Wouldn't Give Me an API, So I Took It Instead](https://www.youtube.com/watch?v=9WFBhUnXikQ): Better Stack, Dec 31. Reverse API Engineer: open-source tool that writes a script for a site with no public API from a URL and a question.
 - [MCP Events in 4 Minutes](https://www.youtube.com/watch?v=7EHMfmz3dUs): Developers Digest, Dec 24. Explains MCP Events, which let a server wake an AI agent when something happens, how to turn it on in Claude Code, and the security catch.
 - [I Gave Claude Code the Live Web (It Was Guessing)](https://www.youtube.com/watch?v=hPV5e8K2f0k): Creator Magic, Dec 23. How to give Claude Code live web search and scraping by connecting the Oxylabs Web API over MCP, with the agent skill setup and tests on listings and prices.
@@ -979,6 +1005,8 @@ Videos below are AI how-to uploads from Dec 4 to Dec 31, 2026, grouped by topic 
 
 ### Local models and fine-tuning
 
+- [My AI News Agent Found 4 of 12 Stories on an 8GB Laptop](https://www.youtube.com/watch?v=8rqzavyhVig): Prompt Engineer 48, Jan 1. A local AI news agent built on Horizon with Ollama that collects, dedupes, and reports on releases from an 8 GB laptop.
+- [I Tried PewDiePie's new LLM and it's kinda crazy!](https://www.youtube.com/watch?v=55_TSXSsU9M): AICodeKing, Jan 1. Shows how to choose a version of PewDiePie's Ajax language model for your computer and set it up in Odysseus.
 - [These 9 GPUs Under $500 Can NOW RUN Mistral 5 Nano 95B! (I Tested All)](https://www.youtube.com/watch?v=DkwRtJfDuhQ): Weights & Wonders, Dec 26. Tests nine GPUs under $500 running a 4-bit Mistral 5 Nano 95B in Strata, including cards with 8 GB of VRAM: speed, long-prompt reading, context size and used price for each card, plus settings such as INT8 for the CPU that made them faster.
 - [Ollama JARVIS That Runs FREE Forever!](https://www.youtube.com/watch?v=a5Sm6XRLaA4): Julian Goldie SEO, Dec 26. Setup of an offline Ollama Jarvis on a Mac with no accounts or API keys: local model choice, Kokoro offline voice, a 3D second brain of your notes, memory and tool calls, Mac RAM requirements, and setup with Ollama, three models and node server.js.
 - [A Laptop Model Drove a Robot Arm, Until I Reworded One Sentence (Datum-4B)](https://www.youtube.com/watch?v=TqS80mQzRaU): Prompt Engineer 48, Dec 25. Setup and test of Datum-4B, a small robot-control model, on a laptop GPU in simulation.
@@ -1009,6 +1037,10 @@ Videos below are AI how-to uploads from Dec 4 to Dec 31, 2026, grouped by topic 
 
 ### App builders
 
+- [Codex Can Build an iPhone App Without Xcode Now?](https://www.youtube.com/watch?v=Jfq8PJZemlM): Solo Swift Crafter, Jan 1. How Codex Cloud builds and previews iPhone and iPad apps before you open Xcode, and the limits of those previews.
+- [I Made 30+ Games With AI In 2026. Here's How I'd Start in 2027.](https://www.youtube.com/watch?v=-FsHfjmtTQU): Chong-U - AI Oriented Dev, Jan 1. Step-by-step workflow for making games with AI, from premise and mockups through a vertical slice to branding.
+- [AI Agents Built My Pixel Art Game, Then the Gloves Turned Pink](https://www.youtube.com/watch?v=GT4Yl-38Zqc): Prompt Engineer 48, Jan 1. Installs and uses Agent Sprite Forge skills with Claude Code to make animated pixel-art sprites and a browser game, including the problems hit.
+- [This OpenAI Codex Update is WILD!](https://www.youtube.com/watch?v=hQrkI4hA8Ao): Julian Goldie SEO, Jan 1. Step-by-step workflow and copy-paste prompts for prototyping iPhone apps with OpenAI Codex and live previews.
 - [NEW OpenBot App Studio is WILD!](https://www.youtube.com/watch?v=sIuwujBF3_o): Julian Goldie SEO, Dec 31. Building apps in OpenBot App Studio by describing them.
 - [How to Build and Install Your First iPhone App with Chat GPT](https://www.youtube.com/watch?v=u1Bvd5oRlEw): The AI Advantage, Dec 31. Codex in ChatGPT to build an iPhone app, installed with Xcode.
 - [What Is Vibe Coding? Build a Business Website and Web App With AI (No Code)](https://www.youtube.com/watch?v=eRAN-Kxwxh0): The Metaverse Guy, Dec 31. Vibe coding a site and web app with GoDaddy Airo AI Builder.
@@ -1046,6 +1078,8 @@ Videos below are AI how-to uploads from Dec 4 to Dec 31, 2026, grouped by topic 
 
 ### AI for productivity and Office
 
+- [I Made 5 iPhone Widgets by Chatting With Claude](https://www.youtube.com/watch?v=_JYGYjfk1ys): Matt Maher, Jan 1. Step-by-step instructions and a prompt for making an iPhone Home Screen widget in a regular Claude chat.
+- [How to Get More Customers with AI for Med Spas](https://www.youtube.com/watch?v=ZZvHo2yo_c8): Julian Goldie SEO, Jan 1. Local SEO and AI training on getting med spa and skin clinic customers from Google, Maps, and AI search.
 - [Google's Gemini AI Just Changed Everything!](https://www.youtube.com/watch?v=3cXnMArNJXw): Julian Goldie SEO, Dec 31. Handing tasks to Gemini Live with prompts.
 - [How to Get ChatGPT to Recommend You](https://www.youtube.com/watch?v=LOMwGyitMvY): Julian Goldie SEO, Dec 31. How brands get named by ChatGPT, AI Overviews and Perplexity.
 - [OpenAI Finally Revealed How ChatGPT Ranks Websites (INSANE)](https://www.youtube.com/watch?v=fMoeQ0w2SiE): Income stream surfers, Dec 31. OpenAI's published ChatGPT Search ranking factors: relevance, recency, intent.
@@ -1095,6 +1129,12 @@ Videos below are AI how-to uploads from Dec 4 to Dec 31, 2026, grouped by topic 
 
 ### Image, video, voice and 3D
 
+- [Grok Bot AI Videos Are INSANE!](https://www.youtube.com/watch?v=oSSyQZ54W4s): Julian Goldie SEO, Jan 1. Demonstrates Grok Bot video styles with a prompt for each, plus a content studio that writes those prompts.
+- [I Tested 3 AI Video Generators: This One Beat Them All](https://www.youtube.com/watch?v=WGNo34Zv02E): The Metaverse Guy, Jan 1. Teaches how to start making YouTube videos with the Synthesia Syren AI video generator.
+- [Qwen Just Got a MASSIVE Upgrade!](https://www.youtube.com/watch?v=KWnTGNmkzz0): Julian Goldie SEO, Jan 1. Uses Qwen Image 3.5 with several reference photos to create consistent product ads, carousel slides, and cut-outs, then checks them against the originals.
+- [NVIDIA's NEW 3D AI Agents Are INSANE!](https://www.youtube.com/watch?v=L8fS83sFWOY): Julian Goldie SEO, Jan 1. Explains NVIDIA's nano-code2video, where AI agents write code for Blender-rendered videos so single shots can be edited, plus its setup requirements.
+- [NEW MiniCPM-o 5.5 Voice Agent Is ABSURD!](https://www.youtube.com/watch?v=WaAYwh8g-Gs): Julian Goldie SEO, Jan 1. Demonstrates the open-source MiniCPM-o 5.5 voice agent, which listens, watches live video, talks, and uses tools at the same time.
+- [Alibaba's NEW Qwen Image 3.5 Is ABSURD!](https://www.youtube.com/watch?v=nfyi3HkAPb4): Julian Goldie SEO, Jan 1. Shows a consistency test for repeated image edits with Qwen Image 3.5 and the consistency setting that is off by default in its API.
 - [This NEW Gemini Update is ABSURD!](https://www.youtube.com/watch?v=7wHQxEBMsG0): Julian Goldie SEO, Dec 31. Restyling photos and graphics with Gemini Nano Banana 3.
 - [Synthesia Syren AI Video Generator Review & Tutorial](https://www.youtube.com/watch?v=sQCfpAY5p3Q): The Metaverse Guy, Dec 31. Branded product explainer videos with Synthesia Syren.
 - [NEW Claude AI Video Agent Automates Video Creation!](https://www.youtube.com/watch?v=qkJ8dPEj3wM): Julian Goldie SEO, Dec 31. Claude AI video agent that automates video creation.
